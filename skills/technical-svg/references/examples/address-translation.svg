@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="413" viewBox="0 0 360 413" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Translating a virtual address</title>
+  <desc id="desc">In this 12-bit example, each page holds 256 bytes. Virtual page 2 maps to frame 5. The low eight bits, A5 in hexadecimal, pass through unchanged. Address 0x2A5 becomes 0x5A5.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+    <marker id="tip-ink" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--ink)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="413" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="virtual" transform="translate(0 29)">
+  <text x="22" y="0" text-anchor="start" font-size="16" font-weight="600" fill="var(--ink)">Virtual address</text>
+  <text x="338" y="0" text-anchor="end" font-size="16" font-weight="600" fill="var(--blue)" class="literal">0x2A5</text>
+  <rect x="22" y="14" width="148" height="45" rx="6" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <rect x="176" y="14" width="162" height="45" rx="6" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="38" y="42" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Page</text>
+  <text x="150" y="43" text-anchor="end" font-size="19" font-weight="600" fill="var(--blue)" class="literal">2</text>
+  <text x="192" y="42" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Offset</text>
+  <text x="320" y="43" text-anchor="end" font-size="19" font-weight="600" fill="var(--ink)" class="literal">A5</text>
+  </g>
+  <g id="physical" transform="translate(0 304)">
+  <text x="22" y="86" text-anchor="start" font-size="16" font-weight="600" fill="var(--ink)">Physical address</text>
+  <text x="338" y="86" text-anchor="end" font-size="16" font-weight="600" fill="var(--teal)" class="literal">0x5A5</text>
+  <rect x="22" y="14" width="148" height="45" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <rect x="176" y="14" width="162" height="45" rx="6" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="38" y="42" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Frame</text>
+  <text x="150" y="43" text-anchor="end" font-size="19" font-weight="600" fill="var(--teal)" class="literal">5</text>
+  <text x="192" y="42" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Offset</text>
+  <text x="320" y="43" text-anchor="end" font-size="19" font-weight="600" fill="var(--ink)" class="literal">A5</text>
+  </g>
+  <g id="page-lookup">
+  <path d="M96 89V102Q96 111 87 111H24Q15 111 15 120V207Q15 216 24 216H51" fill="none" stroke="var(--blue)" stroke-width="1.9" marker-end="url(#tip-blue)"/>
+  <rect x="52" y="125" width="145" height="144" rx="7" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M52 160V132Q52 125 59 125H190Q197 125 197 132V160Z" fill="var(--navy)" stroke="var(--navy)" stroke-width="1"/>
+  <text x="124" y="148" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)">Page table</text>
+  <rect x="52" y="198" width="145" height="36" rx="0" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.4"/>
+  <rect x="52" y="198" width="71" height="36" rx="0" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.4"/>
+  <text x="77" y="185" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <text x="170" y="185" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <path d="M103 180H145" fill="none" stroke="var(--edge)" stroke-width="1.3" marker-end="url(#tip-edge)"/>
+  <text x="77" y="221" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">2</text>
+  <text x="170" y="221" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">5</text>
+  <path d="M103 216H145" fill="none" stroke="var(--ink)" stroke-width="1.8" marker-end="url(#tip-ink)"/>
+  <text x="77" y="257" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <text x="170" y="257" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <path d="M103 252H145" fill="none" stroke="var(--edge)" stroke-width="1.3" marker-end="url(#tip-edge)"/>
+  <path d="M198 216H207Q216 216 216 225V284Q216 293 207 293H105Q96 293 96 302V317" fill="none" stroke="var(--teal)" stroke-width="1.9" marker-end="url(#tip-teal)"/>
+  </g>
+  <g id="offset-bypass">
+  <path d="M280 89V317" fill="none" stroke="var(--edge)" stroke-width="1.65" marker-end="url(#tip-edge)" stroke-dasharray="4 5"/>
+  <rect x="228" y="172" width="104" height="64" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="280" y="195" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Same 8 bits</text>
+  <text x="280" y="218" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">10100101</text>
+  </g>
+</svg>

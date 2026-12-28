@@ -97,13 +97,25 @@ Start with what stays fixed as the eye moves through the drawing. Give a port, r
 | What belongs together? | Use [indentation](references/examples/project-tree.svg) for ownership, [aligned levels](references/examples/breadth-first-search.svg) for equal distance and a [shared parent](references/examples/vector-types.svg) for inherited behavior. A group boundary should convey something the spacing cannot. |
 | What changed or stayed in place? | Hold the [payload](references/examples/packet-headers.svg) against one edge as headers accumulate. Keep [filtered rows](references/examples/distinct-rows.svg) in matching columns. Keep [addresses](references/examples/circular-buffer.svg) in order and show wraparound with a separate path. |
 | What coincides or overlaps? | Align [samples](references/examples/serial-timing.svg) with the edges that capture them. Plot [durations](references/examples/request-waterfall.svg) on one scale with units. When only order is known, use event rows and omit the time scale. |
+| How does a signal affect the result? | In the [delay mixer](references/examples/parallel-delay.svg), keep the routing small and give the input tracks and sum a shared time axis. In the [thermostat](references/examples/thermostat.svg), drop guides from threshold crossings to changes in heater state. |
 | How do parts fit or operate? | Align [controls](references/examples/transport-controller.svg) with their labels. Project the same mounting points through [exploded layers](references/examples/drive-exploded.svg) to explain fit. Use [flat views](references/examples/drive-parts.svg) to compare outlines and ports. |
 
 For an unfamiliar subject, try changing one important fact. If a skipped step, different sample time or moved connector would only require editing a caption, find a way to show that fact in the geometry. Take shape names as hints. A ring suits a rotary dial where angle matters. A strip makes the physical addresses of a circular buffer easy to scan.
 
+## Show the same facts two ways
+
+Combine views when the reader needs to look back and forth. In a signal diagram, repeat a pulse at the same horizontal position wherever it occurs at the same time. Leave an empty interval where a component contributes nothing. For a continuous measurement controlling a switch, align the curve and the state strip in time. Keep their vertical scales independent. Test the same reading on the way up and down to see whether the previous state matters.
+
+Separate views when they answer different questions or need different geometry.
+
+- **Operation or location.** The [address lookup](references/examples/address-translation.svg) sends the changing field through a table and lets the unchanged field pass straight through. The [memory maps](references/examples/memory-maps.svg) place a mark at the same fractional depth in two different blocks. Choose the first to explain the calculation and the second to locate the result.
+- **Contact or motion.** The [front view](references/examples/gear-reduction.svg) exposes tooth counts and the point of contact. The [angled view](references/examples/gear-shafts.svg) reveals the shafts and compares turns over one second. Apply one projection to the whole mechanism. Keep labels level and clear of the moving parts.
+
+Cross-check the views with one shared quantity. A byte keeps its offset, a pulse keeps its arrival time and a pair of meshing gears passes the same number of teeth per second. Derive the marks and labels from the same values so changing a parameter updates both.
+
 ## Colors
 
-Start with ink and paper. Use blue for a sequence or selected path, teal and indigo for contrasting states, and amber for an exception such as a rejected row. Choose only the roles the drawing needs. Carry the same meaning from a mark to its label and route. Pair color with a word, symbol, pattern or shape.
+Start with ink and paper. Use blue for a sequence or selected path, teal and indigo for contrasting states, and amber for heat or an exception such as a rejected row. Assign each color one meaning within the drawing. Carry it from a mark to its label and route. Pair color with a word, symbol, pattern or shape.
 
 When a controller, decision or transformation dominates, give its actual shape the navy `focus` fill. Set the primary label directly on it in white (`on-focus`) in **both** themes. Check the usable width at the text baseline inside a taper. Equal peers can share a quieter treatment with no dominant block. Use `strong-border` for essential boundaries and `border` for secondary outlines. Match arrowheads to their edges and crossing gaps to the paper.
 

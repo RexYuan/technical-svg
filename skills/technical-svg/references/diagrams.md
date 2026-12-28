@@ -66,3 +66,9 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 - In the [project tree](examples/project-tree.svg), return the branch to the root indentation after the last source file. In the [breadth-first traversal](examples/breadth-first-search.svg), peers at the same depth instead share a horizontal level.
 - For [serial timing](examples/serial-timing.svg), align each rising edge, sample dot and decoded bit on one vertical guide. Verify the word in time order.
 - In the [request waterfall](examples/request-waterfall.svg), align starts and ends on the same millisecond scale. The 20 ms cache lookup overlaps the 50 ms query, so the illustrated request takes 80 ms in total.
+- Trace the same byte in the [address translation](examples/address-translation.svg) and [memory maps](examples/memory-maps.svg). With 256-byte pages, the low eight bits stay fixed. Page 2 maps to frame 5, so `0x2A5` becomes `0x5A5`. Measure the offset from the top of each block. Recalculate the field split and mark positions if page size changes.
+
+## Signals and feedback
+
+- In the [parallel delay](examples/parallel-delay.svg), trace the direct path and the send into the summing point. The delay is fully wet, so the original pulse appears only once in the mix. Read down each time guide to check that the three fading echoes keep their timing and amplitude. The spacing is illustrative.
+- In the [thermostat trace](examples/thermostat.svg), the heater starts off. It switches on at 19 °C at minutes 2 and 10 and off at 21 °C at minute 6. Follow the trace through 20 °C in both directions. The heater stays on while warming and off while cooling. Use the system’s actual thresholds and initial state when drawing a different controller.

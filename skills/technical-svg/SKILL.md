@@ -25,18 +25,21 @@ Use [architecture.svg](references/examples/architecture.svg) as the primary qual
 
 For a new diagram, decide what the reader should be able to **trace, compare or locate**. Use the [composition guide](DESIGN.md#choose-by-relationship) to find a reference with a similar relationship, even in a different field. Borrow the geometry that answers the question. A revision history can use merge lanes to show ancestry or aligned text lines to show exactly what changed.
 
-When the layout is open, compare plausible arrangements before detailing one. Favor the one that makes the hardest case easy to follow while preserving measurements, notation and physical order. Deliver one view unless alternatives or complementary views serve the request.
+When the layout is open, compare plausible arrangements using one concrete case from the source. Follow a signal into the result, track a value through a lookup or check how far a part moves in one second. Favor the view where the reader can verify the hardest case directly. Preserve measurements, notation and physical order. Label sample values as illustrative.
+
+Deliver one view by default. In an A/B review, carry the format and numbering into follow-up rounds. Vary [what the reader can inspect](DESIGN.md#show-the-same-facts-two-ways) while keeping the facts and visual vocabulary consistent. Show the options together at the same width. Keep each source identifiable so the user can select either, both or neither.
 
 Before styling, place the feature that makes the subject recognizable. It might be a real connector, a repeated slice of data or the precise point where paths rejoin. Draw it directly. Use the construction notes for the parts you need.
 
 | Work | Guidance and examples |
 | --- | --- |
 | Architecture, networks and pipelines | [Flows and ports](references/diagrams.md#architecture-and-flows), [systems and routing](references/diagrams.md#systems-and-routing) and [cache decision](references/examples/tile-cache.svg) |
+| Signals and feedback | [Aligned traces and switching thresholds](references/diagrams.md#signals-and-feedback) |
 | Branches, dependencies and ownership | [Decisions and handoffs](references/diagrams.md#decisions-and-handoffs) |
 | Hierarchies, records, memory and traces | [Structure and timing](references/diagrams.md#structure-and-timing) |
 | Sequence diagrams | [Event list](references/diagrams.md#sequence-diagrams), [full sequence](references/examples/export.svg) and [compact sequence](references/examples/export-compact.svg) |
 | State machines, numbered walks | [Transitions and loops](references/diagrams.md#finite-state-machines) and [custom project style](references/examples/reservation.svg) |
-| Icons and hardware | [Icon construction](references/icons.md), [icon family](references/examples/tools.svg), [inline glyph](references/examples/download.svg) and [keypad](references/examples/uwu-layout.svg) |
+| Icons, hardware and mechanisms | [Icon construction](references/icons.md), [physical layout and motion](references/icons.md#hardware-illustrations), [icon family](references/examples/tools.svg), [inline glyph](references/examples/download.svg) and [keypad](references/examples/uwu-layout.svg) |
 
 ## Draw and deliver
 

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="392" viewBox="0 0 360 392" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">The same byte position in two memory maps</title>
+  <desc id="desc">The page table maps virtual pages 1, 2 and 3 to physical frames 3, 5 and 1. The selected byte is at offset A5 in both page 2 and frame 5. Each page and frame holds 256 bytes.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-faint" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--faint)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="392" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="memory-map">
+  <text x="62" y="29" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)">Virtual</text>
+  <text x="62" y="50" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Pages</text>
+  <text x="298" y="29" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)">Physical</text>
+  <text x="298" y="50" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Frames</text>
+  <rect x="17" y="64" width="90" height="52" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.2"/>
+  <text x="62" y="95" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <rect x="17" y="122" width="90" height="52" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.7"/>
+  <text x="62" y="144" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">0x2A5</text>
+  <path d="M18 155.52h88" fill="none" stroke="var(--blue)" stroke-width="2.6"/>
+  <rect x="17" y="180" width="90" height="52" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.2"/>
+  <text x="62" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <rect x="253" y="64" width="90" height="52" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.2"/>
+  <text x="298" y="95" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <rect x="253" y="122" width="90" height="52" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.2"/>
+  <text x="298" y="153" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <rect x="253" y="180" width="90" height="52" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.2"/>
+  <text x="298" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <rect x="253" y="238" width="90" height="52" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.2"/>
+  <text x="298" y="269" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <rect x="253" y="296" width="90" height="52" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.7"/>
+  <text x="298" y="318" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">0x5A5</text>
+  <path d="M254 329.52h88" fill="none" stroke="var(--teal)" stroke-width="2.6"/>
+  </g>
+  <g id="translation">
+  <path d="M108 90C168 90 192 206 252 206" fill="none" stroke="var(--faint)" stroke-width="1.6" marker-end="url(#tip-faint)"/>
+  <path d="M108 206C168 206 192 90 252 90" fill="none" stroke="var(--paper)" stroke-width="7"/>
+  <path d="M108 206C168 206 192 90 252 90" fill="none" stroke="var(--faint)" stroke-width="1.6" marker-end="url(#tip-faint)"/>
+  <path d="M107 155.52C192 155.52 169 329.52 252 329.52" fill="none" stroke="var(--paper)" stroke-width="9"/>
+  <path d="M107 155.52C192 155.52 169 329.52 252 329.52" fill="none" stroke="var(--blue)" stroke-width="2.4" marker-end="url(#tip-blue)"/>
+  <circle cx="107" cy="155.52" r="3.6" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <rect x="131" y="217" width="99" height="53" rx="8" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="180" y="238" text-anchor="middle" font-size="14" font-weight="600" fill="var(--white)">Page table</text>
+  <text x="180" y="259" text-anchor="middle" font-size="16" font-weight="600" fill="#b6f3e7" class="literal">2 → 5</text>
+  </g>
+  <g id="byte-position">
+  <text x="18" y="285" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Offset</text>
+  <text x="18" y="309" text-anchor="start" font-size="17" font-weight="600" fill="var(--blue)" class="literal">0xA5</text>
+  <text x="18" y="330" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)" class="literal">10100101</text>
+  <path d="M18 363H342" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <text x="180" y="383" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">256 bytes per page and frame</text>
+  </g>
+</svg>

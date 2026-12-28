@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="354" viewBox="0 0 360 354" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Thermostat hysteresis</title>
+  <desc id="desc">The heater starts off. It switches on at 19 degrees Celsius at minute 2, off at 21 degrees at minute 6 and on again at 19 degrees at minute 10. It keeps its previous state between the two thresholds.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="354" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="room-temperature">
+  <path d="M28 38V20A4 4 0 0 1 36 20V38A8 8 0 1 1 28 38Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.8"/>
+  <circle cx="32" cy="45" r="4" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <path d="M32 44V28" fill="none" stroke="var(--blue)" stroke-width="2.5"/>
+  <path d="M41 22H46M41 29H44" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="58" y="39" text-anchor="start" font-size="16" font-weight="600" fill="var(--ink)">Room temperature</text>
+  <text x="338" y="39" text-anchor="end" font-size="15" font-weight="600" fill="var(--edge)" class="literal">°C</text>
+  <rect x="72" y="94" width="264" height="80" rx="0" fill="var(--soft)" stroke="none" stroke-width="1.5"/>
+  <path d="M72 94H336" fill="none" stroke="var(--faint)" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <text x="56" y="99" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)" class="literal">21°</text>
+  <path d="M72 134H336" fill="none" stroke="var(--faint)" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <text x="56" y="139" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)" class="literal">20°</text>
+  <path d="M72 174H336" fill="none" stroke="var(--faint)" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <text x="56" y="179" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)" class="literal">19°</text>
+  <path d="M116 174V262" fill="none" stroke="var(--amber)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M204 94V262" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M292 174V262" fill="none" stroke="var(--amber)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M72 134Q96 160 116 174Q148 119 204 94Q245 145 292 174Q311 141 336 123" fill="none" stroke="var(--blue)" stroke-width="2.7"/>
+  <circle cx="116" cy="174" r="5" fill="var(--amber)" stroke="var(--paper)" stroke-width="1.7"/>
+  <rect x="102" y="190" width="28" height="21" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="116" y="205" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)">On</text>
+  <rect x="199" y="89" width="10" height="10" rx="1.5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.6"/>
+  <text x="204" y="75" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Off</text>
+  <circle cx="292" cy="174" r="5" fill="var(--amber)" stroke="var(--paper)" stroke-width="1.7"/>
+  <rect x="278" y="190" width="28" height="21" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="292" y="205" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)">On</text>
+  </g>
+  <g id="heater">
+  <rect x="22" y="242" width="5" height="23" rx="2.5" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.45"/>
+  <rect x="29" y="242" width="5" height="23" rx="2.5" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.45"/>
+  <rect x="36" y="242" width="5" height="23" rx="2.5" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.45"/>
+  <rect x="43" y="242" width="5" height="23" rx="2.5" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.45"/>
+  <rect x="50" y="242" width="5" height="23" rx="2.5" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M17 248H21M56 259H60M25 266V269M52 266V269" fill="none" stroke="var(--amber)" stroke-width="1.8"/>
+  <text x="38" y="288" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Heater</text>
+  <rect x="72" y="239" width="44" height="32" rx="0" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.4"/>
+  <text x="94.0" y="260" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">OFF</text>
+  <rect x="116" y="239" width="88" height="32" rx="0" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.4"/>
+  <text x="160.0" y="260" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">ON</text>
+  <rect x="204" y="239" width="88" height="32" rx="0" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.4"/>
+  <text x="248.0" y="260" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">OFF</text>
+  <rect x="292" y="239" width="44" height="32" rx="0" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.4"/>
+  <text x="314.0" y="260" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">ON</text>
+  </g>
+  <g id="elapsed-minutes">
+  <path d="M72 295H336" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+  <path d="M72 295v5" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+  <text x="72" y="317" text-anchor="middle" font-size="13" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M116 295v5" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+  <text x="116" y="317" text-anchor="middle" font-size="13" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <path d="M160 295v5" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+  <text x="160" y="317" text-anchor="middle" font-size="13" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <path d="M204 295v5" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+  <text x="204" y="317" text-anchor="middle" font-size="13" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <path d="M248 295v5" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+  <text x="248" y="317" text-anchor="middle" font-size="13" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <path d="M292 295v5" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+  <text x="292" y="317" text-anchor="middle" font-size="13" font-weight="600" fill="var(--edge)" class="literal">10</text>
+  <path d="M336 295v5" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+  <text x="336" y="317" text-anchor="middle" font-size="13" font-weight="600" fill="var(--edge)" class="literal">12</text>
+  <text x="204" y="341" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Time (min)</text>
+  </g>
+</svg>

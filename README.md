@@ -58,6 +58,7 @@ The [shared monitor architecture](skills/technical-svg/references/examples/archi
 | [Seat reservation](skills/technical-svg/references/examples/reservation.svg) | A fixed seat stub, changing ticket status and a renewal loop |
 | [Download](skills/technical-svg/references/examples/download.svg) | An inline glyph with [host color previews](skills/technical-svg/references/icons.md#preview-an-inline-glyph) |
 | [Transcription](skills/technical-svg/references/examples/transcription-outputs.svg) | Route audio and captions along a shared output bus |
+| [Parallel delay](skills/technical-svg/references/examples/parallel-delay.svg) | Trace the dry signal and echoes into the mix on a shared time axis |
 | [Studio network](skills/technical-svg/references/examples/studio-network.svg) | Separate Wi-Fi from Ethernet with line patterns and device silhouettes |
 | [Arrival stream](skills/technical-svg/references/examples/arrival-stream.svg) | Show one event reaching two independent subscribers |
 | [Distinct rows](skills/technical-svg/references/examples/distinct-rows.svg) | Align rows above and below a filter to show which readings survive |
@@ -71,10 +72,13 @@ The [shared monitor architecture](skills/technical-svg/references/examples/archi
 | [Vector editor types](skills/technical-svg/references/examples/vector-types.svg) | Give the parent class visual weight and distinguish the subclasses with small editing handles |
 | [Library schema](skills/technical-svg/references/examples/library-schema.svg) | Connect keys directly to the corresponding fields |
 | [Circular buffer](skills/technical-svg/references/examples/circular-buffer.svg) | Distinguish address order from the order of unread values |
+| [Address translation](skills/technical-svg/references/examples/address-translation.svg) and [memory maps](skills/technical-svg/references/examples/memory-maps.svg) | Follow one byte through a lookup and locate it in both address spaces |
 | [Project tree](skills/technical-svg/references/examples/project-tree.svg) | Align connectors with the directory that owns each entry |
 | [Breadth-first search](skills/technical-svg/references/examples/breadth-first-search.svg) | Group vertices by their distance from the starting vertex |
 | [Serial timing](skills/technical-svg/references/examples/serial-timing.svg) | Project each clock edge through the data trace to its bit |
 | [Request waterfall](skills/technical-svg/references/examples/request-waterfall.svg) | Compare overlapping spans on one time axis |
+| [Thermostat](skills/technical-svg/references/examples/thermostat.svg) | Align threshold crossings with changes in heater state |
+| [Gear reduction](skills/technical-svg/references/examples/gear-reduction.svg) and [angled shafts](skills/technical-svg/references/examples/gear-shafts.svg) | Compare tooth contact and turns per second across two projections |
 | [Transport controller](skills/technical-svg/references/examples/transport-controller.svg) | Align key symbols, leader lines and action labels |
 | [Exploded drive](skills/technical-svg/references/examples/drive-exploded.svg) and [drive parts](skills/technical-svg/references/examples/drive-parts.svg) | Compare assembled alignment with individual part outlines |
 
