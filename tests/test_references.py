@@ -19,10 +19,12 @@ def rows(guide, columns):
 
 
 class ReferenceTests(unittest.TestCase):
-    def test_local_links_and_gallery(self):
-        readme = ROOT / "README.md"
-        for path in [readme, *SKILL.rglob("*.md")]:
-            for link in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
+    def test_local_links(self):
+        for path in [*ROOT.glob("*.md"), *SKILL.rglob("*.md")]:
+            text = path.read_text(encoding="utf-8")
+            links = re.findall(r"\]\(([^)]+)\)", text)
+            links.extend(re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', text))
+            for link in links:
                 if "://" in link:
                     continue
                 name, _, anchor = link.partition("#")
@@ -33,9 +35,19 @@ class ReferenceTests(unittest.TestCase):
                     slugs = [re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
                              for title in headings]
                     self.assertIn(anchor, slugs, (path, link))
-        gallery = readme.read_text(encoding="utf-8")
-        for example in (REFS / "examples").glob("*.svg"):
-            self.assertIn(example.relative_to(ROOT).as_posix(), gallery)
+
+    def test_gallery(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("GALLERY.md", re.findall(r"\]\(([^)]+)\)", readme))
+        gallery = (ROOT / "GALLERY.md").read_text(encoding="utf-8")
+        sources = [p.relative_to(ROOT).as_posix() for p in (REFS / "examples").glob("*.svg")]
+        self.assertCountEqual(re.findall(r"\]\(([^)]+\.svg)\)", gallery), sources)
+        # The inline glyph needs host colors, so the gallery shows its paired render.
+        previews = ["docs/download-preview.png" if p.endswith("/download.svg") else p
+                    for p in sources]
+        self.assertCountEqual(re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', gallery), previews)
+        for image in re.findall(r'<img\b[^>]*>', gallery):
+            self.assertRegex(image, r'\balt="[^"]+"')
 
     def test_sequence_messages(self):
         expected = list(rows("diagrams.md", 4))

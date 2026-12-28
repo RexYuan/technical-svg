@@ -1,12 +1,21 @@
 # technical-svg
 
-A personal Codex skill for drawing and refining editable SVG diagrams, technical illustrations and icon families. Bring a sketch, a transition table, a README or a codebase. The skill preserves approved layouts, checks relationships against the source and previews the result on light and dark backgrounds.
+A Codex skill for drawing and refining editable SVG diagrams, technical illustrations and icons. Start with a sketch, a transition table, a README or a codebase. The skill checks the drawing against the source and previews it in light and dark themes.
+
+**[Browse the full SVG gallery →](GALLERY.md)** · [Install in Codex](#install-in-codex) · [Try a prompt](#use-it)
 
 <p align="center">
-  <img src="skills/technical-svg/references/examples/architecture.svg" width="560" alt="Two command sources control one shared monitor. A central DDC route runs between the two separate HDMI video paths.">
+  <img src="skills/technical-svg/references/examples/architecture.svg" width="560" alt="The keypad and Terminal control one monitor. The central DDC path stays separate from the two HDMI video paths.">
 </p>
 
-[Read the paths in text](skills/technical-svg/references/compact.md#shared-monitor)
+In the [shared monitor](skills/technical-svg/references/examples/architecture.svg), solid arrows carry commands and dotted lines carry video. [Read the paths in text](skills/technical-svg/references/compact.md#shared-monitor).
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/display-states.svg" width="324" alt="F16 selects PC, F18 selects Mac and F17 toggles power on the selected display.">
+  <img src="skills/technical-svg/references/examples/gear-shafts.svg" width="360" alt="A 12-tooth gear turns twice while the meshing 24-tooth gear turns once in the opposite direction.">
+</p>
+
+The [display controls](skills/technical-svg/references/examples/display-states.svg) map each key to a state change. The [gear pair](skills/technical-svg/references/examples/gear-shafts.svg) shows how two input turns produce one output turn.
 
 ## Use it
 
@@ -41,48 +50,6 @@ If the name is already installed, inspect the existing entry before creating ano
 ## How it works
 
 [SKILL.md](skills/technical-svg/SKILL.md) describes the workflow and when to use it. [DESIGN.md](skills/technical-svg/DESIGN.md) holds the default palette, type, spacing, shape and component rules in the [Google Labs format](https://github.com/google-labs-code/design.md). The target project’s design guidance takes precedence over these defaults.
-
-## Reference gallery
-
-The [shared monitor architecture](skills/technical-svg/references/examples/architecture.svg) sets the visual standard. The state overview and verification walk show how the same visual language can answer different questions.
-
-| Example | What to borrow |
-| --- | --- |
-| [Architecture](skills/technical-svg/references/examples/architecture.svg) | A central controller, separate signal paths and labeled ports |
-| [State overview](skills/technical-svg/references/examples/display-states.svg) | Compact universal rules and keyboard labels |
-| [Verification walk](skills/technical-svg/references/examples/verify.svg) | Sixteen numbered steps, shared edges and circular self-loops |
-| [Hardware](skills/technical-svg/references/examples/uwu-layout.svg) | Physical proportions and keycap construction |
-| [Icons](skills/technical-svg/references/examples/tools.svg) | Shared geometry, weight and adaptive accents |
-| [Export](skills/technical-svg/references/examples/export.svg) and [compact export](skills/technical-svg/references/examples/export-compact.svg) | One retry sequence at 640 and 360 px, with [eight shared events](skills/technical-svg/references/diagrams.md#sequence-diagrams) |
-| [Map tile cache](skills/technical-svg/references/examples/tile-cache.svg) | A highlighted cell that reappears as the returned map tile |
-| [Seat reservation](skills/technical-svg/references/examples/reservation.svg) | A fixed seat stub, changing ticket status and a renewal loop |
-| [Download](skills/technical-svg/references/examples/download.svg) | An inline glyph with [host color previews](skills/technical-svg/references/icons.md#preview-an-inline-glyph) |
-| [Transcription](skills/technical-svg/references/examples/transcription-outputs.svg) | Route audio and captions along a shared output bus |
-| [Parallel delay](skills/technical-svg/references/examples/parallel-delay.svg) | Trace the dry signal and echoes into the mix on a shared time axis |
-| [Studio network](skills/technical-svg/references/examples/studio-network.svg) | Separate Wi-Fi from Ethernet with line patterns and device silhouettes |
-| [Arrival stream](skills/technical-svg/references/examples/arrival-stream.svg) | Show one event reaching two independent subscribers |
-| [Distinct rows](skills/technical-svg/references/examples/distinct-rows.svg) | Align rows above and below a filter to show which readings survive |
-| [Packet headers](skills/technical-svg/references/examples/packet-headers.svg) | Align the payload as each layer adds its header |
-| [Release gate](skills/technical-svg/references/examples/release-gate.svg) | Keep the successful path straight and route retries around the side |
-| [Parallel build](skills/technical-svg/references/examples/parallel-build.svg) | Join the test and build branches before deployment |
-| [Git merge](skills/technical-svg/references/examples/git-merge.svg) | Trace both parents of a merge on separate commit lanes |
-| [Print sequence](skills/technical-svg/references/examples/print-sequence.svg) | Separate the queue receipt from the final acknowledgement |
-| [Playback states](skills/technical-svg/references/examples/playback-states.svg) | Give Stop a clear route back to Idle |
-| [Editorial swimlanes](skills/technical-svg/references/examples/editorial-swimlanes.svg) and [numbered handoffs](skills/technical-svg/references/examples/editorial-handoffs.svg) | Show the same revision by responsibility or by step |
-| [Vector editor types](skills/technical-svg/references/examples/vector-types.svg) | Give the parent class visual weight and distinguish the subclasses with small editing handles |
-| [Library schema](skills/technical-svg/references/examples/library-schema.svg) | Connect keys directly to the corresponding fields |
-| [Circular buffer](skills/technical-svg/references/examples/circular-buffer.svg) | Distinguish address order from the order of unread values |
-| [Address translation](skills/technical-svg/references/examples/address-translation.svg) and [memory maps](skills/technical-svg/references/examples/memory-maps.svg) | Follow one byte through a lookup and locate it in both address spaces |
-| [Project tree](skills/technical-svg/references/examples/project-tree.svg) | Align connectors with the directory that owns each entry |
-| [Breadth-first search](skills/technical-svg/references/examples/breadth-first-search.svg) | Group vertices by their distance from the starting vertex |
-| [Serial timing](skills/technical-svg/references/examples/serial-timing.svg) | Project each clock edge through the data trace to its bit |
-| [Request waterfall](skills/technical-svg/references/examples/request-waterfall.svg) | Compare overlapping spans on one time axis |
-| [Thermostat](skills/technical-svg/references/examples/thermostat.svg) | Align threshold crossings with changes in heater state |
-| [Gear reduction](skills/technical-svg/references/examples/gear-reduction.svg) and [angled shafts](skills/technical-svg/references/examples/gear-shafts.svg) | Compare tooth contact and turns per second across two projections |
-| [Transport controller](skills/technical-svg/references/examples/transport-controller.svg) | Align key symbols, leader lines and action labels |
-| [Exploded drive](skills/technical-svg/references/examples/drive-exploded.svg) and [drive parts](skills/technical-svg/references/examples/drive-parts.svg) | Compare assembled alignment with individual part outlines |
-
-The first four examples come from [uwu-display](https://github.com/RexYuan/uwu-display). They are bundled here so the skill works without a second checkout. For narrow screens, see the [routing summary and ordered table](skills/technical-svg/references/compact.md).
 
 ## Check a drawing
 
