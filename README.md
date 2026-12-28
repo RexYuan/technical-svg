@@ -14,6 +14,12 @@ A personal Codex skill for drawing and refining editable SVG diagrams, technical
 
 > Use $technical-svg to draw six toolbar icons that match our DESIGN.md. Show them at 16, 24 and 32 pixels.
 
+## Save a favorite
+
+> Save this as a reference.
+
+Say this after an SVG you like, or select the file and type `$technical-svg save this`. Codex checks for duplicates, saves the example and its reusable lesson, and commits the update locally in the skill repository. It leaves the original in place. Ask separately to push. For sensitive material, say “save just the lesson” to keep the artwork out of the library.
+
 ## Install in Codex
 
 For a personal installation on macOS or Linux, clone the repository and link the skill directory. Edit the checkout to update the installed copy.

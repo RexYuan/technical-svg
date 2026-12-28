@@ -1,11 +1,23 @@
 ---
 name: technical-svg
-description: Design, redraw or review editable SVG architecture diagrams, state machines, flows, sequence diagrams, technical illustrations and icon families for READMEs, documentation and interfaces. Use when the task calls for precise vector geometry, visual polish or light and dark variants. Leave unrelated UI, photography and ordinary data plotting to their own workflows.
+description: Draw, refine and review editable SVG diagrams, technical illustrations and icons. Use for architecture, state machines, flows, sequence diagrams and light/dark variants. Also use when the user asks to save a selected or recently created SVG as a reusable reference, for example “save this as a reference”.
 ---
 
 # Technical SVG
 
 Make the relationship or silhouette easy to recognize at the size the reader will see. Preserve the user's chosen layout, terminology and existing visual identity. Use the bundled style for unspecified choices.
+
+## Save a reference
+
+When the user says **“save this as a reference”** about an SVG or **“$technical-svg save this”**, follow this workflow instead of redrawing the artwork. Praise alone, saving a project file and using an image as inspiration for the current task do not request a library update.
+
+1. Use the selected SVG or the clear latest result. Resolve the editable source from the conversation and files. If several candidates remain, ask which one. Respect requests to save only a lesson.
+2. Resolve any symlinks to this SKILL.md and locate the skill's own Git checkout. If there is no editable checkout, ask where to save it. Check Git status before editing. Leave the source project untouched. Inspect the SVG, including metadata, for private details and reuse restrictions. If unsuitable for a public library, keep only a generic lesson and explain why.
+3. Compare the rendering with existing examples. For a distinct example, copy the original SVG to `references/examples/` with a descriptive, unused filename. Reuse an existing match. Never overwrite another example or add an identical copy.
+4. Link the example from the relevant guide below and describe what works, when to use it and what is specific to this example. Keep the repository README's gallery current. Update DESIGN.md only for a general visual rule and SKILL.md only for workflow changes. Preserve approved conventions.
+5. Follow [the output checks](#check-the-output) for new artwork. Verify links and run the skill repository's tests. Review and locally commit only this update in the skill repository unless the user says otherwise. Leave unrelated staged edits alone. Skip empty commits. Push only on explicit request.
+
+Report what was saved, the reusable lesson and the local commit, or say what prevented the save.
 
 ## Start from the subject
 
