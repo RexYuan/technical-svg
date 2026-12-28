@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="292" viewBox="0 0 360 292"
+     role="img" aria-labelledby="title" aria-describedby="desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">Vector editor types</title>
+  <desc id="desc">Path and Text inherit draw() from Shape. Path stores control points and Text stores a string.</desc>
+  <defs>
+    <style>
+      text { font: 600 16px "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #18293c }
+      .literal { font: 600 14px ui-monospace, Menlo, Consolas, monospace; letter-spacing: -.2px }
+      .paper { fill: #fff }
+      .parent { fill: #162e46; stroke: #162e46; stroke-width: 1.6 }
+      .method { fill: #bcd8ee }
+      .name { fill: #fff }
+      .edge { fill: none; stroke: #374b61; stroke-width: 1.8 }
+      .joint { fill: #374b61 }
+      .relation { fill: #374b61; font-weight: 500; font-size: 14px }
+      .path { color: #2655bf }
+      .type { color: #08786c }
+      .literal.field { fill: currentColor }
+      .handle { fill: #fff; stroke: currentColor; stroke-width: 1.5 }
+      @media (prefers-color-scheme: dark) {
+        text { fill: #edf3fa }
+        .paper, .handle { fill: #0d1117 }
+        .parent { fill: #1e3e62; stroke: #89b9f0 }
+        .edge { stroke: #afc1d5 }
+        .joint, .relation { fill: #cbd8eb }
+        .path { color: #9abaff }
+        .type { color: #55d3bc }
+      }
+    </style>
+    <rect id="anchor" class="handle" x="-2.75" y="-2.75" width="5.5" height="5.5" rx=".6"/>
+  </defs>
+  <rect class="paper" width="360" height="292"/>
+  <g id="shape">
+    <rect class="parent" x="104" y="20" width="152" height="64" rx="8"/>
+    <g fill="none" stroke-width="2">
+      <rect x="122" y="38" width="19" height="19" rx="2" stroke="#9abaff"/>
+      <circle cx="143" cy="56" r="10" stroke="#b6f3e7"/>
+    </g>
+    <text class="name" x="201" y="47">Shape</text>
+    <text class="literal method" x="201" y="68">draw()</text>
+  </g>
+  <g id="inheritance">
+    <path class="edge" d="M92 158V143Q92 134 101 134H259Q268 134 268 143V158M180 134V102"/>
+    <path class="edge" d="M171 102L180 87L189 102Z"/>
+    <circle class="joint" cx="180" cy="134" r="3"/>
+    <text class="relation" x="217" y="122">inherits</text>
+  </g>
+  <g id="path" class="path" transform="translate(92 189)">
+    <path d="M-30 10L-18-21M30-10L18 21" fill="none" stroke="currentColor" stroke-width="1.25" stroke-dasharray="3 3"/>
+    <circle class="handle" cx="-18" cy="-21" r="2.5"/>
+    <circle class="handle" cx="18" cy="21" r="2.5"/>
+    <path d="M-30 10C-18-21 18 21 30-10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+    <use href="#anchor" x="-30" y="10"/>
+    <use href="#anchor" x="30" y="-10"/>
+    <text y="49">Path</text>
+    <text class="literal field" y="71">points[]</text>
+  </g>
+  <g id="text" class="type" transform="translate(268 189)">
+    <path d="M-24-17H24V17H-24Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="3 3"/>
+    <use href="#anchor" x="-24" y="-17"/>
+    <use href="#anchor" x="24" y="-17"/>
+    <use href="#anchor" x="-24" y="17"/>
+    <use href="#anchor" x="24" y="17"/>
+    <text y="8" style="font-size:23px">Aa</text>
+    <path d="M-18 10H18" stroke="currentColor" stroke-width="1.3"/>
+    <text y="49">Text</text>
+    <text class="literal field" y="71">string</text>
+  </g>
+</svg>

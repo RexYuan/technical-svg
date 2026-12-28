@@ -52,6 +52,7 @@ If the name is already installed, inspect the existing entry before creating ano
 | [Transcription](skills/technical-svg/references/examples/transcription-outputs.svg) | Route audio and captions along a shared output bus |
 | [Studio network](skills/technical-svg/references/examples/studio-network.svg) | Separate Wi-Fi from Ethernet with line patterns and device silhouettes |
 | [Arrival stream](skills/technical-svg/references/examples/arrival-stream.svg) | Show one event reaching two independent subscribers |
+| [Distinct rows](skills/technical-svg/references/examples/distinct-rows.svg) | Align rows above and below a filter to show which readings survive |
 | [Packet headers](skills/technical-svg/references/examples/packet-headers.svg) | Align the payload as each layer adds its header |
 | [Release gate](skills/technical-svg/references/examples/release-gate.svg) | Keep the successful path straight and route retries around the side |
 | [Parallel build](skills/technical-svg/references/examples/parallel-build.svg) | Join the test and build branches before deployment |
@@ -59,6 +60,7 @@ If the name is already installed, inspect the existing entry before creating ano
 | [Print sequence](skills/technical-svg/references/examples/print-sequence.svg) | Separate the queue receipt from the final acknowledgement |
 | [Playback states](skills/technical-svg/references/examples/playback-states.svg) | Give Stop a clear route back to Idle |
 | [Editorial swimlanes](skills/technical-svg/references/examples/editorial-swimlanes.svg) and [numbered handoffs](skills/technical-svg/references/examples/editorial-handoffs.svg) | Show the same revision by responsibility or by step |
+| [Vector editor types](skills/technical-svg/references/examples/vector-types.svg) | Give the parent class visual weight and distinguish the subclasses with small editing handles |
 | [Library schema](skills/technical-svg/references/examples/library-schema.svg) | Connect keys directly to the corresponding fields |
 | [Circular buffer](skills/technical-svg/references/examples/circular-buffer.svg) | Distinguish address order from the order of unread values |
 | [Project tree](skills/technical-svg/references/examples/project-tree.svg) | Align connectors with the directory that owns each entry |

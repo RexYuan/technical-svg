@@ -47,6 +47,7 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 - In the [transcription pipeline](examples/transcription-outputs.svg), the same waveform identifies the worker and its audio output. Use separate taps on a shared route when a producer emits several formats. Label the formats at the taps.
 - In the [studio network](examples/studio-network.svg), the router serves a phone over Wi-Fi and a wired switch over Ethernet. Attach each line to its device and pair the wireless dash pattern with a label.
 - Use the [arrival stream](examples/arrival-stream.svg) when independent consumers see the same event. The platform board and phone alert each connect directly to the stream. Neither waits for the other.
+- In [distinct rows](examples/distinct-rows.svg), align the columns above and below the funnel so readers can spot the missing duplicate. Placing Store beneath Input on the left keeps the rows together. Use a white label on the dark funnel in both themes.
 - In the [packet stack](examples/packet-headers.svg), keep the payload in place and prepend each header. The widths illustrate nesting and order. Use measured widths and include trailers for a byte layout.
 
 ## Decisions and handoffs
@@ -59,6 +60,7 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 
 ## Structure and timing
 
+- In the [vector editor hierarchy](examples/vector-types.svg), reserve the filled box for the class that defines the shared method. Give each subclass a small illustration of what makes it distinct, like the Bézier handles on Path and the selection box on Text.
 - In the [library schema](examples/library-schema.svg), alternate the sides of the key connections. Check the one and many ends, and anchor each line at the matching field row.
 - The [circular buffer](examples/circular-buffer.svg) keeps physical indices in order. Read from slot 4 across the wrap to slot 1. The next write goes to slot 2. Use separate pointers when the two positions matter.
 - In the [project tree](examples/project-tree.svg), return the branch to the root indentation after the last source file. In the [breadth-first traversal](examples/breadth-first-search.svg), peers at the same depth instead share a horizontal level.

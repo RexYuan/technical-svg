@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="371" viewBox="0 0 360 371" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Removing duplicate readings · Filter cross-section</title>
+<desc id="desc">Two identical A1 readings and one B2 arrive in a CSV. Store one of each distinct row.</desc>
+<defs>
+<style>
+svg{--paper:#ffffff;--ink:#18293c;--edge:#374b61;--soft:#f5f8fc;--line:#93a6bd;--blue:#2655bf;--teal:#08786c;--purple:#60649b;--amber:#9a4b12;--navy:#162e46;--white:#ffffff;--pale:#e9f0ff;--mint:#e4f7f1;--lilac:#eff1fb;--sand:#fff2dc}
+@media(prefers-color-scheme:dark){svg{--paper:#0d1117;--ink:#edf3fa;--edge:#b6c8de;--soft:#151e2c;--line:#7189a6;--blue:#9abaff;--teal:#55d3bc;--purple:#b7bcff;--amber:#ffc07e;--navy:#1e3e62;--white:#ffffff;--pale:#1a2f53;--mint:#103430;--lilac:#282d4d;--sand:#412b19}}
+text{font-family:"Helvetica Neue",Arial,sans-serif}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+</style>
+<marker id="head-edge" markerWidth="10" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto" refX="10" refY="4.5">
+<path d="M0 0L10 4.5L0 9Z" fill="var(--edge)"/>
+</marker>
+<marker id="head-teal" markerWidth="10" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto" refX="10" refY="4.5">
+<path d="M0 0L10 4.5L0 9Z" fill="var(--teal)"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="360" height="371" rx="0" fill="var(--paper)"/>
+<g transform="translate(56 83) scale(1)">
+<path d="M-24-30H10L24-16V30H-24ZM10-30V-16H24" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.7"/>
+<path d="M-14-13H0M-14-6H12M-14 1H9" fill="none" stroke="var(--line)" stroke-width="1.8"/>
+<rect x="-20.75" y="5" width="41.5" height="24" rx="5" fill="var(--pale)"/>
+<text x="0" y="22" fill="var(--blue)" font-size="14" font-weight="600" text-anchor="middle" class="code">csv</text>
+</g>
+<text x="56" y="138" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="middle">Input</text>
+<g transform="translate(56 290.5) scale(1.9)">
+<path d="M-13-9V9C-13 16 13 16 13 9V-9M-13-9C-13-16 13-16 13-9S-13-2-13-9M-13 0C-13 7 13 7 13 0" fill="var(--soft)" stroke="var(--teal)" stroke-width="1.7"/>
+</g>
+<text x="56" y="344" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="middle">Store</text>
+<path d="M84 83H168" fill="none" stroke="var(--edge)" stroke-width="1.8" marker-end="url(#head-edge)"/>
+<g transform="translate(226 46) scale(1)">
+<rect x="-54" y="-14" width="108" height="28" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1.3"/>
+<path d="M-4 -13L-4 13" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="-28" y="5" fill="var(--ink)" font-size="14" font-weight="600" text-anchor="middle" class="code">A1</text>
+<text x="24" y="5" fill="var(--edge)" font-size="14" font-weight="600" text-anchor="middle" class="code">18°</text>
+</g>
+<g transform="translate(226 83) scale(1)">
+<rect x="-54" y="-14" width="108" height="28" rx="4" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.3"/>
+<path d="M-4 -13L-4 13" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="-28" y="5" fill="var(--amber)" font-size="14" font-weight="600" text-anchor="middle" class="code">A1</text>
+<text x="24" y="5" fill="var(--amber)" font-size="14" font-weight="600" text-anchor="middle" class="code">18°</text>
+</g>
+<g transform="translate(226 120) scale(1)">
+<rect x="-54" y="-14" width="108" height="28" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1.3"/>
+<path d="M-4 -13L-4 13" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="-28" y="5" fill="var(--ink)" font-size="14" font-weight="600" text-anchor="middle" class="code">B2</text>
+<text x="24" y="5" fill="var(--edge)" font-size="14" font-weight="600" text-anchor="middle" class="code">21°</text>
+</g>
+<path transform="translate(33)" d="M100 160H286L215 216V234H171V216Z" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.8"/>
+<text x="226" y="187" fill="#ffffff" font-size="15" font-weight="600" text-anchor="middle">Distinct rows</text>
+<path d="M226 136V157" fill="none" stroke="var(--edge)" stroke-width="1.8" marker-end="url(#head-edge)"/>
+<path d="M226 235V255" fill="none" stroke="var(--edge)" stroke-width="1.8" marker-end="url(#head-edge)"/>
+<g transform="translate(226 272) scale(1)">
+<rect x="-54" y="-14" width="108" height="28" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1.3"/>
+<path d="M-4 -13L-4 13" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="-28" y="5" fill="var(--ink)" font-size="14" font-weight="600" text-anchor="middle" class="code">A1</text>
+<text x="24" y="5" fill="var(--edge)" font-size="14" font-weight="600" text-anchor="middle" class="code">18°</text>
+</g>
+<g transform="translate(226 309) scale(1)">
+<rect x="-54" y="-14" width="108" height="28" rx="4" fill="var(--soft)" stroke="var(--line)" stroke-width="1.3"/>
+<path d="M-4 -13L-4 13" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="-28" y="5" fill="var(--ink)" font-size="14" font-weight="600" text-anchor="middle" class="code">B2</text>
+<text x="24" y="5" fill="var(--edge)" font-size="14" font-weight="600" text-anchor="middle" class="code">21°</text>
+</g>
+<path d="M170 290.5H87" fill="none" stroke="var(--teal)" stroke-width="1.8" marker-end="url(#head-teal)"/>
+</svg>
