@@ -13,6 +13,7 @@ colors:
     secondary: "#374b61"
     surface: "#f7f9fc"
     border: "#90a2b8"
+    strong-border: "#708097"
     accent: "#2655bf"
     on-accent: "#ffffff"
     active: "#e4f7f1"
@@ -20,6 +21,9 @@ colors:
     idle: "#eff1fb"
     idle-border: "#6571a3"
     focus: "#162e46"
+    on-focus: "#ffffff"
+    warning: "#9a4b12"
+    warning-surface: "#fff2dc"
   dark:
     paper: "#0d1117"
     text: "#edf3fa"
@@ -27,6 +31,7 @@ colors:
     secondary: "#cbd8eb"
     surface: "#151e2c"
     border: "#7088a4"
+    strong-border: "#9eb1c9"
     accent: "#9abaff"
     on-accent: "#0b2046"
     active: "#103430"
@@ -34,6 +39,9 @@ colors:
     idle: "#21283e"
     idle-border: "#9ba9df"
     focus: "#1e3e62"
+    on-focus: "#ffffff"
+    warning: "#ffc07e"
+    warning-surface: "#412b19"
 typography:
   node:
     fontFamily: "Helvetica Neue, Arial, sans-serif"
@@ -67,33 +75,74 @@ components:
 
 ## Overview
 
-Give the main relationship the clearest silhouette. Use quiet surfaces, dark type, generous routing space and one focal point. The examples from uwu-display share these roles across different compositions. Map existing project tokens to these roles first.
+Make the mechanism visible. A reader should be able to point to where a choice happens, which part changed or how two things fit. Use quiet surfaces, precise linework and enough open space to follow the connections. Map project tokens to the roles below and respect established notation.
+
+## Visual benchmarks
+
+[Architecture](references/examples/architecture.svg) sets the standard. The small keypad echoes the real device. The terminal has a prompt, the agent a pulse, and the monitor a stand. The dark script joins two command sources. Its uninterrupted central axis separates local and remote control, and dotted video paths arrive at their own ports. A reader can distinguish how the monitor is controlled from how it gets a picture before reading every label.
+
+[Display states](references/examples/display-states.svg) and [verification](references/examples/verify.svg) carry one vocabulary across two different questions. The sun and moon identify power even without color. Key faces distinguish physical actions from state names. In the walk, shared arcs preserve repeated steps, the crossing gap excludes a junction, and the numbers sit beside the commands they qualify.
+
+## Choose by relationship
+
+Start with what stays fixed as the eye moves through the drawing. Give a port, row, instant in time or part outline a stable position or repeated mark. Use the strongest contrast for what the reader needs to find. Combine ideas at different scales when useful. A process can follow a single path while one step opens up to show aligned input and output records.
+
+| Reader’s question | How to arrange the drawing |
+| --- | --- |
+| Where does each connection go? | Put the source where its branches can leave cleanly. Attach lines to [device ports](references/examples/studio-network.svg) or the exact [matching fields](references/examples/library-schema.svg). Allow a route to change sides to reach its real endpoint. |
+| Who receives what? | Use a shared line with separate taps for [multiple outputs](references/examples/transcription-outputs.svg). Label each format at its tap. For a [broadcast](references/examples/arrival-stream.svg), show the common event once and let each consumer connect independently. |
+| What happens on a retry or return? | Give the usual path a straight run. Put a [retry](references/examples/release-gate.svg) in the side margin. Keep reciprocal actions close and give a [long return](references/examples/playback-states.svg) its own lane past the states it skips. |
+| Do branches meet, and why? | Keep a continuing [branch](references/examples/git-merge.svg) straight and bring the other parent into the merge. Where work must wait for **all** inputs, draw and label a [synchronization bar](references/examples/parallel-build.svg). |
+| Who acts next? | Keep participants in stable [lanes](references/examples/editorial-swimlanes.svg) for responsibility or [lifelines](references/examples/print-sequence.svg) for messages and replies. For an audit of order, align [numbered actions and owners](references/examples/editorial-handoffs.svg) in columns. |
+| What belongs together? | Use [indentation](references/examples/project-tree.svg) for ownership, [aligned levels](references/examples/breadth-first-search.svg) for equal distance and a [shared parent](references/examples/vector-types.svg) for inherited behavior. A group boundary should convey something the spacing cannot. |
+| What changed or stayed in place? | Hold the [payload](references/examples/packet-headers.svg) against one edge as headers accumulate. Keep [filtered rows](references/examples/distinct-rows.svg) in matching columns. Keep [addresses](references/examples/circular-buffer.svg) in order and show wraparound with a separate path. |
+| What coincides or overlaps? | Align [samples](references/examples/serial-timing.svg) with the edges that capture them. Plot [durations](references/examples/request-waterfall.svg) on one scale with units. When only order is known, use event rows and omit the time scale. |
+| How do parts fit or operate? | Align [controls](references/examples/transport-controller.svg) with their labels. Project the same mounting points through [exploded layers](references/examples/drive-exploded.svg) to explain fit. Use [flat views](references/examples/drive-parts.svg) to compare outlines and ports. |
+
+For an unfamiliar subject, try changing one important fact. If a skipped step, different sample time or moved connector would only require editing a caption, find a way to show that fact in the geometry. Take shape names as hints. A ring suits a rotary dial where angle matters. A strip makes the physical addresses of a circular buffer easy to scan.
 
 ## Colors
 
-Use blue to call out the sequence or a special path. Teal and indigo distinguish active and idle states. Pair each with a word, symbol, pattern or shape. For a central controller use a focus fill with light type. Match arrowheads to their edges and crossing gaps to the paper.
+Start with ink and paper. Use blue for a sequence or selected path, teal and indigo for contrasting states, and amber for an exception such as a rejected row. Choose only the roles the drawing needs. Carry the same meaning from a mark to its label and route. Pair color with a word, symbol, pattern or shape.
+
+When a controller, decision or transformation dominates, give its actual shape the navy `focus` fill. Set the primary label directly on it in white (`on-focus`) in **both** themes. Check the usable width at the text baseline inside a taper. Equal peers can share a quieter treatment with no dominant block. Use `strong-border` for essential boundaries and `border` for secondary outlines. Match arrowheads to their edges and crossing gaps to the paper.
 
 Define light defaults and override semantic classes in `@media (prefers-color-scheme: dark)` inside the SVG. Adapt the cutouts, badge text and keycaps too. Physical objects may keep material colors in both themes. Inline glyphs can inherit `currentColor`. An external image cannot depend on its host's CSS variables.
 
 ## Typography
 
-Use the literal face for commands, aliases, filenames and state names. Distinguish the word “via” from an actual hostname. Use tabular numerals on step badges. Estimate the displayed type size as font size × displayed width / viewBox width. Leave room for fallback fonts and position multiline text with explicit tspan offsets.
+Use semibold names and lighter relationship labels. Put a verb beside the segment it explains and a value beside the mark it measures. Use the literal face for commands, aliases, filenames, state identifiers and data values. Use tabular numerals on step badges. Leave room for fallback fonts and position multiline text with explicit tspan offsets.
+
+Check the smallest essential type at the narrowest embed, including step numbers and overrides at each breakpoint. For a proportional, width-constrained view, estimate `font size × displayed width / viewBox width`. Include local transforms. If height constrains the view, use the actual rendered scale.
+
+Use 12 CSS px as a review trigger when the project has no minimum. Check the actual render even above this size. At 360 px, a 14 px label in a 640-unit canvas becomes 7.9 px. The [two-phase export](references/examples/export-compact.svg) keeps 14 px labels by splitting time into two panels. Compare the ordered events before and after. For a fixed layout, state the supported width and offer a [narrow companion](references/compact.md).
 
 ## Layout and spacing
 
-Use the 4 px rhythm at final display size. Allow 12–16 px inside nodes. Leave extra space for labels between peers. Align geometry, then center asymmetric glyphs and visible text by eye. Keep the outer margin at least as wide as the largest marker or keycap overhang.
+Block out a compact drawing at its narrowest useful width. At 360 px, let it grow taller when another column would squeeze names or routes. Use the 4 px rhythm at the primary design width. Allow 12–16 px inside nodes. Align geometry, then center asymmetric glyphs and visible text by eye. Keep the outer margin at least as wide as the largest marker or keycap overhang.
+
+In the filter, Input and Store share the left margin so the rows and funnel have one uninterrupted axis. The last arrow goes back left. Use that fold when it preserves a comparison or shortens a route. If it could be mistaken for feedback, keep the destination ahead. Reserve clear lanes for labels and turns before placing secondary artwork.
+
+Use spacing to group peers. Keep the canvas open around the subject. Add a frame, heading or legend inside the drawing only when it contributes information the surrounding page and nearby labels cannot supply.
 
 ## Shapes
 
-Use circles for states, softly rounded rectangles for components and distinct outlines for annotations. Aim for 1.5–2 px strokes at the intended size. Keep line caps, joins and corner treatments consistent.
+Choose a silhouette that explains the operation. A funnel narrows where fewer rows emerge. A waveform on a worker reappears in its audio output. For abstract relationships, the trace, tree or join can carry the whole idea. Use circles for states and softly rounded rectangles for components when the domain has no more informative form. Leave standalone objects on the paper when their outlines already identify them.
+
+For a new object, draw the profile and the feature that distinguishes it from its closest neighbor. The studio switch has a row of notched sockets. The router has antennas, and its radio waves repeat on the phone. Derive these details from the subject. Skip generic icons added just to fill space.
+
+Keep the distinguishing detail as you reduce visual weight. In the vector hierarchy, Path keeps its control points and Text its selection handles. The miniatures span roughly a third of the parent’s width apiece. Their labels share a baseline. Size a new pair by visible mass, simplify interior detail first and keep labels full size. Avoid making every object an equally prominent card.
+
+Aim for 1.5–2 px strokes at the intended size. Use consistent caps and joins, crisp bends for precise branches and smooth arcs for returns. Reuse the same geometry for a recurring object. Change only the parts that change meaning.
 
 ## Components
 
-For a physical key, place the monospace label on a small rounded face over a base 2 px taller. Center it on the face. Add the action beside an unfamiliar binding. Give code literals a quieter flat background to distinguish them from keys. Reuse geometry with `defs` and `use`.
+For a key binding in a diagram, place the monospace label on a small rounded face over a base 2 px taller. Center it on the face. Add the action beside an unfamiliar binding. For physical hardware, preserve the actual engraving and proportions. Give code literals a quieter flat background to distinguish them from keys. Reuse geometry with `defs` and `use`.
 
 ## Do's and Don'ts
 
-- Check the silhouette first, then boundary joins, marker tips, crossings, type, margins and cropped content at actual size. Compare light and dark previews side by side.
-- Count repeated elements, trace every edge and verify reading order without relying on color.
+- At a glance, check what draws the eye first. If a secondary illustration wins, reduce its area or fill. If the drawing could explain an unrelated process by swapping names, bring a real part, value or operation into the geometry. Preserve standard notation where it already explains the relationship.
+- At actual size, follow the least obvious route or compare a specific pair of marks. Check the exact endpoint, direction, scale and any implied wait or dependency. Count repeated elements and verify reading order without relying on color.
+- Compare light and dark previews side by side. Check boundary joins, marker tips, crossings, label contrast, margins and cropped content.
 - Do not shrink dense labels to fit a phone. Reflow the arrangement or provide a compact companion view. Preserve the full semantics.
 - Avoid external fonts, scripts, bitmap artwork and foreignObject in portable SVGs.

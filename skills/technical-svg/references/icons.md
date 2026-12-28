@@ -14,6 +14,15 @@ For delivery, keep each reusable glyph in its own viewBox or use the project's s
 
 The [download glyph](examples/download.svg) uses `currentColor`. Embed its SVG markup inside a button labeled “Download” and keep the glyph hidden from assistive technology. Check the actual button in both themes. An external image has its own color context.
 
+For a quick approximation, supply the two host colors. The preview sets a fallback `color` on in-memory copies and leaves explicit root colors in place. This does not reproduce host selectors, inherited variables or sprite styling.
+
+```sh
+python3 "$SKILL_DIR/scripts/preview-svg.py" "$SKILL_DIR/references/examples/download.svg" \
+  --widths 16 24 32 --current-color '#18293c' '#edf3fa' --out "$(mktemp -d)"
+```
+
+For a sprite, inspect a real `use` instance. To isolate a glyph from the tools row, make a temporary copy with the original styles and shared group, retain just one glyph, remove its placement transform and set the root to a 24 × 24 viewBox and dimensions.
+
 ## Hardware illustrations
 
 Read the physical layout from the supplied device, photos or specifications. Preserve the ordering, proportions and count of controls. Keep a consistent projection. Use a base, inset and top face with a small vertical offset for depth. Place each symbol by visible mass and align the label baselines.

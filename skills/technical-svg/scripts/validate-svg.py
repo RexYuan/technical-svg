@@ -1,14 +1,40 @@
 #!/usr/bin/env python3
 """Lint standalone static SVG documents. This checks structure, not safety or geometry."""
 import argparse
-import math
 import re
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+from svg_geometry import view_box
+
 SVG = "{http://www.w3.org/2000/svg}"
-URL = re.compile(r"""url\(\s*['"]?([^'")\s]+)['"]?\s*\)""", re.I)
+CSS_ATTRIBUTES = {
+    "style", "fill", "stroke", "clip-path", "mask", "filter", "cursor", "marker",
+    "marker-start", "marker-mid", "marker-end", "color-profile", "shape-inside",
+}
+# Skip comments and ordinary strings, but keep quoted URL arguments intact.
+CSS_TOKEN = re.compile(
+    r"""/\*.*?\*/|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'"""
+    r"""|\burl\(\s*(?:"([^"]*)"|'([^']*)'|([^\s'")]+))\s*\)"""
+    r"""|(@import\b)|(@(?:-webkit-)?keyframes\b|(?<![\w-])(?:-webkit-)?animation(?:-name)?\s*:)""",
+    re.I | re.S,
+)
+
+
+def check_css(value, tag, refs, errors):
+    for token in CSS_TOKEN.finditer(value):
+        double, single, bare, imported, animation = token.groups()
+        if imported:
+            errors.append("CSS import")
+        elif animation:
+            errors.append("CSS animation outside the portable static subset")
+        elif token.lastindex:
+            target = double or single or bare or ""
+            if target.startswith("#"):
+                refs.add(target[1:])
+            else:
+                errors.append(f"nonlocal url() on <{tag}>")
 
 
 def inspect(path):
@@ -18,9 +44,7 @@ def inspect(path):
     root = ET.fromstring(raw)
     if root.tag != SVG + "svg":
         raise ValueError("Expected <svg xmlns=\"http://www.w3.org/2000/svg\">")
-    box = [float(n) for n in re.split(r"[\s,]+", root.get("viewBox", "").strip()) if n]
-    if len(box) != 4 or not all(map(math.isfinite, box)) or min(box[2:]) <= 0:
-        raise ValueError("Expected a finite viewBox with positive dimensions")
+    view_box(root)
 
     ids, refs, errors, notes = set(), set(), [], []
     for node in root.iter():
@@ -33,9 +57,8 @@ def inspect(path):
             if not ident or ident in ids or re.search(r"\s", ident):
                 errors.append(f"empty, invalid or repeated ID {ident!r}")
             ids.add(ident)
-        values = []
         if tag == "style":
-            values.append("".join(node.itertext()))
+            check_css("".join(node.itertext()), tag, refs, errors)
         for attr, value in node.attrib.items():
             attr = attr.split("}")[-1]
             if attr.lower().startswith("on"):
@@ -47,22 +70,17 @@ def inspect(path):
                     refs.add(value[1:])
                 else:
                     errors.append(f"nonlocal {attr} on <{tag}>")
-            values.append(value)
-        for value in values:
-            if re.search(r"@import\b", value, re.I):
-                errors.append("CSS import")
-            for target in URL.findall(value):
-                if target.startswith("#"):
-                    refs.add(target[1:])
-                else:
-                    errors.append(f"nonlocal url() on <{tag}>")
+            if attr in CSS_ATTRIBUTES:
+                check_css(value, tag, refs, errors)
     errors.extend(f"missing reference #{key}" for key in sorted(refs - ids))
     if root.get("aria-hidden") != "true":
         if not (root.findtext(SVG + "title", "").strip() or
-                root.get("aria-label") or root.get("aria-labelledby")):
+                root.get("aria-label", "").strip() or root.get("aria-labelledby", "").strip()):
             notes.append("check the accessible name or host alt text")
         if not root.findtext(SVG + "desc", "").strip():
             notes.append("consider a description for complex artwork")
+    if "currentcolor" in raw.lower():
+        notes.append("currentColor depends on context, verify the intended host color")
     if "prefers-color-scheme" not in raw:
         notes.append("no theme query, check both backgrounds")
     return errors, notes

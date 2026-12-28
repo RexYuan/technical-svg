@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="432" height="480" viewBox="-74.43 -2 337.5 375"
-     role="img" aria-labelledby="title desc">
+     role="img" aria-labelledby="title" aria-describedby="desc">
   <title id="title">Display states and hotkeys</title>
   <desc id="desc">Any state represents all four starting states. F16 (PC) selects pc:on and F18 (Mac) selects mac:on. F17 (Power) switches the selected output between on and off.</desc>
   <defs>

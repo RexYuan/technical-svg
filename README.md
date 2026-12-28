@@ -3,12 +3,16 @@
 A personal Codex skill for drawing and refining editable SVG diagrams, technical illustrations and icon families. Bring a sketch, a transition table, a README or a codebase. The skill preserves approved layouts, checks relationships against the source and previews the result on light and dark backgrounds.
 
 <p align="center">
-  <img src="skills/technical-svg/references/examples/tools.svg" width="208" alt="Align, connect and stack icons drawn on a shared grid.">
+  <img src="skills/technical-svg/references/examples/architecture.svg" width="560" alt="Two command sources control one shared monitor. A central DDC route runs between the two separate HDMI video paths.">
 </p>
+
+[Read the paths in text](skills/technical-svg/references/compact.md#shared-monitor)
 
 ## Use it
 
 > Use $technical-svg to diagram the request path in this repository. Distinguish control flow from data transfer. Keep it legible at 640 and 360 pixels.
+
+> Use $technical-svg to review this diagram at desktop and phone widths. Report findings before editing.
 
 > Use $technical-svg to polish this state machine. Preserve the grid, numbered transitions and self-loops. Check both themes.
 
@@ -37,6 +41,10 @@ If the name is already installed, inspect the existing entry before creating ano
 ## How it works
 
 [SKILL.md](skills/technical-svg/SKILL.md) describes the workflow and when to use it. [DESIGN.md](skills/technical-svg/DESIGN.md) holds the default palette, type, spacing, shape and component rules in the [Google Labs format](https://github.com/google-labs-code/design.md). The target project’s design guidance takes precedence over these defaults.
+
+## Reference gallery
+
+The [shared monitor architecture](skills/technical-svg/references/examples/architecture.svg) sets the visual standard. The state overview and verification walk show how the same visual language can answer different questions.
 
 | Example | What to borrow |
 | --- | --- |
@@ -70,7 +78,7 @@ If the name is already installed, inspect the existing entry before creating ano
 | [Transport controller](skills/technical-svg/references/examples/transport-controller.svg) | Align key symbols, leader lines and action labels |
 | [Exploded drive](skills/technical-svg/references/examples/drive-exploded.svg) and [drive parts](skills/technical-svg/references/examples/drive-parts.svg) | Compare assembled alignment with individual part outlines |
 
-The first four examples come from [uwu-display](https://github.com/RexYuan/uwu-display). They are bundled here so the skill works without a second checkout.
+The first four examples come from [uwu-display](https://github.com/RexYuan/uwu-display). They are bundled here so the skill works without a second checkout. For narrow screens, see the [routing summary and ordered table](skills/technical-svg/references/compact.md).
 
 ## Check a drawing
 
@@ -84,3 +92,16 @@ python3 "$skill/scripts/preview-svg.py" "$skill/references/examples/display-stat
 ```
 
 Each PNG shows light on the left and dark on the right. The checker flags structural problems such as duplicate IDs and missing references. Inspect the renders for clipped text, arrow placement and contrast. Use trusted input. The checker does not sanitize untrusted files.
+
+The preview uses external images with automatic height. It estimates the canvas from absolute SVG dimensions or the viewBox. Pass `--height 80` for a fixed 80 px host. Check CSS-dependent sizes and inline components in the actual host. Choose a fresh output directory on each run. Existing files are protected.
+
+## Test the skill
+
+Run these from the repository root. The first command works offline without a browser. The second also exercises headless Chrome with an isolated profile.
+
+```sh
+python3 -m unittest discover -s tests -v
+SVG_BROWSER_TESTS=1 python3 -m unittest discover -s tests -v
+```
+
+See [manual workflow checks](tests/workflows.md) for evaluating reviews and reference saves in a disposable checkout.

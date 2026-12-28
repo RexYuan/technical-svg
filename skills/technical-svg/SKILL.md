@@ -1,42 +1,49 @@
 ---
 name: technical-svg
-description: Draw, refine and review editable SVG diagrams, technical illustrations and icons. Use for architecture, state machines, flows, sequence diagrams and light/dark variants. Also use when the user asks to save a selected or recently created SVG as a reusable reference, for example “save this as a reference”.
+description: Draw, refine and review editable SVG diagrams, technical illustrations and icons. Use for architecture, graphs, state machines, sequences, data structures, timing charts, hardware and light/dark variants. Also use when asked to save a selected or recently created SVG as a reusable reference.
 ---
 
 # Technical SVG
 
-Make the relationship or silhouette easy to recognize at the size the reader will see. Preserve the user's chosen layout, terminology and existing visual identity. Use the bundled style for unspecified choices.
+Make the relationship or silhouette easy to recognize at the size the reader will see. Preserve the user's chosen layout, terminology and existing visual identity. Use the bundled style for unspecified choices. A technically correct drawing still needs a visual idea specific to its subject.
 
-## Save a reference
+## Choose the task
 
-When the user says **“save this as a reference”** about an SVG or **“$technical-svg save this”**, follow this workflow instead of redrawing the artwork. Praise alone, saving a project file and using an image as inspiration for the current task do not request a library update.
-
-1. Use the selected SVG or the clear latest result. Resolve the editable source from the conversation and files. If several candidates remain, ask which one. Respect requests to save only a lesson.
-2. Resolve any symlinks to this SKILL.md and locate the skill's own Git checkout. If there is no editable checkout, ask where to save it. Check Git status before editing. Leave the source project untouched. Inspect the SVG, including metadata, for private details and reuse restrictions. If unsuitable for a public library, keep only a generic lesson and explain why.
-3. Compare the rendering with existing examples. For a distinct example, copy the original SVG to `references/examples/` with a descriptive, unused filename. Reuse an existing match. Never overwrite another example or add an identical copy.
-4. Link the example from the relevant guide below and describe what works, when to use it and what is specific to this example. Keep the repository README's gallery current. Update DESIGN.md only for a general visual rule and SKILL.md only for workflow changes. Preserve approved conventions.
-5. Follow [the output checks](#check-the-output) for new artwork. Verify links and run the skill repository's tests. Review and locally commit only this update in the skill repository unless the user says otherwise. Leave unrelated staged edits alone. Skip empty commits. Push only on explicit request.
-
-Report what was saved, the reusable lesson and the local commit, or say what prevented the save.
+- **Review only.** Follow the subject and output checks below on the existing artwork. Keep renders outside the project. Report findings in order of impact, with the affected file, width, theme, evidence and recommended fix. Separate observed problems from assumptions. Leave sources and the library untouched unless asked to edit.
+- **Draw or refine.** Follow the workflow below. When an approved layout fails at a required width, preserve it and supply a companion view.
+- **Save a reference.** For an explicit request such as “save this as a reference” or “$technical-svg save this”, follow [the library workflow](references/saving.md). Praise, project file saves and requests to use an image as inspiration do not trigger a library update.
 
 ## Start from the subject
 
 - Identify the reader's question, target dimensions and embedding context. Read the relevant code, data or spec. List the connections, states or distinguishing details that the drawing must preserve.
 - For a revision, look at the rendered original. Separate changes to content, layout and styling. When asked for polish, keep the topology, ordering and approved composition. If a new layout would help, explain the constraint before discarding an approved one.
-- Read any applicable `DESIGN.md` in the target project and use [the bundled DESIGN.md](DESIGN.md) for unspecified choices. Leave the project’s design file untouched unless asked to change it. Choose the closest example below and inspect its source and rendering. Adapt its conventions to the current subject. Keep example-specific labels, device shapes, paths and brand marks out of unrelated work.
+- Read any applicable `DESIGN.md` in the target project and use [the bundled DESIGN.md](DESIGN.md) for unspecified choices. Leave the project’s design file untouched unless asked to change it. Keep example-specific labels, device shapes, paths and brand marks out of unrelated work.
+
+## Choose the composition
+
+Use [architecture.svg](references/examples/architecture.svg) as the primary quality benchmark. For states and walks, study [display-states.svg](references/examples/display-states.svg) and [verify.svg](references/examples/verify.svg) together. Inspect the relevant source and rendering before drawing. Match the care in their [silhouettes, routes and labels](DESIGN.md#visual-benchmarks) across subjects.
+
+For a new diagram, decide what the reader should be able to **trace, compare or locate**. Use the [composition guide](DESIGN.md#choose-by-relationship) to find a reference with a similar relationship, even in a different field. Borrow the geometry that answers the question. A revision history can use merge lanes to show ancestry or aligned text lines to show exactly what changed.
+
+When the layout is open, compare plausible arrangements before detailing one. Favor the one that makes the hardest case easy to follow while preserving measurements, notation and physical order. Deliver one view unless alternatives or complementary views serve the request.
+
+Before styling, place the feature that makes the subject recognizable. It might be a real connector, a repeated slice of data or the precise point where paths rejoin. Draw it directly. Use the construction notes for the parts you need.
 
 | Work | Guidance and examples |
 | --- | --- |
-| Architecture, flowcharts, sequence diagrams | [Diagram construction](references/diagrams.md) and [shared monitor architecture](references/examples/architecture.svg) |
-| State machines, numbered walks | [Diagram construction](references/diagrams.md), [summary](references/examples/display-states.svg) and [complete walk](references/examples/verify.svg) |
-| Icons and hardware | [Icon construction](references/icons.md), [icon family](references/examples/tools.svg) and [keypad](references/examples/uwu-layout.svg) |
+| Architecture, networks and pipelines | [Flows and ports](references/diagrams.md#architecture-and-flows), [systems and routing](references/diagrams.md#systems-and-routing) and [cache decision](references/examples/tile-cache.svg) |
+| Branches, dependencies and ownership | [Decisions and handoffs](references/diagrams.md#decisions-and-handoffs) |
+| Hierarchies, records, memory and traces | [Structure and timing](references/diagrams.md#structure-and-timing) |
+| Sequence diagrams | [Event list](references/diagrams.md#sequence-diagrams), [full sequence](references/examples/export.svg) and [compact sequence](references/examples/export-compact.svg) |
+| State machines, numbered walks | [Transitions and loops](references/diagrams.md#finite-state-machines) and [custom project style](references/examples/reservation.svg) |
+| Icons and hardware | [Icon construction](references/icons.md), [icon family](references/examples/tools.svg), [inline glyph](references/examples/download.svg) and [keypad](references/examples/uwu-layout.svg) |
 
 ## Draw and deliver
 
-1. Block out the content at the intended rendered width. Reserve space for labels, ports, loops and outer margins before routing. Keep the main path obvious at a glance.
+1. Block out the content at the intended width and check the narrowest embed. If essential type falls below the project’s minimum (default review trigger of 12 CSS px), review the layout using [the sizing guidance](DESIGN.md#typography). Reserve space for labels, ports, loops and outer margins before routing. Keep the main path obvious at a glance.
 2. Author the requested vector source. Default to standalone SVG using a viewBox, editable text, internal CSS and descriptive groups. Respect source formats and build systems already in use. Keep related art consistent across files.
-3. For standalone diagrams include a meaningful title, short description and accessible name. In a README add useful alt text and a relative image path. Include a text equivalent nearby if following the drawing is essential. For inline icons, label the control and hide a redundant glyph from assistive technology.
-4. Run the checks below. Inspect the PNGs visually, correct the source, and rerender affected views. Trace every connector and verify labels against the original content. If small versions fail, simplify or split the view without losing information.
+3. For standalone diagrams give the title and description separate IDs. Use `role="img"`, `aria-labelledby` for the title and `aria-describedby` for the description. In a README add useful alt text and a relative image path. Include a text equivalent nearby if following the drawing is essential. For inline icons, label the control and hide a redundant glyph from assistive technology.
+4. Run the checks below. Inspect the PNGs beside the relevant reference at the intended scale. Apply the [visual review](DESIGN.md#dos-and-donts) and answer the reader’s question from the drawing alone. Trace every connector and verify labels against the source. Correct and rerender affected views. If small versions fail, simplify or split the view without losing information.
 5. Return the editable files and requested integration. Keep temporary renders out of the user's repository unless requested. State what was actually checked, any missing visual checks and important assumptions.
 
 ## Check the output
@@ -49,4 +56,8 @@ preview_dir=$(mktemp -d)
 python3 "$SKILL_DIR/scripts/preview-svg.py" diagram.svg --out "$preview_dir" --widths 720 360
 ```
 
-Use the real embed width in place of 720. For standalone icons try `--widths 16 24 32`. The checker uses Python 3 and checks a portable static subset. It cannot establish rendering quality or semantic correctness. The preview tool uses local Chrome or Chromium with a disposable profile. Set `CHROME_BIN` if needed. If unavailable, use another available SVG renderer and check both themes where supported. See [review criteria](DESIGN.md#dos-and-donts) before signing off.
+Use the actual embed widths. The preview assumes an external image with automatic height. For a fixed-height host, pass `--height`. For inline icons, [simulate the host colors](references/icons.md#preview-an-inline-glyph) and check the real component. A sprite needs a visible `use` instance.
+
+Use trusted artwork. The Python 3 checker lints a portable static subset. It cannot establish safety, geometry or semantic correctness. The preview uses local Chrome or Chromium with a disposable profile. Set `CHROME_BIN` if needed. If unavailable, use another SVG renderer and check both themes where supported.
+
+On macOS under Codex Seatbelt, use the approved execution path outside that sandbox for browser previews and browser tests. Even headless Chrome can crash during startup inside it. Let the preview process exit on its own. If startup fails, stop the batch and diagnose the first failure before retrying.

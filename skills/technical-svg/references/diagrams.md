@@ -2,7 +2,7 @@
 
 ## Architecture and flows
 
-Sketch a directed list of producers, transformations and consumers. Place the most important join on a central axis. Let parallel sources enter through separate ports. Align peers to a common edge, even when one needs two lines of type. In [architecture.svg](examples/architecture.svg), the central path is vertical, leaving the two side paths free for device-specific labels.
+Sketch a directed list of producers, transformations and consumers. Place the most important join on a central axis. Let parallel sources enter through separate ports. Align peers to a common edge, even when one needs two lines of type. In [architecture.svg](examples/architecture.svg), the central path is vertical, leaving the two side paths free for device-specific labels. Typeset the hostname `diy` as a literal and keep “via” in the surrounding prose. [Narrow companions](compact.md) show how to preserve the paths when the layout is fixed.
 
 In the [tile cache](examples/tile-cache.svg), the highlighted cell of the input map is the exact tile returned at the bottom. Both instances share one drawing. The hit and miss branches end at separate ports on the same return node. Only a miss writes to the cache. Trace both routes and check that the short path bypasses the write.
 
@@ -23,7 +23,7 @@ For a self-loop, pick two different points on the same circle. Draw the long ext
 
 For any shape, choose separate boundary points and extend the curve outside the node before returning. In [seat reservations](examples/reservation.svg), a fictional ticketing product uses amber, ticket silhouettes and Arial. Seat B12 stays on the same perforated stub while its status changes. Preserve those project conventions. The renewal loop enters the right side of Held, expiry and cancellation share a return to Free, and payment leads to Sold. The incoming start arrow is intentional.
 
-Trace the numbers in order. The destination of step i must be the source of step i+1. Cross-check each pair against the source table. A repeated step is meaningful even when its arrow is shared.
+Keep peer order stable across related views when possible. The existing overview puts PC on the left and the walk puts Mac there. Preserve approved layouts and compare by state name. Trace the numbers in order. The destination of step i must be the source of step i+1. Cross-check each pair against the source table. A repeated step is meaningful even when its arrow is shared.
 
 ## Sequence diagrams
 

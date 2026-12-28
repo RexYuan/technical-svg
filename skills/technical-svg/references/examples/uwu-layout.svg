@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="528" height="220" viewBox="0 0 528 220" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="220" viewBox="0 0 528 220" role="img" aria-labelledby="title" aria-describedby="desc">
   <title id="title">Wooting UwU display controls</title>
   <desc id="desc">From left to right, F16 selects Windows, F17 toggles display sleep and F18 selects Mac. The three smaller buttons, F19 through F21, remain available for other uses.</desc>
 

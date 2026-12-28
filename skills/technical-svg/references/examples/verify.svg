@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="752" viewBox="0 0 920 752"
-     role="img" aria-labelledby="title desc">
+     role="img" aria-labelledby="title" aria-describedby="desc">
   <title id="title">All 16 steps of the live display test</title>
   <desc id="desc">Start at mac:on and follow steps 1 through 16. Steps 1 and 8 repeat an awake selection. The outer arcs put the display to sleep and the inner arcs wake it. Steps 7 and 14 switch from a sleeping output. Steps 15 and 16 switch between awake outputs.</desc>
   <defs>

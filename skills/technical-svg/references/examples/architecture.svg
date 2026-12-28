@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 572 715"
-     role="img" aria-labelledby="title desc">
+     role="img" aria-labelledby="title" aria-describedby="desc">
   <title id="title">How the Mac controls a monitor shared with Windows</title>
   <desc id="desc">The Wooting UwU sends F16 through F18 over USB to the Swift login agent. The agent and Terminal both run uwu-display.zsh on the Mac. The script manages the Mac output locally, runs Windows display tasks over SSH via diy, and selects the Samsung G80HS input through BetterDisplay DDC. The Mac supplies video on HDMI 1 and Windows on HDMI 2.</desc>
   <defs>

@@ -1,0 +1,102 @@
+"""Check the relationships in the reference gallery against their text equivalents."""
+import math
+import re
+import unittest
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SKILL = ROOT / "skills" / "technical-svg"
+REFS = SKILL / "references"
+
+
+def rows(guide, columns):
+    for line in (REFS / guide).read_text(encoding="utf-8").splitlines():
+        if re.match(r"^\| \d+ \|", line):
+            cells = [cell.strip(" `") for cell in line.strip("|").split("|")]
+            if len(cells) == columns:
+                yield tuple(cells)
+
+
+class ReferenceTests(unittest.TestCase):
+    def test_local_links_and_gallery(self):
+        readme = ROOT / "README.md"
+        for path in [readme, *SKILL.rglob("*.md")]:
+            for link in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
+                if "://" in link:
+                    continue
+                name, _, anchor = link.partition("#")
+                target = path.parent / name if name else path
+                self.assertTrue(target.is_file(), (path, link))
+                if anchor:
+                    headings = re.findall(r"^#+ (.+)$", target.read_text(encoding="utf-8"), re.M)
+                    slugs = [re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
+                             for title in headings]
+                    self.assertIn(anchor, slugs, (path, link))
+        gallery = readme.read_text(encoding="utf-8")
+        for example in (REFS / "examples").glob("*.svg"):
+            self.assertIn(example.relative_to(ROOT).as_posix(), gallery)
+
+    def test_sequence_messages(self):
+        expected = list(rows("diagrams.md", 4))
+        self.assertEqual(len(expected), 8)
+        for name in ["export.svg", "export-compact.svg"]:
+            with self.subTest(name=name):
+                root = ET.parse(REFS / "examples" / name).getroot()
+                actual = []
+                last_y = 0
+                for phase in root.findall("{*}g"):
+                    lanes = {label.get("x"): label.text for label in phase.findall("{*}text")
+                             if label.get("class") in {"participant", "on-focus"}}
+                    for message in phase.findall("{*}g"):
+                        arrow = message.find("{*}path")
+                        start, y, end = re.fullmatch(r"M(\d+) (\d+)H(\d+)", arrow.get("d")).groups()
+                        self.assertLess(last_y, int(y))
+                        self.assertLess(int(y), int(root.get("height")))
+                        last_y = int(y)
+                        number = message.get("id").split("-")[-1]
+                        job = message.find("{*}use[@href='#job']")
+                        self.assertEqual(job is not None, number in {"3", "5", "7"})
+                        actual.append((number, lanes[start], message.findtext("{*}text"), lanes[end]))
+                        self.assertEqual("reply" in arrow.get("class").split(), int(start) > int(end))
+                self.assertEqual(actual, expected)
+
+    def test_walk_continuity_and_commands(self):
+        root = ET.parse(REFS / "examples/verify.svg").getroot()
+        centers = {(float(node.get("x")), float(node.get("y"))): label.text.strip("[]")
+                   for node, label in zip(root.findall("{*}use"), root.findall("{*}text"))}
+        self.assertEqual(len(centers), 4)
+
+        def state(x, y):
+            distance, name = min((math.hypot(x - cx, y - cy), name)
+                                 for (cx, cy), name in centers.items())
+            self.assertAlmostEqual(distance, 76, delta=1)
+            return name
+
+        steps = {}
+        for group in root.findall("{*}g[@id]"):
+            # These reference paths use absolute coordinates and a 76-unit state radius.
+            coords = [float(v) for v in re.findall(r"-?[\d.]+", group.find("{*}path").get("d"))]
+            source, target = state(*coords[:2]), state(*coords[-2:])
+            numbers = [int(n.text) for n in group.findall("{*}g/{*}text")]
+            commands = [n.text for n in group.findall("{*}text")]
+            if len(commands) == 1:
+                commands *= len(numbers)
+            self.assertEqual(len(numbers), len(commands))
+            for number, command in zip(numbers, commands):
+                self.assertNotIn(number, steps)
+                steps[number] = source, command, target
+        self.assertEqual(sorted(steps), list(range(1, 17)))
+        cursor = "mac:on"
+        actual = []
+        for i in sorted(steps):
+            source, command, target = steps[i]
+            self.assertEqual(source, cursor, i)
+            host, power = source.split(":")
+            toggled = host + (":off" if power == "on" else ":on")
+            self.assertEqual(target, toggled if command == "power" else command + ":on", i)
+            actual.append((str(i), command, target))
+            cursor = target
+        self.assertEqual(actual, list(rows("compact.md", 3)))
+        self.assertEqual(len(set(steps.values())), 12)
+        self.assertEqual(cursor, "mac:on")
