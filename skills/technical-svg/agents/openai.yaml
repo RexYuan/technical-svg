@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technical SVG"
+  short_description: "Design and check SVG diagrams, illustrations and icons"
+  default_prompt: "Use $technical-svg to draw a clear, accurate SVG for this project and check it at its intended size in light and dark modes."
