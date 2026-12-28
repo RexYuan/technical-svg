@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="604" viewBox="0 0 640 604"
+     role="img" aria-labelledby="title" aria-describedby="desc">
+  <title id="title">One export job, two deliveries</title>
+  <desc id="desc">The client receives 202 Accepted after the queue returns job ID 42. The worker requests a retry on the first delivery and acknowledges the second. Dashed horizontal arrows are replies.</desc>
+  <defs>
+    <style>
+      text { font: 600 15px 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; fill: #18293c }
+      .paper { fill: #fff }
+      .box { fill: #f7f9fc; stroke: #90a2b8; stroke-width: 1.5 }
+      .focus { fill: #162e46; stroke: #162e46; stroke-width: 1.5 }
+      .on-focus { fill: #fff }
+      .device { fill: none; stroke: #263e59; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round }
+      .accent { stroke: #2655bf }
+      .queue { fill: none; stroke: #bcd8ee; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round }
+      .edge { fill: none; stroke: #374b61; stroke-width: 1.75; marker-end: url(#tip) }
+      .tip { fill: #374b61 }
+      .label { font-size: 14px; font-weight: 500; fill: #374b61 }
+      .lane { stroke: #90a2b8; stroke-width: 1.5; stroke-dasharray: 2 5; stroke-linecap: round }
+      .reply { stroke-dasharray: 5 4 }
+      .id { fill: #e8efff }
+      .serial { fill: #2655bf; font: 600 14px ui-monospace, Menlo, Consolas, monospace }
+      .success { stroke: #0a8172 }
+      @media (prefers-color-scheme: dark) {
+        text { fill: #edf3fa }
+        .paper { fill: #0d1117 }
+        .box { fill: #151e2c; stroke: #7088a4 }
+        .focus { fill: #1e3e62; stroke: #89b9f0 }
+        .device { stroke: #cad8eb }
+        .accent { stroke: #9abaff }
+        .edge { stroke: #afc1d5 }
+        .tip { fill: #afc1d5 }
+        .label { fill: #cbd8eb }
+        .lane { stroke: #7088a4 }
+        .id { fill: #243755 }
+        .serial { fill: #a9c6ff }
+        .success { stroke: #48c8b1 }
+      }
+    </style>
+    <marker id="tip" markerUnits="userSpaceOnUse" orient="auto" refX="10" refY="4.5" markerWidth="10" markerHeight="9">
+      <path class="tip" d="M0 0L10 4.5L0 9Z"/>
+    </marker>
+    <g id="job">
+      <rect class="id" x="-18" y="-11" width="36" height="22" rx="4"/>
+      <text class="serial" y="5">#42</text>
+    </g>
+    <g id="client" class="device">
+      <rect x="-14" y="-11" width="28" height="22" rx="3"/>
+      <path d="M-14-4H14M-10-7.5h1M-6-7.5h1"/>
+      <path class="accent" d="M-7 3H6M2-1L6 3L2 7"/>
+    </g>
+    <g id="api" class="device">
+      <path d="M-9-11h-4v22h4M9-11h4v22H9"/>
+      <path class="accent" d="M-8 0h3l3-6 4 12 3-6h3"/>
+    </g>
+    <g id="queue" class="queue">
+      <path d="M-15 1v9h30V1M-10 5V-8h5V5M-2 5V-8h5V5"/>
+      <path stroke="#fff" d="M6 4l3-13 5 1-3 13Z"/>
+    </g>
+    <g id="worker" class="device">
+      <path d="M-3-12h6l1 4 4-1 3 5-3 3v2l3 3-3 5-4-1-1 4h-6l-1-4-4 1-3-5 3-3v-2l-3-3 3-5 4 1Z"/>
+      <circle class="accent" r="3.5"/>
+    </g>
+  </defs>
+  <rect class="paper" width="100%" height="100%"/>
+
+  <g id="export">
+    <path class="lane" d="M80 88V340"/>
+    <rect class="box" x="16" y="20" width="128" height="68" rx="8"/>
+    <use href="#client" x="80" y="42"/>
+    <text class="participant" x="80" y="75">Client</text>
+    <path class="lane" d="M240 88V340"/>
+    <rect class="box" x="176" y="20" width="128" height="68" rx="8"/>
+    <use href="#api" x="240" y="42"/>
+    <text class="participant" x="240" y="75">API</text>
+    <path class="lane" d="M400 88V580"/>
+    <rect class="focus" x="336" y="20" width="128" height="68" rx="8"/>
+    <use href="#queue" x="400" y="42"/>
+    <text class="on-focus" x="400" y="75">Queue</text>
+    <path class="lane" d="M560 88V580"/>
+    <rect class="box" x="496" y="20" width="128" height="68" rx="8"/>
+    <use href="#worker" x="560" y="42"/>
+    <text class="participant" x="560" y="75">Worker</text>
+    <g id="message-1">
+      <path class="edge" d="M80 148H240"/>
+      <text class="label" x="160" y="135">Submit export</text>
+    </g>
+    <g id="message-2">
+      <path class="edge" d="M240 208H400"/>
+      <text class="label" x="320" y="195">Enqueue job</text>
+    </g>
+    <g id="message-3">
+      <path class="edge reply" d="M400 268H240"/>
+      <text class="label" x="299" y="255">Job ID</text>
+      <use href="#job" x="344" y="250"/>
+    </g>
+    <g id="message-4">
+      <path class="edge reply" d="M240 328H80"/>
+      <text class="label" x="160" y="315">202 Accepted</text>
+    </g>
+    <g id="message-5">
+      <path class="edge" d="M400 388H560"/>
+      <text class="label" x="459" y="375">Deliver job</text>
+      <use href="#job" x="520" y="370"/>
+    </g>
+    <g id="message-6">
+      <path class="edge reply" d="M560 448H400"/>
+      <text class="label" x="491" y="435">Retry later</text>
+      <path class="device accent" transform="translate(442 430)" d="M5 4A7 7 0 1 0-6-4L-6-9M-6-4H-1"/>
+    </g>
+    <g id="message-7">
+      <path class="edge" d="M400 508H560"/>
+      <text class="label" x="459" y="495">Redeliver job</text>
+      <use href="#job" x="528" y="490"/>
+    </g>
+    <g id="message-8">
+      <path class="edge reply" d="M560 568H400"/>
+      <text class="label" x="491" y="555">Acknowledge</text>
+      <path class="device success" transform="translate(432 550)" d="M-7 0L-2 5L7-5"/>
+    </g>
+  </g>
+</svg>

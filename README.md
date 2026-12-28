@@ -45,6 +45,10 @@ If the name is already installed, inspect the existing entry before creating ano
 | [Verification walk](skills/technical-svg/references/examples/verify.svg) | Sixteen numbered steps, shared edges and circular self-loops |
 | [Hardware](skills/technical-svg/references/examples/uwu-layout.svg) | Physical proportions and keycap construction |
 | [Icons](skills/technical-svg/references/examples/tools.svg) | Shared geometry, weight and adaptive accents |
+| [Export](skills/technical-svg/references/examples/export.svg) and [compact export](skills/technical-svg/references/examples/export-compact.svg) | One retry sequence at 640 and 360 px, with [eight shared events](skills/technical-svg/references/diagrams.md#sequence-diagrams) |
+| [Map tile cache](skills/technical-svg/references/examples/tile-cache.svg) | A highlighted cell that reappears as the returned map tile |
+| [Seat reservation](skills/technical-svg/references/examples/reservation.svg) | A fixed seat stub, changing ticket status and a renewal loop |
+| [Download](skills/technical-svg/references/examples/download.svg) | An inline glyph with [host color previews](skills/technical-svg/references/icons.md#preview-an-inline-glyph) |
 
 The first four examples come from [uwu-display](https://github.com/RexYuan/uwu-display). They are bundled here so the skill works without a second checkout.
 

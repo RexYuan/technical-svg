@@ -10,6 +10,10 @@ In [tools.svg](examples/tools.svg) the three silhouettes use the same stroke and
 
 For delivery, keep each reusable glyph in its own viewBox or use the project's sprite system. If inserting several SVGs inline, namespace IDs and fragment references. For icon-only buttons, put the action name on the control. When an adjacent label already conveys the action, hide the glyph from assistive technology.
 
+## Preview an inline glyph
+
+The [download glyph](examples/download.svg) uses `currentColor`. Embed its SVG markup inside a button labeled “Download” and keep the glyph hidden from assistive technology. Check the actual button in both themes. An external image has its own color context.
+
 ## Hardware illustrations
 
 Read the physical layout from the supplied device, photos or specifications. Preserve the ordering, proportions and count of controls. Keep a consistent projection. Use a base, inset and top face with a small vertical offset for depth. Place each symbol by visible mass and align the label baselines.
