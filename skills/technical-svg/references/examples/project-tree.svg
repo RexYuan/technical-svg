@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="365" viewBox="0 0 360 365" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Audio project layout · Indented tree</title>
+<desc id="desc">The studio root holds README.md, package.json and src. Only main.ts and audio.ts live inside src.</desc>
+<defs>
+<style>
+svg{--paper:#ffffff;--ink:#18293c;--edge:#374b61;--soft:#f5f8fc;--line:#93a6bd;--blue:#2655bf;--teal:#08786c;--purple:#60649b;--amber:#9a4b12;--navy:#162e46;--white:#ffffff;--pale:#e9f0ff;--mint:#e4f7f1;--lilac:#eff1fb;--sand:#fff2dc}
+@media(prefers-color-scheme:dark){svg{--paper:#0d1117;--ink:#edf3fa;--edge:#b6c8de;--soft:#151e2c;--line:#7189a6;--blue:#9abaff;--teal:#55d3bc;--purple:#b7bcff;--amber:#ffc07e;--navy:#1e3e62;--white:#ffffff;--pale:#1a2f53;--mint:#103430;--lilac:#282d4d;--sand:#412b19}}
+text{font-family:"Helvetica Neue",Arial,sans-serif}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+</style>
+</defs>
+<rect x="0" y="0" width="360" height="365" rx="0" fill="var(--paper)"/>
+<path d="M56 53V299Q56 308 65 308H91M56 101H91M106 119V192Q106 201 115 201H141M106 151H141M56 251H91" fill="none" stroke="var(--line)" stroke-width="1.9"/>
+<g transform="translate(56 36) scale(0.73)">
+<path d="M-18 13V-13H-5L0-8H18V13Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+<path d="M-18 13L-15-4H21L18 13Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+</g>
+<text x="80" y="41" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start" class="code">studio/</text>
+<g transform="translate(106 101) scale(0.73)">
+<path d="M-18 13V-13H-5L0-8H18V13Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+<path d="M-18 13L-15-4H21L18 13Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+</g>
+<text x="130" y="106" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start" class="code">src/</text>
+<g transform="translate(155 151) scale(0.77)">
+<path d="M-11-15H3L11-7V15H-11ZM3-15V-7H11" fill="var(--soft)" stroke="var(--blue)" stroke-width="1.6"/>
+<path d="M-6-2H6M-6 3H6M-6 8H2" fill="none" stroke="var(--blue)" stroke-width="1.5"/>
+</g>
+<text x="179" y="156" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start" class="code">main.ts</text>
+<g transform="translate(155 201) scale(0.77)">
+<path d="M-11-15H3L11-7V15H-11ZM3-15V-7H11" fill="var(--soft)" stroke="var(--blue)" stroke-width="1.6"/>
+<path d="M-6-2H6M-6 3H6M-6 8H2" fill="none" stroke="var(--blue)" stroke-width="1.5"/>
+</g>
+<text x="179" y="206" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start" class="code">audio.ts</text>
+<g transform="translate(106 251) scale(0.77)">
+<path d="M-11-15H3L11-7V15H-11ZM3-15V-7H11" fill="var(--soft)" stroke="var(--blue)" stroke-width="1.6"/>
+<path d="M-6-2H6M-6 3H6M-6 8H2" fill="none" stroke="var(--blue)" stroke-width="1.5"/>
+</g>
+<text x="130" y="256" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start" class="code">README.md</text>
+<g transform="translate(106 308) scale(0.77)">
+<path d="M-11-15H3L11-7V15H-11ZM3-15V-7H11" fill="var(--soft)" stroke="var(--blue)" stroke-width="1.6"/>
+<path d="M-6-2H6M-6 3H6M-6 8H2" fill="none" stroke="var(--blue)" stroke-width="1.5"/>
+</g>
+<text x="130" y="313" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start" class="code">package.json</text>
+</svg>

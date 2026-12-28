@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Six-slot circular buffer · Linear memory</title>
+<desc id="desc">The unread values are A, B, C, D in order. Read at slot 4. Write next at slot 2. Indices wrap from 5 to 0.</desc>
+<defs>
+<style>
+svg{--paper:#ffffff;--ink:#18293c;--edge:#374b61;--soft:#f5f8fc;--line:#93a6bd;--blue:#2655bf;--teal:#08786c;--purple:#60649b;--amber:#9a4b12;--navy:#162e46;--white:#ffffff;--pale:#e9f0ff;--mint:#e4f7f1;--lilac:#eff1fb;--sand:#fff2dc}
+@media(prefers-color-scheme:dark){svg{--paper:#0d1117;--ink:#edf3fa;--edge:#b6c8de;--soft:#151e2c;--line:#7189a6;--blue:#9abaff;--teal:#55d3bc;--purple:#b7bcff;--amber:#ffc07e;--navy:#1e3e62;--white:#ffffff;--pale:#1a2f53;--mint:#103430;--lilac:#282d4d;--sand:#412b19}}
+text{font-family:"Helvetica Neue",Arial,sans-serif}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+</style>
+<marker id="head-blue" markerWidth="10" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto" refX="10" refY="4.5">
+<path d="M0 0L10 4.5L0 9Z" fill="var(--blue)"/>
+</marker>
+<marker id="head-teal" markerWidth="10" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto" refX="10" refY="4.5">
+<path d="M0 0L10 4.5L0 9Z" fill="var(--teal)"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="360" height="360" rx="0" fill="var(--paper)"/>
+<rect x="27" y="149" width="46" height="59" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+<text x="50" y="184" fill="var(--ink)" font-size="18" font-weight="600" text-anchor="middle" class="code">C</text>
+<text x="50" y="234" fill="var(--edge)" font-size="14" font-weight="600" text-anchor="middle" class="code">0</text>
+<rect x="79" y="149" width="46" height="59" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+<text x="102" y="184" fill="var(--ink)" font-size="18" font-weight="600" text-anchor="middle" class="code">D</text>
+<text x="102" y="234" fill="var(--edge)" font-size="14" font-weight="600" text-anchor="middle" class="code">1</text>
+<rect x="131" y="149" width="46" height="59" rx="6" fill="var(--soft)" stroke="var(--line)" stroke-width="1.5"/>
+<text x="154" y="184" fill="var(--ink)" font-size="18" font-weight="600" text-anchor="middle" class="code">–</text>
+<text x="154" y="234" fill="var(--edge)" font-size="14" font-weight="600" text-anchor="middle" class="code">2</text>
+<rect x="183" y="149" width="46" height="59" rx="6" fill="var(--soft)" stroke="var(--line)" stroke-width="1.5"/>
+<text x="206" y="184" fill="var(--ink)" font-size="18" font-weight="600" text-anchor="middle" class="code">–</text>
+<text x="206" y="234" fill="var(--edge)" font-size="14" font-weight="600" text-anchor="middle" class="code">3</text>
+<rect x="235" y="149" width="46" height="59" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+<text x="258" y="184" fill="var(--ink)" font-size="18" font-weight="600" text-anchor="middle" class="code">A</text>
+<text x="258" y="234" fill="var(--edge)" font-size="14" font-weight="600" text-anchor="middle" class="code">4</text>
+<rect x="287" y="149" width="46" height="59" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+<text x="310" y="184" fill="var(--ink)" font-size="18" font-weight="600" text-anchor="middle" class="code">B</text>
+<text x="310" y="234" fill="var(--edge)" font-size="14" font-weight="600" text-anchor="middle" class="code">5</text>
+<path d="M258 100V145" fill="none" stroke="var(--teal)" stroke-width="1.8" marker-end="url(#head-teal)"/>
+<text x="258" y="88" fill="var(--teal)" font-size="15" font-weight="600" text-anchor="middle">Read</text>
+<path d="M154 100V145" fill="none" stroke="var(--blue)" stroke-width="1.8" marker-end="url(#head-blue)"/>
+<text x="154" y="88" fill="var(--blue)" font-size="15" font-weight="600" text-anchor="middle">Write</text>
+<path d="M310 246V267Q310 280 297 280H63Q50 280 50 267V246" fill="none" stroke="var(--blue)" stroke-width="1.8" marker-end="url(#head-blue)"/>
+<rect x="136.0" y="269" width="88.0" height="22" rx="1" fill="var(--paper)"/>
+<text x="180" y="285" fill="var(--blue)" font-size="14" font-weight="500" text-anchor="middle">Wrap 5 → 0</text>
+</svg>

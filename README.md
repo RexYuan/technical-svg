@@ -49,6 +49,24 @@ If the name is already installed, inspect the existing entry before creating ano
 | [Map tile cache](skills/technical-svg/references/examples/tile-cache.svg) | A highlighted cell that reappears as the returned map tile |
 | [Seat reservation](skills/technical-svg/references/examples/reservation.svg) | A fixed seat stub, changing ticket status and a renewal loop |
 | [Download](skills/technical-svg/references/examples/download.svg) | An inline glyph with [host color previews](skills/technical-svg/references/icons.md#preview-an-inline-glyph) |
+| [Transcription](skills/technical-svg/references/examples/transcription-outputs.svg) | Route audio and captions along a shared output bus |
+| [Studio network](skills/technical-svg/references/examples/studio-network.svg) | Separate Wi-Fi from Ethernet with line patterns and device silhouettes |
+| [Arrival stream](skills/technical-svg/references/examples/arrival-stream.svg) | Show one event reaching two independent subscribers |
+| [Packet headers](skills/technical-svg/references/examples/packet-headers.svg) | Align the payload as each layer adds its header |
+| [Release gate](skills/technical-svg/references/examples/release-gate.svg) | Keep the successful path straight and route retries around the side |
+| [Parallel build](skills/technical-svg/references/examples/parallel-build.svg) | Join the test and build branches before deployment |
+| [Git merge](skills/technical-svg/references/examples/git-merge.svg) | Trace both parents of a merge on separate commit lanes |
+| [Print sequence](skills/technical-svg/references/examples/print-sequence.svg) | Separate the queue receipt from the final acknowledgement |
+| [Playback states](skills/technical-svg/references/examples/playback-states.svg) | Give Stop a clear route back to Idle |
+| [Editorial swimlanes](skills/technical-svg/references/examples/editorial-swimlanes.svg) and [numbered handoffs](skills/technical-svg/references/examples/editorial-handoffs.svg) | Show the same revision by responsibility or by step |
+| [Library schema](skills/technical-svg/references/examples/library-schema.svg) | Connect keys directly to the corresponding fields |
+| [Circular buffer](skills/technical-svg/references/examples/circular-buffer.svg) | Distinguish address order from the order of unread values |
+| [Project tree](skills/technical-svg/references/examples/project-tree.svg) | Align connectors with the directory that owns each entry |
+| [Breadth-first search](skills/technical-svg/references/examples/breadth-first-search.svg) | Group vertices by their distance from the starting vertex |
+| [Serial timing](skills/technical-svg/references/examples/serial-timing.svg) | Project each clock edge through the data trace to its bit |
+| [Request waterfall](skills/technical-svg/references/examples/request-waterfall.svg) | Compare overlapping spans on one time axis |
+| [Transport controller](skills/technical-svg/references/examples/transport-controller.svg) | Align key symbols, leader lines and action labels |
+| [Exploded drive](skills/technical-svg/references/examples/drive-exploded.svg) and [drive parts](skills/technical-svg/references/examples/drive-parts.svg) | Compare assembled alignment with individual part outlines |
 
 The first four examples come from [uwu-display](https://github.com/RexYuan/uwu-display). They are bundled here so the skill works without a second checkout.
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="368" viewBox="0 0 360 368" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">One editorial revision · Handoff ledger</title>
+<desc id="desc">An author drafts a document. The reviewer requests edits. The author revises and resubmits it before approval.</desc>
+<defs>
+<style>
+svg{--paper:#ffffff;--ink:#18293c;--edge:#374b61;--soft:#f5f8fc;--line:#93a6bd;--blue:#2655bf;--teal:#08786c;--purple:#60649b;--amber:#9a4b12;--navy:#162e46;--white:#ffffff;--pale:#e9f0ff;--mint:#e4f7f1;--lilac:#eff1fb;--sand:#fff2dc}
+@media(prefers-color-scheme:dark){svg{--paper:#0d1117;--ink:#edf3fa;--edge:#b6c8de;--soft:#151e2c;--line:#7189a6;--blue:#9abaff;--teal:#55d3bc;--purple:#b7bcff;--amber:#ffc07e;--navy:#1e3e62;--white:#ffffff;--pale:#1a2f53;--mint:#103430;--lilac:#282d4d;--sand:#412b19}}
+text{font-family:"Helvetica Neue",Arial,sans-serif}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+</style>
+</defs>
+<rect x="0" y="0" width="360" height="368" rx="0" fill="var(--paper)"/>
+<path d="M52 54L52 88" fill="none" stroke="var(--line)" stroke-width="2"/>
+<circle cx="52" cy="43" r="11" fill="var(--blue)"/>
+<text x="52" y="48" fill="var(--paper)" font-size="14" font-weight="700" text-anchor="middle">1</text>
+<text x="80" y="48" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start">Draft</text>
+<text x="319" y="48" fill="var(--edge)" font-size="14" font-weight="500" text-anchor="end">Author</text>
+<path d="M52 110L52 144" fill="none" stroke="var(--line)" stroke-width="2"/>
+<circle cx="52" cy="99" r="11" fill="var(--blue)"/>
+<text x="52" y="104" fill="var(--paper)" font-size="14" font-weight="700" text-anchor="middle">2</text>
+<text x="80" y="104" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start">Review</text>
+<text x="319" y="104" fill="var(--blue)" font-size="14" font-weight="500" text-anchor="end">Reviewer</text>
+<path d="M52 166L52 200" fill="none" stroke="var(--line)" stroke-width="2"/>
+<circle cx="52" cy="155" r="11" fill="var(--blue)"/>
+<text x="52" y="160" fill="var(--paper)" font-size="14" font-weight="700" text-anchor="middle">3</text>
+<text x="80" y="160" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start">Request edits</text>
+<text x="319" y="160" fill="var(--blue)" font-size="14" font-weight="500" text-anchor="end">Reviewer</text>
+<path d="M52 222L52 256" fill="none" stroke="var(--line)" stroke-width="2"/>
+<circle cx="52" cy="211" r="11" fill="var(--blue)"/>
+<text x="52" y="216" fill="var(--paper)" font-size="14" font-weight="700" text-anchor="middle">4</text>
+<text x="80" y="216" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start">Revise</text>
+<text x="319" y="216" fill="var(--edge)" font-size="14" font-weight="500" text-anchor="end">Author</text>
+<path d="M52 278L52 312" fill="none" stroke="var(--line)" stroke-width="2"/>
+<circle cx="52" cy="267" r="11" fill="var(--blue)"/>
+<text x="52" y="272" fill="var(--paper)" font-size="14" font-weight="700" text-anchor="middle">5</text>
+<text x="80" y="272" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start">Resubmit</text>
+<text x="319" y="272" fill="var(--edge)" font-size="14" font-weight="500" text-anchor="end">Author</text>
+<circle cx="52" cy="323" r="11" fill="var(--blue)"/>
+<text x="52" y="328" fill="var(--paper)" font-size="14" font-weight="700" text-anchor="middle">6</text>
+<text x="80" y="328" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="start">Approve</text>
+<text x="319" y="328" fill="var(--blue)" font-size="14" font-weight="500" text-anchor="end">Reviewer</text>
+</svg>

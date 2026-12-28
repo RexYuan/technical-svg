@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="368" viewBox="0 0 360 368" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">One editorial revision · Role lanes</title>
+<desc id="desc">An author drafts a document. The reviewer requests edits. The author revises and resubmits it before approval.</desc>
+<defs>
+<style>
+svg{--paper:#ffffff;--ink:#18293c;--edge:#374b61;--soft:#f5f8fc;--line:#93a6bd;--blue:#2655bf;--teal:#08786c;--purple:#60649b;--amber:#9a4b12;--navy:#162e46;--white:#ffffff;--pale:#e9f0ff;--mint:#e4f7f1;--lilac:#eff1fb;--sand:#fff2dc}
+@media(prefers-color-scheme:dark){svg{--paper:#0d1117;--ink:#edf3fa;--edge:#b6c8de;--soft:#151e2c;--line:#7189a6;--blue:#9abaff;--teal:#55d3bc;--purple:#b7bcff;--amber:#ffc07e;--navy:#1e3e62;--white:#ffffff;--pale:#1a2f53;--mint:#103430;--lilac:#282d4d;--sand:#412b19}}
+text{font-family:"Helvetica Neue",Arial,sans-serif}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+</style>
+<marker id="head-edge" markerWidth="10" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto" refX="10" refY="4.5">
+<path d="M0 0L10 4.5L0 9Z" fill="var(--edge)"/>
+</marker>
+<marker id="head-teal" markerWidth="10" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto" refX="10" refY="4.5">
+<path d="M0 0L10 4.5L0 9Z" fill="var(--teal)"/>
+</marker>
+<marker id="head-amber" markerWidth="10" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto" refX="10" refY="4.5">
+<path d="M0 0L10 4.5L0 9Z" fill="var(--amber)"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="360" height="368" rx="0" fill="var(--paper)"/>
+<rect x="14" y="15" width="158" height="337" rx="9" fill="var(--soft)"/>
+<rect x="188" y="15" width="158" height="337" rx="9" fill="var(--pale)"/>
+<text x="93" y="44" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="middle">Author</text>
+<text x="267" y="44" fill="var(--blue)" font-size="15" font-weight="600" text-anchor="middle">Reviewer</text>
+<g transform="translate(93 90) scale(1.3)">
+<path d="M0-14L11 3L6 12H-6L-11 3ZM0-14V0M-6 8H6" fill="var(--pale)" stroke="var(--blue)" stroke-width="1.8"/>
+<circle cx="0" cy="1" r="2" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.7"/>
+</g>
+<text x="93" y="131" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="middle">Draft</text>
+<path d="M118 90H238" fill="none" stroke="var(--edge)" stroke-width="1.8" marker-end="url(#head-edge)"/>
+<g transform="translate(267 90) scale(1.25)">
+<path d="M-11-15H3L11-7V15H-11ZM3-15V-7H11" fill="var(--soft)" stroke="var(--blue)" stroke-width="1.6"/>
+<path d="M-6-2H6M-6 3H6M-6 8H2" fill="none" stroke="var(--blue)" stroke-width="1.5"/>
+</g>
+<text x="267" y="131" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="middle">Review</text>
+<path d="M267 143V190" fill="none" stroke="var(--amber)" stroke-width="1.8" marker-end="url(#head-amber)"/>
+<text x="267" y="218" fill="var(--amber)" font-size="15" font-weight="600" text-anchor="middle">Request edits</text>
+<path d="M210 212H136" fill="none" stroke="var(--amber)" stroke-width="1.8" marker-end="url(#head-amber)"/>
+<text x="93" y="218" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="middle">Revise</text>
+<path d="M93 232V285" fill="none" stroke="var(--edge)" stroke-width="1.8" marker-end="url(#head-edge)"/>
+<text x="93" y="311" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="middle">Resubmit</text>
+<path d="M136 305H226" fill="none" stroke="var(--teal)" stroke-width="1.8" marker-end="url(#head-teal)"/>
+<text x="267" y="311" fill="var(--teal)" font-size="15" font-weight="600" text-anchor="middle">Approve</text>
+</svg>

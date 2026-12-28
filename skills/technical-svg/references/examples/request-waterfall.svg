@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="370" viewBox="0 0 360 370" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Parallel request timing · Request waterfall</title>
+<desc id="desc">Illustrative timings in milliseconds. Parse 0–10, query 10–60 and cache 10–30 in parallel, then send 60–80.</desc>
+<defs>
+<style>
+svg{--paper:#ffffff;--ink:#18293c;--edge:#374b61;--soft:#f5f8fc;--line:#93a6bd;--blue:#2655bf;--teal:#08786c;--purple:#60649b;--amber:#9a4b12;--navy:#162e46;--white:#ffffff;--pale:#e9f0ff;--mint:#e4f7f1;--lilac:#eff1fb;--sand:#fff2dc}
+@media(prefers-color-scheme:dark){svg{--paper:#0d1117;--ink:#edf3fa;--edge:#b6c8de;--soft:#151e2c;--line:#7189a6;--blue:#9abaff;--teal:#55d3bc;--purple:#b7bcff;--amber:#ffc07e;--navy:#1e3e62;--white:#ffffff;--pale:#1a2f53;--mint:#103430;--lilac:#282d4d;--sand:#412b19}}
+text{font-family:"Helvetica Neue",Arial,sans-serif}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+</style>
+</defs>
+<rect x="0" y="0" width="360" height="370" rx="0" fill="var(--paper)"/>
+<text x="180" y="33" fill="var(--ink)" font-size="15" font-weight="600" text-anchor="middle">Response in 80 ms</text>
+<path d="M103 71L327 71" fill="none" stroke="var(--line)" stroke-width="1.5"/>
+<text x="103" y="60" fill="var(--edge)" font-size="13" font-weight="600" text-anchor="middle" class="code">0</text>
+<path d="M103 71L103 302" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="159" y="60" fill="var(--edge)" font-size="13" font-weight="600" text-anchor="middle" class="code">20</text>
+<path d="M159 71L159 302" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="215" y="60" fill="var(--edge)" font-size="13" font-weight="600" text-anchor="middle" class="code">40</text>
+<path d="M215 71L215 302" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="271" y="60" fill="var(--edge)" font-size="13" font-weight="600" text-anchor="middle" class="code">60</text>
+<path d="M271 71L271 302" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="327" y="60" fill="var(--edge)" font-size="13" font-weight="600" text-anchor="middle" class="code">80</text>
+<path d="M327 71L327 302" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="49" y="109" fill="var(--edge)" font-size="14" font-weight="500" text-anchor="middle">Parse</text>
+<rect x="103.0" y="95" width="28.0" height="18" rx="4" fill="var(--blue)"/>
+<rect x="105.0" y="123" width="24" height="15" rx="0" fill="var(--paper)"/>
+<text x="117.0" y="135" fill="var(--blue)" font-size="13" font-weight="600" text-anchor="middle" class="code">10</text>
+<text x="49" y="167" fill="var(--edge)" font-size="14" font-weight="500" text-anchor="middle">Query</text>
+<rect x="131.0" y="153" width="140.0" height="18" rx="4" fill="var(--teal)"/>
+<rect x="189.0" y="181" width="24" height="15" rx="0" fill="var(--paper)"/>
+<text x="201.0" y="193" fill="var(--teal)" font-size="13" font-weight="600" text-anchor="middle" class="code">50</text>
+<text x="49" y="225" fill="var(--edge)" font-size="14" font-weight="500" text-anchor="middle">Cache</text>
+<rect x="131.0" y="211" width="56.0" height="18" rx="4" fill="var(--purple)"/>
+<rect x="147.0" y="239" width="24" height="15" rx="0" fill="var(--paper)"/>
+<text x="159.0" y="251" fill="var(--purple)" font-size="13" font-weight="600" text-anchor="middle" class="code">20</text>
+<text x="49" y="283" fill="var(--edge)" font-size="14" font-weight="500" text-anchor="middle">Send</text>
+<rect x="271.0" y="269" width="56.0" height="18" rx="4" fill="var(--amber)"/>
+<rect x="287.0" y="297" width="24" height="15" rx="0" fill="var(--paper)"/>
+<text x="299.0" y="309" fill="var(--amber)" font-size="13" font-weight="600" text-anchor="middle" class="code">20</text>
+<text x="180" y="344" fill="var(--edge)" font-size="14" font-weight="500" text-anchor="middle">Elapsed time (ms)</text>
+</svg>

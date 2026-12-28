@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="394" viewBox="0 0 360 394" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Library records · Key-to-key joins</title>
+<desc id="desc">One book can have multiple copies. Each copy can appear in multiple loans. Primary and foreign keys identify the joins.</desc>
+<defs>
+<style>
+svg{--paper:#ffffff;--ink:#18293c;--edge:#374b61;--soft:#f5f8fc;--line:#93a6bd;--blue:#2655bf;--teal:#08786c;--purple:#60649b;--amber:#9a4b12;--navy:#162e46;--white:#ffffff;--pale:#e9f0ff;--mint:#e4f7f1;--lilac:#eff1fb;--sand:#fff2dc}
+@media(prefers-color-scheme:dark){svg{--paper:#0d1117;--ink:#edf3fa;--edge:#b6c8de;--soft:#151e2c;--line:#7189a6;--blue:#9abaff;--teal:#55d3bc;--purple:#b7bcff;--amber:#ffc07e;--navy:#1e3e62;--white:#ffffff;--pale:#1a2f53;--mint:#103430;--lilac:#282d4d;--sand:#412b19}}
+text{font-family:"Helvetica Neue",Arial,sans-serif}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+</style>
+</defs>
+<rect x="0" y="0" width="360" height="394" rx="0" fill="var(--paper)"/>
+<rect x="91.0" y="15" width="172" height="94" rx="7" fill="var(--soft)" stroke="var(--line)" stroke-width="1.5"/>
+<rect x="91.0" y="15" width="172" height="33" rx="7" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.2"/>
+<text x="177" y="37" fill="var(--white)" font-size="15" font-weight="600" text-anchor="middle">Books</text>
+<text x="111.0" y="72" fill="var(--blue)" font-size="13" font-weight="700" text-anchor="middle" class="code">PK</text>
+<text x="132.0" y="72" fill="var(--ink)" font-size="14" font-weight="500" text-anchor="start" class="code">book_id</text>
+<path d="M92.0 81L262.0 81" fill="none" stroke="var(--line)" stroke-width="0.8"/>
+<text x="111.0" y="101" fill="var(--teal)" font-size="13" font-weight="700" text-anchor="middle" class="code">
+</text>
+<text x="132.0" y="101" fill="var(--ink)" font-size="14" font-weight="500" text-anchor="start" class="code">title</text>
+<rect x="91.0" y="135" width="172" height="94" rx="7" fill="var(--soft)" stroke="var(--line)" stroke-width="1.5"/>
+<rect x="91.0" y="135" width="172" height="33" rx="7" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.2"/>
+<text x="177" y="157" fill="var(--white)" font-size="15" font-weight="600" text-anchor="middle">Copies</text>
+<text x="111.0" y="192" fill="var(--blue)" font-size="13" font-weight="700" text-anchor="middle" class="code">PK</text>
+<text x="132.0" y="192" fill="var(--ink)" font-size="14" font-weight="500" text-anchor="start" class="code">copy_id</text>
+<path d="M92.0 201L262.0 201" fill="none" stroke="var(--line)" stroke-width="0.8"/>
+<text x="111.0" y="221" fill="var(--teal)" font-size="13" font-weight="700" text-anchor="middle" class="code">FK</text>
+<text x="132.0" y="221" fill="var(--ink)" font-size="14" font-weight="500" text-anchor="start" class="code">book_id</text>
+<rect x="91.0" y="255" width="172" height="123" rx="7" fill="var(--soft)" stroke="var(--line)" stroke-width="1.5"/>
+<rect x="91.0" y="255" width="172" height="33" rx="7" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.2"/>
+<text x="177" y="277" fill="var(--white)" font-size="15" font-weight="600" text-anchor="middle">Loans</text>
+<text x="111.0" y="312" fill="var(--blue)" font-size="13" font-weight="700" text-anchor="middle" class="code">PK</text>
+<text x="132.0" y="312" fill="var(--ink)" font-size="14" font-weight="500" text-anchor="start" class="code">loan_id</text>
+<path d="M92.0 321L262.0 321" fill="none" stroke="var(--line)" stroke-width="0.8"/>
+<text x="111.0" y="341" fill="var(--teal)" font-size="13" font-weight="700" text-anchor="middle" class="code">FK</text>
+<text x="132.0" y="341" fill="var(--ink)" font-size="14" font-weight="500" text-anchor="start" class="code">copy_id</text>
+<path d="M92.0 350L262.0 350" fill="none" stroke="var(--line)" stroke-width="0.8"/>
+<text x="111.0" y="370" fill="var(--teal)" font-size="13" font-weight="700" text-anchor="middle" class="code">
+</text>
+<text x="132.0" y="370" fill="var(--ink)" font-size="14" font-weight="500" text-anchor="start" class="code">due</text>
+<path d="M91 67H49Q37 67 37 79V204Q37 216 49 216H91M65 208V224M70 216L91 208M70 216L91 224M79 59V75" fill="none" stroke="var(--edge)" stroke-width="1.8"/>
+<rect x="13.5" y="130" width="49.0" height="22" rx="1" fill="var(--paper)"/>
+<text x="38" y="146" fill="var(--blue)" font-size="14" font-weight="500" text-anchor="middle">1 : N</text>
+<path d="M263 187H311Q323 187 323 199V324Q323 336 311 336H263M275 179V195M290 328V344M283 336L263 328M283 336L263 344" fill="none" stroke="var(--edge)" stroke-width="1.8"/>
+<rect x="297.5" y="246" width="49.0" height="22" rx="1" fill="var(--paper)"/>
+<text x="322" y="262" fill="var(--blue)" font-size="14" font-weight="500" text-anchor="middle">1 : N</text>
+</svg>

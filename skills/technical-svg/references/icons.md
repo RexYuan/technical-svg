@@ -19,3 +19,7 @@ The [download glyph](examples/download.svg) uses `currentColor`. Embed its SVG m
 Read the physical layout from the supplied device, photos or specifications. Preserve the ordering, proportions and count of controls. Keep a consistent projection. Use a base, inset and top face with a small vertical offset for depth. Place each symbol by visible mass and align the label baselines.
 
 [Keypad](examples/uwu-layout.svg) keeps the case neutral and separates the auxiliary buttons by shape and color. Its platform marks are specific to that device setup. Reuse the spacing and construction principles for other equipment. Verify every depicted control against the key map.
+
+In the [transport controller](examples/transport-controller.svg), align each key, leader and action on one vertical axis. Trace the connector separately from the controls. Preserve the device’s physical ordering and use the symbols that match its bindings.
+
+The [exploded drive](examples/drive-exploded.svg) shows how the cover, board and base align. Use the same projection for every layer and check the mounting holes. The [orthographic parts view](examples/drive-parts.svg) makes individual outlines and connector positions easier to compare. Keep the same components and labeling order in both views.

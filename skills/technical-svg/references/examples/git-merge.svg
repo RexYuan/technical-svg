@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="362" viewBox="0 0 360 362" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">A two-parent merge · Commit lanes</title>
+<desc id="desc">The fix branch splits from A into C and D. Main advances to B. Merge M has parents B and D.</desc>
+<defs>
+<style>
+svg{--paper:#ffffff;--ink:#18293c;--edge:#374b61;--soft:#f5f8fc;--line:#93a6bd;--blue:#2655bf;--teal:#08786c;--purple:#60649b;--amber:#9a4b12;--navy:#162e46;--white:#ffffff;--pale:#e9f0ff;--mint:#e4f7f1;--lilac:#eff1fb;--sand:#fff2dc}
+@media(prefers-color-scheme:dark){svg{--paper:#0d1117;--ink:#edf3fa;--edge:#b6c8de;--soft:#151e2c;--line:#7189a6;--blue:#9abaff;--teal:#55d3bc;--purple:#b7bcff;--amber:#ffc07e;--navy:#1e3e62;--white:#ffffff;--pale:#1a2f53;--mint:#103430;--lilac:#282d4d;--sand:#412b19}}
+text{font-family:"Helvetica Neue",Arial,sans-serif}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+</style>
+<marker id="head-edge" markerWidth="10" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto" refX="10" refY="4.5">
+<path d="M0 0L10 4.5L0 9Z" fill="var(--edge)"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="360" height="362" rx="0" fill="var(--paper)"/>
+<rect x="72.0" y="20" width="50.0" height="24" rx="5" fill="var(--pale)"/>
+<text x="97" y="37" fill="var(--blue)" font-size="14" font-weight="600" text-anchor="middle" class="code">main</text>
+<rect x="228.25" y="20" width="41.5" height="24" rx="5" fill="var(--mint)"/>
+<text x="249" y="37" fill="var(--teal)" font-size="14" font-weight="600" text-anchor="middle" class="code">fix</text>
+<path d="M97 80L97 312" fill="none" stroke="var(--blue)" stroke-width="3"/>
+<path d="M97 80C97 130 249 83 249 145V240C249 296 97 248 97 312" fill="none" stroke="var(--teal)" stroke-width="3"/>
+<circle cx="97" cy="80" r="15" fill="var(--paper)" stroke="var(--blue)" stroke-width="2.2"/>
+<text x="97" y="85" fill="var(--blue)" font-size="14" font-weight="600" text-anchor="middle" class="code">A</text>
+<circle cx="97" cy="198" r="15" fill="var(--paper)" stroke="var(--blue)" stroke-width="2.2"/>
+<text x="97" y="203" fill="var(--blue)" font-size="14" font-weight="600" text-anchor="middle" class="code">B</text>
+<circle cx="249" cy="145" r="15" fill="var(--paper)" stroke="var(--teal)" stroke-width="2.2"/>
+<text x="249" y="150" fill="var(--teal)" font-size="14" font-weight="600" text-anchor="middle" class="code">C</text>
+<circle cx="249" cy="240" r="15" fill="var(--paper)" stroke="var(--teal)" stroke-width="2.2"/>
+<text x="249" y="245" fill="var(--teal)" font-size="14" font-weight="600" text-anchor="middle" class="code">D</text>
+<circle cx="97" cy="312" r="15" fill="var(--paper)" stroke="var(--blue)" stroke-width="2.2"/>
+<text x="97" y="317" fill="var(--blue)" font-size="14" font-weight="600" text-anchor="middle" class="code">M</text>
+<text x="169" y="337" fill="var(--edge)" font-size="14" font-weight="500" text-anchor="middle">Merge</text>
+<path d="M28 85V294" fill="none" stroke="var(--edge)" stroke-width="1.8" marker-end="url(#head-edge)"/>
+<rect x="7.4" y="179" width="41.2" height="22" rx="1" fill="var(--paper)"/>
+<text x="28" y="195" fill="var(--edge)" font-size="14" font-weight="500" text-anchor="middle">Time</text>
+</svg>

@@ -41,3 +41,26 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 | 6 | Worker | Retry later | Queue |
 | 7 | Queue | Redeliver job | Worker |
 | 8 | Worker | Acknowledge | Queue |
+
+## Systems and routing
+
+- In the [transcription pipeline](examples/transcription-outputs.svg), the same waveform identifies the worker and its audio output. Use separate taps on a shared route when a producer emits several formats. Label the formats at the taps.
+- In the [studio network](examples/studio-network.svg), the router serves a phone over Wi-Fi and a wired switch over Ethernet. Attach each line to its device and pair the wireless dash pattern with a label.
+- Use the [arrival stream](examples/arrival-stream.svg) when independent consumers see the same event. The platform board and phone alert each connect directly to the stream. Neither waits for the other.
+- In the [packet stack](examples/packet-headers.svg), keep the payload in place and prepend each header. The widths illustrate nesting and order. Use measured widths and include trailers for a byte layout.
+
+## Decisions and handoffs
+
+- In the [release gate](examples/release-gate.svg), success runs straight down. A failed test sends the author back to a fresh push. For concurrent requirements, the [build graph](examples/parallel-build.svg) uses a join bar to show that both checks must finish successfully.
+- Use the [merge graph](examples/git-merge.svg) to show ancestry. Follow both branches from the split and check that both parent lines meet the same merge commit.
+- In the [print sequence](examples/print-sequence.svg), Queued and Complete reach the client at different times. Give each response a separate row and show the printer’s reply before the final notification.
+- In the [playback machine](examples/playback-states.svg), separate the short Pause and Resume arcs. Route the longer Stop transition around the intermediate state to show that playback can end directly from Paused.
+- Use [editorial swimlanes](examples/editorial-swimlanes.svg) to inspect responsibility and [numbered handoffs](examples/editorial-handoffs.svg) to check order. Match each action and its owner across both views, including consecutive steps by the same person.
+
+## Structure and timing
+
+- In the [library schema](examples/library-schema.svg), alternate the sides of the key connections. Check the one and many ends, and anchor each line at the matching field row.
+- The [circular buffer](examples/circular-buffer.svg) keeps physical indices in order. Read from slot 4 across the wrap to slot 1. The next write goes to slot 2. Use separate pointers when the two positions matter.
+- In the [project tree](examples/project-tree.svg), return the branch to the root indentation after the last source file. In the [breadth-first traversal](examples/breadth-first-search.svg), peers at the same depth instead share a horizontal level.
+- For [serial timing](examples/serial-timing.svg), align each rising edge, sample dot and decoded bit on one vertical guide. Verify the word in time order.
+- In the [request waterfall](examples/request-waterfall.svg), align starts and ends on the same millisecond scale. The 20 ms cache lookup overlaps the 50 ms query, so the illustrated request takes 80 ms in total.
