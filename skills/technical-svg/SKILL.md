@@ -1,5 +1,6 @@
 ---
 name: technical-svg
+license: MIT
 description: Draw, refine and review editable SVG diagrams, technical illustrations and icons. Use for architecture, graphs, state machines, sequences, data structures, timing charts, hardware and light/dark variants. Also use when asked to save a selected or recently created SVG as a reusable reference.
 ---
 
@@ -51,6 +52,8 @@ Before styling, place the feature that makes the subject recognizable. It might 
 
 ## Check the output
 
+Use the checks available in the current environment. With Python 3, run the bundled checker. With a compatible browser, also render both themes. If execution is unavailable, inspect the markup and geometry directly, deliver the editable source and report the checks you could not run.
+
 Resolve script paths from this skill's directory. Replace the sample input with the actual file. Run from the target project with `SKILL_DIR` set to the directory containing this SKILL.md.
 
 ```sh
@@ -63,4 +66,4 @@ Use the actual embed widths. The preview assumes an external image with automati
 
 Use trusted artwork. The Python 3 checker lints a portable static subset. It cannot establish safety, geometry or semantic correctness. The preview uses local Chrome or Chromium with a disposable profile. Set `CHROME_BIN` if needed. If unavailable, use another SVG renderer and check both themes where supported.
 
-On macOS under Codex Seatbelt, use the approved execution path outside that sandbox for browser previews and browser tests. Even headless Chrome can crash during startup inside it. Let the preview process exit on its own. If startup fails, stop the batch and diagnose the first failure before retrying.
+On macOS, the preview script stops before starting Chrome under Codex Seatbelt because Chrome can crash during startup there. Use an authorized browser environment or another renderer. Let the preview process exit on its own. If startup fails, stop the batch and diagnose the first failure before retrying.

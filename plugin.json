@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "technical-svg",
+  "version": "1.0.0",
+  "description": "Draw and review editable SVG diagrams, technical illustrations and icons from code, specifications and sketches.",
+  "author": {
+    "name": "Rex Yuan",
+    "url": "https://github.com/RexYuan"
+  },
+  "homepage": "https://github.com/RexYuan/technical-svg",
+  "repository": "https://github.com/RexYuan/technical-svg",
+  "license": "MIT",
+  "keywords": ["svg", "technical illustration", "diagrams", "architecture", "documentation", "icons"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Technical SVG",
+        "shortDescription": "Draw editable SVG diagrams",
+        "longDescription": "Turn a code path, state table or sketch into a diagram for a README, manual or interface. Follow a request across services, compare two layouts or check whether a numbered walkthrough matches the spec. Technical SVG includes 38 illustrated examples, from memory maps to meshing gears. It keeps labels editable and adapts drawings to light and dark backgrounds. The bundled structural checker uses Python 3. Side-by-side previews use Chrome or Chromium where available. Saving a new library reference requires a separate writable Git checkout.",
+        "developerName": "Rex Yuan",
+        "category": "Developer Tools",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://github.com/RexYuan/technical-svg",
+        "supportURL": "https://github.com/RexYuan/technical-svg/issues",
+        "defaultPrompt": [
+          "Draw the request path through this codebase and show where a cache hit skips work.",
+          "Turn this state table into an editable SVG and a numbered walkthrough of one full cycle.",
+          "Review this diagram at 360 and 640 px in both themes. Flag ambiguous arrows and hard-to-read labels."
+        ],
+        "brandColor": "#2655BF",
+        "composerIcon": "./assets/technical-svg.svg",
+        "logo": "./assets/technical-svg.svg"
+      }
+    }
+  }
+}

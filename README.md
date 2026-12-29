@@ -1,8 +1,8 @@
-# technical-svg
+# <img src="assets/technical-svg.svg" width="36" height="36" alt=""> Technical SVG
 
-A Codex skill for drawing and refining editable SVG diagrams, technical illustrations and icons. Start with a sketch, a transition table, a README or a codebase. The skill checks the drawing against the source and previews it in light and dark themes.
+Turn a code path, state table or sketch into an editable SVG for a README, manual or interface. Technical SVG is a Codex skill that checks connections against your source, draws subject-specific details and previews the result in light and dark themes.
 
-**[Browse the full SVG gallery →](GALLERY.md)** · [Install in Codex](#install-in-codex) · [Try a prompt](#use-it)
+**[Browse the full SVG gallery →](GALLERY.md)** · [Install in Codex](#install-in-codex) · [Try a prompt](#use-it) · [MIT license](LICENSE)
 
 <p align="center">
   <img src="skills/technical-svg/references/examples/architecture.svg" width="560" alt="The keypad and Terminal control one monitor. The central DDC path stays separate from the two HDMI video paths.">
@@ -19,6 +19,8 @@ The [display controls](skills/technical-svg/references/examples/display-states.s
 
 ## Use it
 
+> Use $technical-svg to draw a 12-tooth gear driving a 24-tooth gear. The input turns clockwise at 120 rpm. Show both speeds and directions in an editable SVG.
+
 > Use $technical-svg to diagram the request path in this repository. Distinguish control flow from data transfer. Keep it legible at 640 and 360 pixels.
 
 > Use $technical-svg to review this diagram at desktop and phone widths. Report findings before editing.
@@ -31,21 +33,31 @@ The [display controls](skills/technical-svg/references/examples/display-states.s
 
 > Save this as a reference.
 
-Say this after an SVG you like, or select the file and type `$technical-svg save this`. Codex checks for duplicates, saves the example and its reusable lesson, and commits the update locally in the skill repository. It leaves the original in place. Ask separately to push. For sensitive material, say “save just the lesson” to keep the artwork out of the library.
+Use this after choosing a drawing. Codex checks for duplicates, adds the SVG and a short design lesson to your Technical SVG checkout, then commits locally. The original stays in place. For sensitive material, say “save just the lesson” to keep the artwork out of the library.
+
+Saving requires a writable Git checkout of this project. If you installed a plugin or a standalone copy, point Codex to your separate clone. Plugin updates can replace cached files.
 
 ## Install in Codex
 
-For a personal installation on macOS or Linux, clone the repository and link the skill directory. Edit the checkout to update the installed copy.
+For a standalone copy, paste this into Codex.
+
+> $skill-installer install https://github.com/RexYuan/technical-svg/tree/main/skills/technical-svg
+
+If you plan to edit the skill or save new references, use a linked checkout instead. On macOS or Linux, run the following commands.
 
 ```sh
 git clone https://github.com/RexYuan/technical-svg.git
 cd technical-svg
 skills_dir="${CODEX_HOME:-$HOME/.codex}/skills"
 mkdir -p "$skills_dir"
-ln -s "$PWD/skills/technical-svg" "$skills_dir/technical-svg"
+if [ ! -e "$skills_dir/technical-svg" ] && [ ! -L "$skills_dir/technical-svg" ]; then
+  ln -s "$PWD/skills/technical-svg" "$skills_dir/technical-svg"
+else
+  echo "Existing installation at $skills_dir/technical-svg"
+fi
 ```
 
-If the name is already installed, inspect the existing entry before creating another link. Start a new Codex thread and use `$technical-svg`. To remove this installation, unlink only the symlink you created.
+Use one installation at a time. If the skill name already exists, inspect that entry before linking. Start a new Codex thread and try `$technical-svg`. To remove a linked installation, unlink only the symlink you created.
 
 ## How it works
 
@@ -76,3 +88,11 @@ SVG_BROWSER_TESTS=1 python3 -m unittest discover -s tests -v
 ```
 
 See [manual workflow checks](tests/workflows.md) for evaluating reviews and reference saves in a disposable checkout.
+
+## Package the plugin
+
+Run `python3 scripts/package_plugin.py` from a clean checkout to build the versioned ZIP in `dist/`. The [plugin manifest](plugin.json) supplies the listing, icon and starter prompts. The package includes the skill, examples and checks. It runs without a hosted service or API key. See the [release checklist](docs/release.md) for installation and review steps.
+
+## License
+
+[MIT](LICENSE) © 2026 Rex Yuan. The display examples use product names and platform marks to identify the equipment shown.

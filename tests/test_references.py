@@ -20,7 +20,7 @@ def rows(guide, columns):
 
 class ReferenceTests(unittest.TestCase):
     def test_local_links(self):
-        for path in [*ROOT.glob("*.md"), *SKILL.rglob("*.md")]:
+        for path in [*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md"), *SKILL.rglob("*.md")]:
             text = path.read_text(encoding="utf-8")
             links = re.findall(r"\]\(([^)]+)\)", text)
             links.extend(re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', text))
