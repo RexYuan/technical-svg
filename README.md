@@ -17,6 +17,17 @@ In the [shared monitor](skills/technical-svg/references/examples/architecture.sv
 
 The [display controls](skills/technical-svg/references/examples/display-states.svg) map each key to a state change. The [gear pair](skills/technical-svg/references/examples/gear-shafts.svg) shows how two input turns produce one output turn.
 
+## Install in Codex
+
+Run these commands in your terminal with the Codex CLI. Add [Rex Yuan’s marketplace](https://github.com/RexYuan/skills) once, then install the plugin.
+
+```sh
+codex plugin marketplace add RexYuan/skills
+codex plugin add technical-svg@rexyuan
+```
+
+Start a new Codex thread and try one of the prompts below. If you already use a standalone or linked copy, keep just one installation active. See [other installation options](#other-installation-options) for development and standalone use.
+
 ## Use it
 
 > Use $technical-svg to draw a 12-tooth gear driving a 24-tooth gear. The input turns clockwise at 120 rpm. Show both speeds and directions in an editable SVG.
@@ -37,7 +48,7 @@ Use this after choosing a drawing. Codex checks for duplicates, adds the SVG and
 
 Saving requires a writable Git checkout of this project. If you installed a plugin or a standalone copy, point Codex to your separate clone. Plugin updates can replace cached files.
 
-## Install in Codex
+## Other installation options
 
 For a standalone copy, paste this into Codex.
 
@@ -57,7 +68,7 @@ else
 fi
 ```
 
-Use one installation at a time. If the skill name already exists, inspect that entry before linking. Start a new Codex thread and try `$technical-svg`. To remove a linked installation, unlink only the symlink you created.
+If the skill name already exists, inspect that entry before linking. Start a new Codex thread and try `$technical-svg`. To remove a linked installation, unlink only the symlink you created.
 
 ## How it works
 

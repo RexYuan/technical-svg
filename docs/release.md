@@ -15,7 +15,11 @@ CODEX_PLUGIN_TESTS=1 SVG_BROWSER_TESTS=1 python3 -m unittest discover -s tests -
 
 The build prints the ZIP path. The installation test creates a temporary marketplace and a separate Codex home, installs the package, validates the installed examples and renders the shared monitor. It leaves the active installation alone. The standard test suite also runs without Codex or Chrome when the two flags are omitted.
 
-## Submit for review
+## Publish to Rex Yuan’s marketplace
+
+Push the tested release to GitHub. In [RexYuan/skills](https://github.com/RexYuan/skills), set `source.sha` for `technical-svg` in [marketplace.json](https://github.com/RexYuan/skills/blob/main/.agents/plugins/marketplace.json) to the full release commit ID. Run the marketplace installation check before pushing the catalog change. After publishing, repeat the check against the public marketplace.
+
+## Submit for OpenAI review
 
 Follow the [OpenAI submission guide](https://developers.openai.com/plugins/deploy/submission) and [plugin guidelines](https://developers.openai.com/plugins/plugin-guidelines). Use the [Plugins dashboard](https://platform.openai.com/plugins) with the intended verified publisher. Upload the generated ZIP with `plugin.json` at its root. Resolve automated findings, review the listing and complete the required attestations before submitting. Publish the approved version when ready.
 
