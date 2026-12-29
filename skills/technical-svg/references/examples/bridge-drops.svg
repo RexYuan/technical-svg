@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="356" viewBox="0 0 360 356" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Different resistors, zero reading · Voltage drops</title>
+  <desc id="desc">A 6 V source feeds two unloaded dividers. With upper and lower resistors of 1 and 2 kΩ on the left and 2 and 4 kΩ on the right, both midpoint voltages are 4 V. An ideal voltmeter reads zero.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="356" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="levels">
+  <text x="111" y="34" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">Left</text>
+  <rect x="73" y="63" width="76" height="70" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="111" y="103.0" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1 kΩ</text>
+  <rect x="73" y="133" width="76" height="140" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="111" y="208.0" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">2 kΩ</text>
+  <text x="248" y="34" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">Right</text>
+  <rect x="210" y="63" width="76" height="70" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="248" y="103.0" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">2 kΩ</text>
+  <rect x="210" y="133" width="76" height="140" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="248" y="208.0" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">4 kΩ</text>
+  <text x="36" y="68" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">6 V</text>
+  <path d="M56 63h16M150 63h60M287 63h18" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <text x="36" y="138" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4 V</text>
+  <path d="M56 133h16M150 133h60M287 133h18" fill="none" stroke="var(--teal)" stroke-width="1.6"/>
+  <text x="36" y="278" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0 V</text>
+  <path d="M56 273h16M150 273h60M287 273h18" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="149" cy="133" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="210" cy="133" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="180" y="118" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">Δ0 V</text>
+  <text x="321" y="102" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">−2 V</text>
+  <text x="321" y="209" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">−4 V</text>
+  <rect x="89.0" y="301.0" width="182" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="180" y="321" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">4 V − 4 V = 0 V</text>
+  </g>
+</svg>

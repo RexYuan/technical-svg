@@ -1,0 +1,73 @@
+# Mechanisms and parts
+
+[← SVG gallery](../../GALLERY.md#mechanisms-and-parts) · [README](../../README.md)
+
+Compare two poses of a [robot arm](../../skills/technical-svg/references/examples/robot-arm.svg). Each pair of joint angles brings the tip to the same point.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/robot-arm.svg" width="360" alt="Two 100 mm links reach (100, 100) mm with shoulder and elbow angles of 90° and −90° or 0° and 90°.">
+</p>
+
+Read the [slider-crank](../../skills/technical-svg/references/examples/slider-crank.svg) across each row. At 90° and 270° the pin sits 16.6 mm from full retraction, moving in opposite directions.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/slider-crank.svg" width="360" alt="A 20 mm crank and 60 mm rod give 40 mm of travel at 0°, zero at 180° and 40 mm at 360°. Each pose aligns with the travel curve.">
+</p>
+
+Count the balls in the [bearing](../../skills/technical-svg/references/examples/bearing-face.svg), then match them to the cage pockets in the [exploded view](../../skills/technical-svg/references/examples/bearing-exploded.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/bearing-face.svg" width="360" alt="Eight balls spaced 45 degrees apart run between an inner and outer ring.">
+  <img src="../../skills/technical-svg/references/examples/bearing-exploded.svg" width="360" alt="The outer ring, cage, eight balls and inner ring separate along their common axis.">
+</p>
+
+Locate the six holes in the [flange plan](../../skills/technical-svg/references/examples/flange-plan.svg). Check the central bore and hole pattern in the [oblique view](../../skills/technical-svg/references/examples/flange-oblique.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/flange-plan.svg" width="360" alt="Six 8 mm holes are spaced 60 degrees apart on a 60 mm bolt circle around a 24 mm bore.">
+  <img src="../../skills/technical-svg/references/examples/flange-oblique.svg" width="360" alt="The same pitch circle projects as an ellipse on the upper face of the flange.">
+</p>
+
+Compare the [gear teeth](../../skills/technical-svg/references/examples/gear-reduction.svg) face on, then use the [angled shafts](../../skills/technical-svg/references/examples/gear-shafts.svg) to compare turns per second.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/gear-reduction.svg" width="360" alt="A clockwise input at 120 rpm drives a counterclockwise output at 60 rpm.">
+  <img src="../../skills/technical-svg/references/examples/gear-shafts.svg" width="360" alt="A 12-tooth gear turns twice while the meshing 24-tooth gear turns once in the opposite direction.">
+</p>
+
+The [exploded drive](../../skills/technical-svg/references/examples/drive-exploded.svg) lines up the screw holes through the assembly. The [flat parts view](../../skills/technical-svg/references/examples/drive-parts.svg) exposes the individual outlines.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/drive-exploded.svg" width="360" alt="The cover, three-chip board and base share mounting points.">
+  <img src="../../skills/technical-svg/references/examples/drive-parts.svg" width="360" alt="Separate top views show the cover, circuit board and connector in the base.">
+</p>
+
+Count the [supporting strands](../../skills/technical-svg/references/examples/pulley-forces.svg) before comparing how far the [free end and load](../../skills/technical-svg/references/examples/pulley-travel.svg) travel.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/pulley-forces.svg" width="360" alt="Two upward tensions of 50 N balance a 100 N load.">
+  <img src="../../skills/technical-svg/references/examples/pulley-travel.svg" width="360" alt="Pulling up 200 mm raises the pulley 100 mm.">
+</p>
+
+Follow the [wheel paths](../../skills/technical-svg/references/examples/wheel-paths.svg) around one pivot, then compare [speed and radius](../../skills/technical-svg/references/examples/wheel-speeds.svg) at each wheel and the axle center.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/wheel-paths.svg" width="360" alt="The left wheel follows a 2 m radius and the right follows 4 m.">
+  <img src="../../skills/technical-svg/references/examples/wheel-speeds.svg" width="360" alt="At one radian per second the center travels at 3 m/s between wheels moving at 2 and 4 m/s.">
+</p>
+
+Measure each [lever arm](../../skills/technical-svg/references/examples/lever-balance.svg) from the pivot. Count the squares in the two [moment areas](../../skills/technical-svg/references/examples/moment-areas.svg) to check balance.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/lever-balance.svg" width="360" alt="3 N at 4 m opposes 6 N at 2 m.">
+  <img src="../../skills/technical-svg/references/examples/moment-areas.svg" width="360" alt="Each rectangle covers twelve units of torque in opposite directions.">
+</p>
+
+Read the zero on the [vernier scale](../../skills/technical-svg/references/examples/vernier.svg). Find the first exact match in the [magnified ticks](../../skills/technical-svg/references/examples/vernier-detail.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/vernier.svg" width="360" alt="The sliding zero lies just past 12 mm and its fourth division aligns at 16 mm.">
+  <img src="../../skills/technical-svg/references/examples/vernier-detail.svg" width="360" alt="Tick offsets decrease by 0.1 mm from 0.4 mm to zero, giving 12.4 mm.">
+</p>
+
+[Back to top](#mechanisms-and-parts) · [← SVG gallery](../../GALLERY.md#mechanisms-and-parts) · [README](../../README.md)

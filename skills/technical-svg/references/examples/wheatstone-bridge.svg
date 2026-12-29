@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="356" viewBox="0 0 360 356" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Different resistors, zero reading · Wheatstone bridge</title>
+  <desc id="desc">A 6 V source feeds two unloaded dividers. With upper and lower resistors of 1 and 2 kΩ on the left and 2 and 4 kΩ on the right, both midpoint voltages are 4 V. An ideal voltmeter reads zero.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="356" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="wheatstone">
+  <text x="180" y="30" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">+6 V</text>
+  <path d="M180 39V52M180 293V311" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M180 52H83V69M83 135V210M83 276V293H180" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <g transform="translate(83 102) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <text x="37" y="107" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1 kΩ</text>
+  <g transform="translate(83 243) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <text x="37" y="248" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2 kΩ</text>
+  <text x="115" y="157" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">4 V</text>
+  <circle cx="83" cy="173" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <path d="M83 173H180" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M180 52H277V69M277 135V210M277 276V293H180" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <g transform="translate(277 102) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <text x="323" y="107" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2 kΩ</text>
+  <g transform="translate(277 243) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <text x="323" y="248" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4 kΩ</text>
+  <text x="245" y="157" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">4 V</text>
+  <circle cx="277" cy="173" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <path d="M277 173H180" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="180" cy="173" r="32" fill="var(--mint)" stroke="var(--teal)" stroke-width="2"/>
+  <text x="180" y="178" text-anchor="middle" font-size="17" font-weight="600" fill="var(--teal)" class="literal">0 V</text>
+  <circle cx="180" cy="52" r="4" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="180" cy="293" r="4" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <path d="M167 311h26m-21 6h16m-11 6h6" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  </g>
+</svg>

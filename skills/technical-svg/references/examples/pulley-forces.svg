@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="356" viewBox="0 0 360 356" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two strands share the load · Forces</title>
+  <desc id="desc">In an ideal movable pulley the strands each support 50 N of a 100 N load. Pulling the free end up 200 mm lifts the load 100 mm.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff;--steel:#d7e1ed}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff;--steel:#2c3d54}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="356" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="wheel-166">
+  <path d="M80 31l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M89 31l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M98 31l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M107 31l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M116 31l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M125 31l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <rect x="80" y="31" width="60" height="7" rx="1" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M110 39V187a56 56 0 0 0 112 0V54" fill="none" stroke="var(--blue)" stroke-width="3.6"/>
+  <circle cx="110" cy="41" r="4" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <circle cx="166" cy="187" r="52" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.8"/>
+  <circle cx="166" cy="187" r="47" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.4"/>
+  <circle cx="196.8" cy="187.0" r="7.28" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="166.0" cy="217.8" r="7.28" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="135.2" cy="187.0" r="7.28" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="166.0" cy="156.2" r="7.28" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <rect x="160" y="181" width="12" height="79" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <circle cx="166" cy="187" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <rect x="132" y="259" width="68" height="37" rx="4" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="166" y="283" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">100 N</text>
+  </g>
+  <path d="M91 160v-70" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  <text x="91" y="80" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">50 N</text>
+  <path d="M241 160v-70" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  <text x="241" y="80" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">50 N</text>
+  <path d="M166 300v35" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <text x="217" y="329" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)">Load</text>
+</svg>

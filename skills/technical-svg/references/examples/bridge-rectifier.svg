@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="377" viewBox="0 0 360 377" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">One direction through the load · Input and output</title>
+  <desc id="desc">An ideal diode bridge feeds a resistive load. A and B alternate polarity. Whichever AC terminal is positive feeds the top of the load, so both half cycles give a positive output.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="377" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="bridge-91" transform="translate(0 91)">
+  <g transform="translate(92.5 -32.5) rotate(-45.0)">
+  <path d="M-45.96194077712559 0H-8M8 0H45.96194077712559" fill="none" stroke="var(--blue)" stroke-width="2.2"/>
+  <path d="M-8 -9V9L8 0Z" fill="var(--blue)" stroke="var(--blue)" stroke-width="1.5"/>
+  <path d="M8 -10V10" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  </g>
+  <g transform="translate(92.5 32.5) rotate(-135.0)">
+  <path d="M-45.96194077712559 0H-8M8 0H45.96194077712559" fill="none" stroke="var(--faint)" stroke-width="2.2"/>
+  <path d="M-8 -9V9L8 0Z" fill="var(--faint)" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M8 -10V10" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  </g>
+  <circle cx="60" cy="0" r="4" fill="var(--paper)" stroke="var(--blue)" stroke-width="2"/>
+  <text x="37" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">A+</text>
+  <g transform="translate(157.5 -32.5) rotate(-135.0)">
+  <path d="M-45.96194077712559 0H-8M8 0H45.96194077712559" fill="none" stroke="var(--faint)" stroke-width="2.2"/>
+  <path d="M-8 -9V9L8 0Z" fill="var(--faint)" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M8 -10V10" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  </g>
+  <g transform="translate(157.5 32.5) rotate(-45.0)">
+  <path d="M-45.96194077712559 0H-8M8 0H45.96194077712559" fill="none" stroke="var(--blue)" stroke-width="2.2"/>
+  <path d="M-8 -9V9L8 0Z" fill="var(--blue)" stroke="var(--blue)" stroke-width="1.5"/>
+  <path d="M8 -10V10" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  </g>
+  <circle cx="190" cy="0" r="4" fill="var(--paper)" stroke="var(--edge)" stroke-width="2"/>
+  <text x="213" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">B−</text>
+  <path d="M125 -65H278V-33 M278 33V65H125" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <g transform="translate(278 0) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <circle cx="125" cy="-65" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="125" cy="65" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <path d="M307 -29v58" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <text x="317" y="-47" text-anchor="middle" font-size="18" font-weight="600" fill="var(--teal)" class="literal">+</text>
+  <text x="317" y="57" text-anchor="middle" font-size="18" font-weight="600" fill="var(--teal)" class="literal">−</text>
+  </g>
+  <g id="waves">
+  <text x="43" y="211" text-anchor="middle" font-size="14" font-weight="500" fill="var(--blue)">A − B</text>
+  <path d="M88 226H332" fill="none" stroke="var(--faint)" stroke-width="1.3"/>
+  <path d="M88.00 226.00 L90.00 222.66 L92.00 219.35 L94.00 216.11 L96.00 212.98 L98.00 210.00 L100.00 207.19 L102.00 204.59 L104.00 202.22 L106.00 200.11 L108.00 198.29 L110.00 196.77 L112.00 195.57 L114.00 194.70 L116.00 194.18 L118.00 194.00 L120.00 194.18 L122.00 194.70 L124.00 195.57 L126.00 196.77 L128.00 198.29 L130.00 200.11 L132.00 202.22 L134.00 204.59 L136.00 207.19 L138.00 210.00 L140.00 212.98 L142.00 216.11 L144.00 219.35 L146.00 222.66 L148.00 226.00 L150.00 229.34 L152.00 232.65 L154.00 235.89 L156.00 239.02 L158.00 242.00 L160.00 244.81 L162.00 247.41 L164.00 249.78 L166.00 251.89 L168.00 253.71 L170.00 255.23 L172.00 256.43 L174.00 257.30 L176.00 257.82 L178.00 258.00 L180.00 257.82 L182.00 257.30 L184.00 256.43 L186.00 255.23 L188.00 253.71 L190.00 251.89 L192.00 249.78 L194.00 247.41 L196.00 244.81 L198.00 242.00 L200.00 239.02 L202.00 235.89 L204.00 232.65 L206.00 229.34 L208.00 226.00 L210.00 222.66 L212.00 219.35 L214.00 216.11 L216.00 212.98 L218.00 210.00 L220.00 207.19 L222.00 204.59 L224.00 202.22 L226.00 200.11 L228.00 198.29 L230.00 196.77 L232.00 195.57 L234.00 194.70 L236.00 194.18 L238.00 194.00 L240.00 194.18 L242.00 194.70 L244.00 195.57 L246.00 196.77 L248.00 198.29 L250.00 200.11 L252.00 202.22 L254.00 204.59 L256.00 207.19 L258.00 210.00 L260.00 212.98 L262.00 216.11 L264.00 219.35 L266.00 222.66 L268.00 226.00 L270.00 229.34 L272.00 232.65 L274.00 235.89 L276.00 239.02 L278.00 242.00 L280.00 244.81 L282.00 247.41 L284.00 249.78 L286.00 251.89 L288.00 253.71 L290.00 255.23 L292.00 256.43 L294.00 257.30 L296.00 257.82 L298.00 258.00 L300.00 257.82 L302.00 257.30 L304.00 256.43 L306.00 255.23 L308.00 253.71 L310.00 251.89 L312.00 249.78 L314.00 247.41 L316.00 244.81 L318.00 242.00 L320.00 239.02 L322.00 235.89 L324.00 232.65 L326.00 229.34 L328.00 226.00" fill="none" stroke="var(--blue)" stroke-width="2.4"/>
+  <text x="43" y="323" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">Load</text>
+  <path d="M88 338H332" fill="none" stroke="var(--faint)" stroke-width="1.3"/>
+  <path d="M88.00 338.00 L90.00 334.66 L92.00 331.35 L94.00 328.11 L96.00 324.98 L98.00 322.00 L100.00 319.19 L102.00 316.59 L104.00 314.22 L106.00 312.11 L108.00 310.29 L110.00 308.77 L112.00 307.57 L114.00 306.70 L116.00 306.18 L118.00 306.00 L120.00 306.18 L122.00 306.70 L124.00 307.57 L126.00 308.77 L128.00 310.29 L130.00 312.11 L132.00 314.22 L134.00 316.59 L136.00 319.19 L138.00 322.00 L140.00 324.98 L142.00 328.11 L144.00 331.35 L146.00 334.66 L148.00 338.00 L150.00 334.66 L152.00 331.35 L154.00 328.11 L156.00 324.98 L158.00 322.00 L160.00 319.19 L162.00 316.59 L164.00 314.22 L166.00 312.11 L168.00 310.29 L170.00 308.77 L172.00 307.57 L174.00 306.70 L176.00 306.18 L178.00 306.00 L180.00 306.18 L182.00 306.70 L184.00 307.57 L186.00 308.77 L188.00 310.29 L190.00 312.11 L192.00 314.22 L194.00 316.59 L196.00 319.19 L198.00 322.00 L200.00 324.98 L202.00 328.11 L204.00 331.35 L206.00 334.66 L208.00 338.00 L210.00 334.66 L212.00 331.35 L214.00 328.11 L216.00 324.98 L218.00 322.00 L220.00 319.19 L222.00 316.59 L224.00 314.22 L226.00 312.11 L228.00 310.29 L230.00 308.77 L232.00 307.57 L234.00 306.70 L236.00 306.18 L238.00 306.00 L240.00 306.18 L242.00 306.70 L244.00 307.57 L246.00 308.77 L248.00 310.29 L250.00 312.11 L252.00 314.22 L254.00 316.59 L256.00 319.19 L258.00 322.00 L260.00 324.98 L262.00 328.11 L264.00 331.35 L266.00 334.66 L268.00 338.00 L270.00 334.66 L272.00 331.35 L274.00 328.11 L276.00 324.98 L278.00 322.00 L280.00 319.19 L282.00 316.59 L284.00 314.22 L286.00 312.11 L288.00 310.29 L290.00 308.77 L292.00 307.57 L294.00 306.70 L296.00 306.18 L298.00 306.00 L300.00 306.18 L302.00 306.70 L304.00 307.57 L306.00 308.77 L308.00 310.29 L310.00 312.11 L312.00 314.22 L314.00 316.59 L316.00 319.19 L318.00 322.00 L320.00 324.98 L322.00 328.11 L324.00 331.35 L326.00 334.66 L328.00 338.00" fill="none" stroke="var(--teal)" stroke-width="2.4"/>
+  <path d="M88 179V354" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M148 179V354" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M208 179V354" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M268 179V354" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M328 179V354" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  </g>
+</svg>

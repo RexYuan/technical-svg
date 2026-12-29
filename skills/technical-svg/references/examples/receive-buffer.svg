@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="377" viewBox="0 0 360 377" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Only the missing frame is resent · Receive buffer</title>
+  <desc id="desc">Frames 1, 2 and 3 are sent in order. Frame 2 is lost. The receiver delivers 1, holds 3 and delivers 2 then 3 when the retry arrives. Acknowledgments are omitted.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--amber:#9a4b12}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--amber:#ffc07e}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="377" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="62" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Arrival</text>
+  <text x="179" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Waiting</text>
+  <text x="303" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Deliver</text>
+  <g id="receive-0">
+  <circle cx="57" cy="95" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="57" y="100" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <path d="M81 95h24" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="110" y="77" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="130" y="68" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <rect x="156" y="77" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="176" y="68" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <rect x="202" y="77" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="222" y="68" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <path d="M250 95h23" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <text x="309" y="100" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  </g>
+  <g id="receive-1">
+  <circle cx="57" cy="190" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="57" y="195" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">3</text>
+  <path d="M81 190h24" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="110" y="172" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="130" y="163" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <rect x="156" y="172" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="176" y="163" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <rect x="202.0" y="172.0" width="40" height="36" rx="6" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="222" y="195" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)">3</text>
+  <text x="222" y="163" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <path d="M158 190h36" fill="none" stroke="var(--amber)" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <text x="174" y="230" text-anchor="middle" font-size="14" font-weight="500" fill="var(--amber)">Missing 2</text>
+  <text x="309" y="195" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">—</text>
+  </g>
+  <g id="receive-2">
+  <circle cx="57" cy="285" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="57" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">2</text>
+  <path d="M81 285h24" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="110" y="267" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="130" y="258" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <rect x="156" y="267" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="176" y="258" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <rect x="202" y="267" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="222" y="258" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <path d="M250 285h23" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <text x="309" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">2, 3</text>
+  </g>
+  <text x="180" y="353" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Buffer after each arrival</text>
+</svg>

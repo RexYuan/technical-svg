@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="371" viewBox="0 0 360 371" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Which way does the robot turn? · Wheel paths</title>
+  <desc id="desc">The left and right wheels move forward at 2 and 4 m/s. With 2 m between the wheels and no slip, the robot turns left at 1 rad/s. Its center follows a 3 m radius at 3 m/s.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--navy:#162e46;--steel:#d7e1ed}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--navy:#1e3e62;--steel:#2c3d54}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="371" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <path d="M154 236A100 100 0 0 0 54 136" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <text x="34" y="141" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">2</text>
+  <path d="M204 236A150 150 0 0 0 54 86" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  <text x="34" y="91" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">3</text>
+  <path d="M254 236A200 200 0 0 0 54 36" fill="none" stroke="var(--edge)" stroke-width="2" marker-end="url(#tip-edge)"/>
+  <text x="34" y="41" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <g id="chassis" transform="translate(204 236)">
+  <rect x="-38" y="-47" width="76" height="94" rx="10" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="-28" y="-36" width="56" height="68" rx="6" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="-60" y="-30" width="20" height="60" rx="5" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M-56 -22h12" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M-56 -13h12" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M-56 -4h12" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M-56 5h12" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M-56 14h12" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="40" y="-30" width="20" height="60" rx="5" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M44 -22h12" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M44 -13h12" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M44 -4h12" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M44 5h12" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M44 14h12" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M-11 -17L0 -29L11 -17" fill="none" stroke="var(--blue)" stroke-width="2.6"/>
+  <circle cx="0" cy="0" r="5" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <circle cx="-14" cy="20" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <circle cx="14" cy="20" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  </g>
+  <path d="M54 236H254" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <circle cx="54" cy="236" r="4" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <text x="54" y="217" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Pivot</text>
+  <text x="108" y="31" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">m/s</text>
+  <path d="M54 324v6H204v-6" fill="none" stroke="var(--blue)" stroke-width="1.45"/>
+  <text x="129.0" y="349" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">R = 3 m</text>
+  <path d="M154 291v6H254v-6" fill="none" stroke="var(--edge)" stroke-width="1.45"/>
+  <text x="204.0" y="316" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2 m</text>
+  <text x="273" y="352" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Left · 1 rad/s</text>
+</svg>

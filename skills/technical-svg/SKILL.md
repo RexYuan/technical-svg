@@ -32,7 +32,9 @@ For measured or simulated behavior, choose a **checkable case** before drawing. 
 
 When similar outcomes could hide different causes, choose a case that exposes the difference. Two arms can reach the same target with different joint angles. A pulse can occur between readings and leave no trace in the sampled data. Decide what the reader can observe and which details require a second view. [Choose a comparison](DESIGN.md#compare-causes-and-results) before adding more labels.
 
-Deliver one view by default. In an A/B review, carry the format and numbering into follow-up rounds. Vary [what the reader can inspect](DESIGN.md#show-the-same-facts-two-ways) while keeping the facts and visual vocabulary consistent. Show the options together at the same width. Keep each source identifiable so the user can select either, both or neither.
+Identify the evidence the reader needs. For timing, preserve the intervals. For connectivity, keep the actual paths and switch positions. For a decision, show the alternatives at the point of choice. Try covering the answer label. Can the reader still recover it from the [marks and scale](DESIGN.md#make-the-result-readable)?
+
+Deliver one view by default. In an A/B review, carry the format and numbering into follow-up rounds. Give each view a different question about [the same case](DESIGN.md#show-the-same-facts-two-ways). One can show what happened and the other why. If a small aligned inset answers the second question, keep the main subject intact. Show options at equal width and let the user select either, both or neither.
 
 Before styling, place the feature that makes the subject recognizable. It might be a real connector, a repeated slice of data or the precise point where paths rejoin. Draw it directly. Use the construction notes for the parts you need.
 
@@ -41,6 +43,7 @@ Before styling, place the feature that makes the subject recognizable. It might 
 | Architecture, networks and pipelines | [Flows and ports](references/diagrams.md#architecture-and-flows), [systems and routing](references/diagrams.md#systems-and-routing) and [cache decision](references/examples/tile-cache.svg) |
 | Circuits, logic and measurement | [Nodes, probes, gates and responses](references/diagrams.md#circuits-and-logic) |
 | Processor timing and memory | [Stage occupancy and cache replacement](references/diagrams.md#processors-and-caches) |
+| Searches, queues and shared resources | [Decisions and state changes](references/diagrams.md#decisions-and-state-changes) |
 | Parts, cutaways and motion | [Projection, section planes and travel](references/icons.md#sections-and-motion), [joints and assemblies](references/icons.md#joints-and-assemblies) |
 | Signals and feedback | [Aligned traces and switching thresholds](references/diagrams.md#signals-and-feedback), [sampling and direction](references/diagrams.md#sampling-and-direction) |
 | Branches, dependencies and ownership | [Decisions and handoffs](references/diagrams.md#decisions-and-handoffs) |

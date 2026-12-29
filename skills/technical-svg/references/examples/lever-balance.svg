@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="323" viewBox="0 0 360 323" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A short arm balances a longer one · Lever arms</title>
+  <desc id="desc">A 3 N force acts 4 m left of a pivot. A 6 N force acts 2 m to the right. Both moments are 12 N·m and oppose each other. The beam is ideal and weightless.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--steel:#d7e1ed}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--steel:#2c3d54}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="323" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="lever">
+  <rect x="28" y="158" width="305" height="18" rx="3" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M48 158v8" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M92 158v8" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M136 158v8" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M180 158v8" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M224 158v8" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M268 158v8" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M312 158v8" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M224 173L247 212H201Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M191 218l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M200 218l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M209 218l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M218 218l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M227 218l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M236 218l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M245 218l6 -6" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <rect x="191" y="218" width="66" height="6" rx="1" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="224" cy="174" r="6" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M48 101V155" fill="none" stroke="var(--blue)" stroke-width="2.6" marker-end="url(#tip-blue)"/>
+  <text x="48" y="88" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">3 N</text>
+  <path d="M312 47V155" fill="none" stroke="var(--teal)" stroke-width="2.6" marker-end="url(#tip-teal)"/>
+  <text x="312" y="34" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">6 N</text>
+  <path d="M201 95Q168 118 191 151" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  <path d="M247 95Q280 118 257 151" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <path d="M48 243v6H224v-6" fill="none" stroke="var(--blue)" stroke-width="1.45"/>
+  <text x="136.0" y="268" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">4 m</text>
+  <path d="M224 243v6H312v-6" fill="none" stroke="var(--teal)" stroke-width="1.45"/>
+  <text x="268.0" y="268" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">2 m</text>
+  </g>
+  <text x="180" y="304" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">3 × 4 = 6 × 2</text>
+</svg>

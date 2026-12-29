@@ -20,10 +20,10 @@ def rows(guide, columns):
 
 class ReferenceTests(unittest.TestCase):
     def test_local_links(self):
-        for path in [*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md"), *SKILL.rglob("*.md")]:
+        for path in [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md"), *SKILL.rglob("*.md")]:
             text = path.read_text(encoding="utf-8")
             links = re.findall(r"\]\(([^)]+)\)", text)
-            links.extend(re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', text))
+            links.extend(re.findall(r'<(?:img|a)\b[^>]*\b(?:src|href)="([^"]+)"', text))
             for link in links:
                 if "://" in link:
                     continue
@@ -39,15 +39,69 @@ class ReferenceTests(unittest.TestCase):
     def test_gallery(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("GALLERY.md", re.findall(r"\]\(([^)]+)\)", readme))
-        gallery = (ROOT / "GALLERY.md").read_text(encoding="utf-8")
-        sources = [p.relative_to(ROOT).as_posix() for p in (REFS / "examples").glob("*.svg")]
-        self.assertCountEqual(re.findall(r"\]\(([^)]+\.svg)\)", gallery), sources)
-        # The inline glyph needs host colors, so the gallery shows its paired render.
-        previews = ["docs/download-preview.png" if p.endswith("/download.svg") else p
-                    for p in sources]
-        self.assertCountEqual(re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', gallery), previews)
-        for image in re.findall(r'<img\b[^>]*>', gallery):
-            self.assertRegex(image, r'\balt="[^"]+"')
+        index = (ROOT / "GALLERY.md").read_text(encoding="utf-8")
+        pages = re.findall(r"\]\((docs/gallery/[^)]+\.md)\)", index)
+        self.assertCountEqual([ROOT / page for page in pages], (ROOT / "docs/gallery").glob("*.md"))
+        sources = list((REFS / "examples").glob("*.svg"))
+        self.assertIn(f"{len(sources)} illustrations", index)
+        self.assertIn(f"{len(sources)} illustrated examples", (ROOT / "plugin.json").read_text())
+        linked, shown = [], []
+        for page in ["GALLERY.md", *pages]:
+            path = ROOT / page
+            text = path.read_text(encoding="utf-8")
+            for image in re.findall(r'<img\b[^>]*>', text):
+                self.assertRegex(image, r'\balt="[^"]+"')
+            if page == "GALLERY.md":
+                # Section thumbnails repeat one example from each linked page.
+                text = text.split("## General-purpose examples")[0]
+            else:
+                count = text.count("<img ")
+                self.assertIn(f"Browse all {count} illustrations →]({page})", index)
+            linked.extend((path.parent / s).resolve() for s in re.findall(r"\]\(([^)]+\.svg)\)", text))
+            shown.extend((path.parent / s).resolve() for s in re.findall(r'<img\b[^>]*src="([^"]+)"', text))
+        self.assertCountEqual(linked, sources)
+        self.assertCountEqual(shown, [ROOT / "docs/download-preview.png" if p.name == "download.svg"
+                                      else p for p in sources])
+
+    def test_round_robin(self):
+        queue = ET.parse(REFS / "examples/ready-queue.svg")
+        timeline = ET.parse(REFS / "examples/round-robin.svg")
+        slices = queue.findall("{*}g")
+        bars = timeline.findall("{*}g[@id='timeline']/{*}rect")
+        self.assertEqual(len(bars), len(slices))
+        remaining = {"A": 5, "B": 3, "C": 1}
+        ready = list(remaining)
+        time = 0
+        for row, bar in zip(slices, bars):
+            task = ready[0]
+            run = min(2, remaining[task])
+            cells = sorted(row.findall("{*}text"), key=lambda t: float(t.get("x")))
+            self.assertEqual([t.text for t in cells], [str(time), *reversed(ready), f"{task} {run} ms"])
+            # The time axis begins at 59 with a one-unit inset on each side of a bar.
+            self.assertEqual(float(bar.get("x")), 60 + time * 30)
+            self.assertEqual(float(bar.get("width")), run * 30 - 2)
+            self.assertEqual(float(bar.get("y")), 78.5 + "ABC".index(task) * 65)
+            time += run
+            remaining[task] -= run
+            ready.pop(0)
+            if remaining[task]:
+                ready.append(task)
+        self.assertEqual(ready, [])
+
+    def test_trailing_mean(self):
+        plot = ET.parse(REFS / "examples/moving-average.svg").find("{*}g[@id='overlay']")
+        windows = ET.parse(REFS / "examples/averaging-windows.svg").findall("{*}g")
+        dots = plot.findall("{*}circle[@r='5']")
+        # The legend square has no outline.
+        means = plot.findall("{*}rect[@fill='var(--teal)'][@stroke='var(--paper)']")
+        self.assertEqual((len(dots), len(means), len(windows)), (5, 3, 3))
+        for i, (window, mark) in enumerate(zip(windows, means)):
+            values = [int(t.text) for t in window.findall("{*}text") if t.text.isdigit()]
+            self.assertEqual(values[:5], [1, 4, 7, 7, 1])
+            self.assertEqual(sum(values[i:i+3]), 3 * values[5])
+            # A trailing window ends on the newest sample. Y increases downwards.
+            self.assertEqual(float(mark.get("x")) + 5, float(dots[i+2].get("cx")))
+            self.assertEqual(float(mark.get("y")) + 5, 252 - 24 * values[5])
 
     def test_slider_crank_alignment(self):
         root = ET.parse(REFS / "examples/slider-crank.svg")

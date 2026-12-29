@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="327" viewBox="0 0 360 327" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Read a 0.1 mm vernier · Sliding scales</title>
+  <desc id="desc">Ten vernier divisions span nine millimeters. The zero is 0.4 mm past 12 mm and mark 4 aligns at 16 mm. The measured length is 12.4 mm.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--steel:#d7e1ed}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--steel:#2c3d54}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="327" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="rule">
+  <rect x="16" y="57" width="328" height="81" rx="3" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="49" y="141" width="258" height="87" rx="4" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M276 157v56" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <path d="M281 157v56" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <path d="M286 157v56" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <path d="M291 157v56" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <path d="M296 157v56" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <text x="80" y="33" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Main scale (mm)</text>
+  <text x="274" y="33" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">Aligned ticks</text>
+  <path d="M226 29H146V72" fill="none" stroke="var(--teal)" stroke-width="1.3"/>
+  <path d="M26.00 138v-38" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="26" y="91" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">10</text>
+  <path d="M46.00 138v-24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M66.00 138v-38" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="66" y="91" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">12</text>
+  <path d="M86.00 138v-24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M106.00 138v-38" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="106" y="91" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">14</text>
+  <path d="M126.00 138v-24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M146.00 138v-38" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <text x="146" y="91" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">16</text>
+  <path d="M166.00 138v-24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M186.00 138v-38" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="186" y="91" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">18</text>
+  <path d="M206.00 138v-24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M226.00 138v-38" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="226" y="91" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">20</text>
+  <path d="M246.00 138v-24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M266.00 138v-38" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="266" y="91" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">22</text>
+  <path d="M286.00 138v-24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M306.00 138v-38" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="306" y="91" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">24</text>
+  <path d="M326.00 138v-24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M74.00 141v39" fill="none" stroke="var(--blue)" stroke-width="2.3"/>
+  <text x="74.0" y="199" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">0</text>
+  <path d="M92.00 141v24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M110.00 141v39" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="110.0" y="199" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <path d="M128.00 141v24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M146.00 141v39" fill="none" stroke="var(--teal)" stroke-width="2.3"/>
+  <text x="146.0" y="199" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">4</text>
+  <path d="M164.00 141v24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M182.00 141v39" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="182.0" y="199" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <path d="M200.00 141v24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M218.00 141v39" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="218.0" y="199" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <path d="M236.00 141v24" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M254.00 141v39" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="254.0" y="199" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">10</text>
+  <circle cx="146" cy="139" r="3.5" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <path d="M74 263V211" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <text x="121" y="266" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">Zero</text>
+  <text x="180" y="304" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">12 + 4 × 0.1 = 12.4 mm</text>
+  </g>
+</svg>

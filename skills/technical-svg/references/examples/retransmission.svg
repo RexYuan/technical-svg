@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="377" viewBox="0 0 360 377" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Only the missing frame is resent · Wire sequence</title>
+  <desc id="desc">Frames 1, 2 and 3 are sent in order. Frame 2 is lost. The receiver delivers 1, holds 3 and delivers 2 then 3 when the retry arrives. Acknowledgments are omitted.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--amber:#9a4b12}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--amber:#ffc07e}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-amber" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--amber)"/></marker>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="377" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="exchange">
+  <rect x="14.0" y="18.0" width="100" height="36" rx="6" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="64" y="41" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)">Sender</text>
+  <path d="M64 55V349" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <rect x="246.0" y="18.0" width="100" height="36" rx="6" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="296" y="41" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)">Receiver</text>
+  <path d="M296 55V349" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M64 76L296 104" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <circle cx="64" cy="76" r="3" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="161" y="71" text-anchor="middle" font-size="14" font-weight="500" fill="var(--blue)">Frame 1</text>
+  <text x="286" y="124" text-anchor="end" font-size="14" font-weight="500" fill="var(--blue)">Deliver 1</text>
+  <path d="M64 147L164 160" fill="none" stroke="var(--amber)" stroke-width="1.7" marker-end="url(#tip-amber)"/>
+  <circle cx="64" cy="147" r="3" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="119" y="142" text-anchor="middle" font-size="14" font-weight="500" fill="var(--amber)">Frame 2</text>
+  <path d="M171 152l16 16M187 152l-16 16" fill="none" stroke="var(--amber)" stroke-width="2.5"/>
+  <text x="220" y="164" text-anchor="middle" font-size="14" font-weight="500" fill="var(--amber)">Lost</text>
+  <path d="M64 204L296 232" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <circle cx="64" cy="204" r="3" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="161" y="199" text-anchor="middle" font-size="14" font-weight="500" fill="var(--blue)">Frame 3</text>
+  <text x="286" y="252" text-anchor="end" font-size="14" font-weight="500" fill="var(--blue)">Hold 3</text>
+  <path d="M64 293L296 321" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <circle cx="64" cy="293" r="3" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="161" y="288" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">Retry 2</text>
+  <text x="286" y="341" text-anchor="end" font-size="14" font-weight="500" fill="var(--teal)">Deliver 2, then 3</text>
+  </g>
+</svg>

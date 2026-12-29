@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="354" viewBox="0 0 360 354" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Find the first 4 · Shrinking range</title>
+  <desc id="desc">A lower-bound search of 1, 4, 4, 4, 6, 8, 9 probes indices 3, 1 and 0. Equality keeps the left half. The first 4 is at index 1.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="354" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="45" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <text x="90" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <text x="135" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <text x="180" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <text x="225" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="270" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <text x="315" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <g id="probe-0">
+  <rect x="25" y="53" width="40" height="34" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="45" y="75" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">1</text>
+  <rect x="70" y="53" width="40" height="34" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="90" y="75" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">4</text>
+  <rect x="115" y="53" width="40" height="34" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="135" y="75" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">4</text>
+  <rect x="160" y="53" width="40" height="34" rx="4" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="180" y="75" text-anchor="middle" font-size="16" font-weight="600" fill="var(--white)" class="literal">4</text>
+  <rect x="205" y="53" width="40" height="34" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="225" y="75" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">6</text>
+  <rect x="250" y="53" width="40" height="34" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="270" y="75" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">8</text>
+  <rect x="295" y="53" width="40" height="34" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="315" y="75" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">9</text>
+  <path d="M24 93v6H336v-6" fill="none" stroke="var(--blue)" stroke-width="1.4"/>
+  </g>
+  <g id="probe-1">
+  <rect x="25" y="134" width="40" height="34" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="45" y="156" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">1</text>
+  <rect x="70" y="134" width="40" height="34" rx="4" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="90" y="156" text-anchor="middle" font-size="16" font-weight="600" fill="var(--white)" class="literal">4</text>
+  <rect x="115" y="134" width="40" height="34" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="135" y="156" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">4</text>
+  <text x="180" y="156" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="225" y="156" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <text x="270" y="156" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <text x="315" y="156" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">9</text>
+  <path d="M24 174v6H156v-6" fill="none" stroke="var(--blue)" stroke-width="1.4"/>
+  </g>
+  <g id="probe-2">
+  <rect x="25" y="215" width="40" height="34" rx="4" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="45" y="237" text-anchor="middle" font-size="16" font-weight="600" fill="var(--white)" class="literal">1</text>
+  <text x="90" y="237" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="135" y="237" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="180" y="237" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="225" y="237" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <text x="270" y="237" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <text x="315" y="237" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">9</text>
+  <path d="M24 255v6H66v-6" fill="none" stroke="var(--blue)" stroke-width="1.4"/>
+  </g>
+  <path d="M90 301V253" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <text x="90" y="325" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">Index 1</text>
+  <text x="232" y="324" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">First value ≥ 4</text>
+</svg>

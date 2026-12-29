@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="331" viewBox="0 0 360 331" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A 6 KiB request in a 32 KiB pool · Split tree</title>
+  <desc id="desc">A buddy allocator halves 32 KiB twice. It allocates the lowest 8 KiB block, with 2 KiB unused inside. Aligned free blocks of 8 and 16 KiB remain.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="331" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <rect x="115.0" y="24.0" width="130" height="36" rx="6" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="180" y="47" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)">32 KiB</text>
+  <path d="M180 62V82H100V110" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <path d="M180 62V82H260V110" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="41.5" y="115.0" width="117" height="36" rx="6" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="100" y="138" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)">16 KiB</text>
+  <rect x="201.5" y="115.0" width="117" height="36" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="260" y="138" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)">16 free</text>
+  <path d="M100 153v20H57V202" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <path d="M100 153v20H177V202" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="12.0" y="208.0" width="90" height="36" rx="6" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="57" y="231" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)">8 held</text>
+  <rect x="132.0" y="208.0" width="90" height="36" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="177" y="231" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)">8 free</text>
+  <path d="M57 246v22H180v8" fill="none" stroke="var(--blue)" stroke-width="1.7"/>
+  <text x="182" y="294" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">6 used + 2 unused</text>
+  <text x="290" y="245" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">All in KiB</text>
+</svg>

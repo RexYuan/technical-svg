@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="351" viewBox="0 0 360 351" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Same period, different duty cycles · Time traces</title>
+  <desc id="desc">Two ideal 0 to 4 V pulse trains repeat every 4 ms. On-times of 1 and 3 ms produce averages of 1 and 3 V, respectively.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="351" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="duty-1">
+  <text x="26" y="32" text-anchor="start" font-size="15" font-weight="600" fill="var(--blue)">25% duty</text>
+  <text x="265" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">Mean 1 V</text>
+  <rect x="62" y="62" width="33" height="68" rx="0" fill="var(--ice)" stroke="none" stroke-width="1.5"/>
+  <path d="M62 130v-68h33v68H194" fill="none" stroke="var(--blue)" stroke-width="2.2"/>
+  <rect x="194" y="62" width="33" height="68" rx="0" fill="var(--ice)" stroke="none" stroke-width="1.5"/>
+  <path d="M194 130v-68h33v68H326" fill="none" stroke="var(--blue)" stroke-width="2.2"/>
+  <path d="M62 113H326" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="62" y="152" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0 ms</text>
+  <text x="194" y="152" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4 ms</text>
+  <text x="326" y="152" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">8 ms</text>
+  <text x="32" y="67" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4 V</text>
+  <text x="32" y="134" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0 V</text>
+  </g>
+  <g id="duty-3">
+  <text x="26" y="192" text-anchor="start" font-size="15" font-weight="600" fill="var(--teal)">75% duty</text>
+  <text x="265" y="192" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">Mean 3 V</text>
+  <rect x="62" y="222" width="99" height="68" rx="0" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <path d="M62 290v-68h99v68H194" fill="none" stroke="var(--teal)" stroke-width="2.2"/>
+  <rect x="194" y="222" width="99" height="68" rx="0" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <path d="M194 290v-68h99v68H326" fill="none" stroke="var(--teal)" stroke-width="2.2"/>
+  <path d="M62 239H326" fill="none" stroke="var(--edge)" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="62" y="312" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0 ms</text>
+  <text x="194" y="312" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4 ms</text>
+  <text x="326" y="312" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">8 ms</text>
+  <text x="32" y="227" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4 V</text>
+  <text x="32" y="294" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0 V</text>
+  </g>
+</svg>

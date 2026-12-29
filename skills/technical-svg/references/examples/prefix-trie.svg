@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="350" viewBox="0 0 360 350" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">The most specific route wins · Decision tree</title>
+  <desc id="desc">In this illustrative eight-bit address space, destination 10110110 matches 10, 101 and 1011. The longest matching prefix selects port C.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="350" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <rect x="118.0" y="19.0" width="124" height="30" rx="5" fill="var(--navy)" stroke="none" stroke-width="1.5"/>
+  <text x="180" y="39" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">10110110</text>
+  <path d="M180 51V76" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <path d="M180 116v12H96v26" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <rect x="62.5" y="161.0" width="67" height="36" rx="6" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="96" y="184" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)">100</text>
+  <path d="M180 128h43v31" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <circle cx="180" cy="128" r="3" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="240" y="144" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <rect x="130.0" y="76.0" width="100" height="40" rx="6" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="180" y="101" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)">10 → A</text>
+  <path d="M223 200v12H139v26" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <rect x="105.5" y="245.0" width="67" height="36" rx="6" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="139" y="268" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)">1010</text>
+  <path d="M223 212h42v31" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <circle cx="223" cy="212" r="3" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="283" y="228" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <rect x="173.0" y="160.0" width="100" height="40" rx="6" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="223" y="185" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)">101 → B</text>
+  <rect x="215.0" y="244.0" width="100" height="40" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="265" y="269" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)">1011 → C</text>
+  <text x="180" y="323" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">Last matching route is port C</text>
+</svg>

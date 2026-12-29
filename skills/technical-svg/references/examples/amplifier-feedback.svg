@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="340" viewBox="0 0 360 340" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Three volts out for one volt in · Voltage ladder</title>
+  <desc id="desc">In an ideal non-inverting amplifier, a 2 kΩ feedback resistor and 1 kΩ resistor to ground return one third of the output. A 1 V input yields 3 V. Assume operation within the supply rails.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="340" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="loop">
+  <rect x="19.0" y="29.0" width="72" height="36" rx="6" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="55" y="52" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)">1 V in</text>
+  <path d="M93 47H111V32H137" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <path d="M138 14L207 47L138 80Z" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="151" y="37" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">+</text>
+  <text x="151" y="68" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">−</text>
+  <path d="M207 47H273V83" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <text x="310" y="52" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">3 V</text>
+  <g transform="translate(273 116) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <text x="218" y="121" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">2 kΩ</text>
+  <path d="M273 149V190H110V63H138" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M209 190H132" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <g transform="translate(273 237) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <path d="M273 190V204M273 270V295" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M260 295h26m-21 6h16m-11 6h6" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <circle cx="273" cy="190" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="218" y="242" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">1 kΩ</text>
+  <text x="314" y="195" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">1 V</text>
+  <text x="314" y="300" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">0 V</text>
+  <text x="180" y="176" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">One third returns</text>
+  <path d="M45 221V305H168" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M45 305L141 221" fill="none" stroke="var(--blue)" stroke-width="2.4"/>
+  <path d="M45 242H117V305" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <circle cx="117" cy="242" r="4" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="26" y="247" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3 V</text>
+  <text x="117" y="325" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1 V</text>
+  </g>
+</svg>

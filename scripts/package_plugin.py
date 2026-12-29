@@ -21,6 +21,10 @@ def package(out):
     gallery = (ROOT / "GALLERY.md").read_text(encoding="utf-8")
     examples = SKILL / "references/examples"
     names = re.findall(r"\]\(skills/technical-svg/references/examples/([\w.-]+\.svg)\)", gallery)
+    for page in re.findall(r"\]\((docs/gallery/[\w-]+\.md)\)", gallery):
+        chapter = (ROOT / page).read_text(encoding="utf-8")
+        names.extend(re.findall(
+            r"\]\(\.\./\.\./skills/technical-svg/references/examples/([\w.-]+\.svg)\)", chapter))
     if not names or sorted(names) != sorted(p.name for p in examples.glob("*.svg")):
         raise ValueError("Check GALLERY.md against references/examples before packaging")
     files.extend(examples / name for name in names)

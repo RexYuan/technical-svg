@@ -121,6 +121,13 @@ Separate views when they answer different questions or need different geometry. 
 
 Cross-check the views with one shared quantity. A byte keeps its offset, a pulse keeps its arrival time and a pair of meshing gears passes the same number of teeth per second. Derive the marks and labels from the same values so changing a parameter updates both.
 
+## Make the result readable
+
+- **Keep the evidence in view.** To read a [serial byte](references/examples/uart-frame.svg), put the samples directly on the waveform. To reverse a [motor](references/examples/h-bridge.svg), leave all four contacts visible in both states. A decoded value or a direction arrow works as a check after the reader has traced the cause.
+- **Give a small consequence a small plot.** The [amplifier](references/examples/amplifier-feedback.svg) uses the space inside the bend of the feedback path for a gain plot. The [rectifier](references/examples/bridge-rectifier.svg) needs two full traces to compare half cycles, so they share the width beneath the circuit. Size each view by the marks the reader must distinguish.
+- **Match the scale to the question.** Equal rows show successive [dispatch decisions](references/examples/ready-queue.svg). Proportional lengths show [elapsed time](references/examples/round-robin.svg). Mark which side of an event the snapshot represents. Check a short interval or a partly filled slot to catch misleading spacing.
+- **Make a comparison measurable.** Two [lever arms](references/examples/lever-balance.svg) have different lengths and forces. In the [area view](references/examples/moment-areas.svg), each cell stands for the same product of units. Count cells to recover the equal moments. For a close coincidence, [enlarge the gap](references/examples/vernier-detail.svg) and keep a shared reference tick.
+
 ## Compare causes and results
 
 - **Same result, different geometry.** Repeat the subject at the same scale and orientation when an overlay would hide either silhouette. Keep the origin and target in the same place within each view. In the [robot arm](references/examples/robot-arm.svg), the elbow moves to the opposite corner while the two joint readings stay in aligned columns.

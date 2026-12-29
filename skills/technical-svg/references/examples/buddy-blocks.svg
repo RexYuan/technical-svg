@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="331" viewBox="0 0 360 331" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A 6 KiB request in a 32 KiB pool · Physical layout</title>
+  <desc id="desc">A buddy allocator halves 32 KiB twice. It allocates the lowest 8 KiB block, with 2 KiB unused inside. Aligned free blocks of 8 and 16 KiB remain.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="331" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <rect x="36" y="51" width="288" height="38" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="180.0" y="75" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">32</text>
+  <path d="M180.0 92v22" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="36" y="119" width="144" height="38" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="108.0" y="143" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">16</text>
+  <rect x="180" y="119" width="144" height="38" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="252.0" y="143" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">16</text>
+  <path d="M108.0 160v22" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="36" y="187" width="72" height="38" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="72.0" y="211" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">8</text>
+  <rect x="108" y="187" width="72" height="38" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="144.0" y="211" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">8</text>
+  <rect x="180" y="187" width="144" height="38" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="252.0" y="211" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">16</text>
+  <path d="M72.0 228v22" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="36" y="255" width="54" height="38" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="63.0" y="279" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">6</text>
+  <rect x="90" y="255" width="18" height="38" rx="2" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <rect x="108" y="255" width="72" height="38" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="144.0" y="279" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">8</text>
+  <rect x="180" y="255" width="144" height="38" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="252.0" y="279" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">16</text>
+  <text x="36" y="35" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <text x="108" y="35" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <text x="180" y="35" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">16</text>
+  <text x="324" y="35" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">32</text>
+  <path d="M99 294v18h19" fill="none" stroke="var(--amber)" stroke-width="1.7"/>
+  <text x="169" y="317" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">2 unused</text>
+  <text x="276" y="317" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Units in KiB</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="348" viewBox="0 0 360 348" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Three readers, one fetch · Fan-in and return</title>
+  <desc id="desc">A starts fetching key K. B and C request K before the reply and share the pending work. One backend reply supplies the same result to all three callers.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="348" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="readers">
+  <circle cx="56" cy="35" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="56" y="40" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">A</text>
+  <path d="M56 56V78H136V108" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <circle cx="180" cy="35" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="180" y="40" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">B</text>
+  <path d="M180 56V78H180V108" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <circle cx="304" cy="35" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="304" y="40" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">C</text>
+  <path d="M304 56V78H224V108" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <rect x="108.0" y="109.0" width="144" height="46" rx="6" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="180" y="137" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)">Pending K</text>
+  <path d="M158 157V207" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <path d="M202 207V157" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <text x="109" y="186" text-anchor="middle" font-size="14" font-weight="500" fill="var(--blue)">1 fetch</text>
+  <text x="252" y="186" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">Reply V</text>
+  <rect x="124" y="220" width="112" height="43" rx="2" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <ellipse cx="180" cy="262" rx="56" ry="10" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <ellipse cx="180" cy="220" rx="56" ry="10" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="180" y="247" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">Store</text>
+  <path d="M253 132H333V292H56" fill="none" stroke="var(--teal)" stroke-width="1.8"/>
+  <path d="M56 292v16" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="16.0" y="310.0" width="80" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="56" y="330" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">A ← V</text>
+  <path d="M180 292v16" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="140.0" y="310.0" width="80" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="180" y="330" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">B ← V</text>
+  <path d="M304 292v16" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="264.0" y="310.0" width="80" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="304" y="330" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">C ← V</text>
+  </g>
+</svg>

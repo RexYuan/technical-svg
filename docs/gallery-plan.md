@@ -32,22 +32,22 @@ The 38 original SVGs cover 33 scenarios. A plus sign joins files that count toge
 | Technical illustration and icons | 2 | 4 | 2 | tools, download |
 | **Total** | **33** | **100** | **67** | |
 
-## Accepted work · 25–40
+## Accepted work · 25–60
 
-**67 files cover 49 scenarios.** The remaining shortfalls total 51. The combined slider-crank replaces both earlier alternatives. Only the separate robot poses were selected for scenario 33.
+**102 files cover 69 scenarios.** The remaining shortfalls total 31. The combined slider-crank replaces both earlier alternatives. Only the separate robot poses were selected for scenario 33.
 
 | Discipline | Accepted IDs | Covered | Still needed |
 | --- | --- | ---: | ---: |
-| Software architecture and behavior | — | 8 | 4 |
-| Algorithms and data structures | 39A + 39B | 6 | 4 |
-| Computer architecture | 28A + 28B, 29B, 40A + 40B | 4 | 6 |
-| Networking and distributed systems | — | 6 | 4 |
-| Digital electronics | 27A + 27B, 36A + 36B | 3 | 7 |
-| Electrical engineering | 25A + 25B, 26A + 26B, 35A + 35B | 3 | 7 |
-| Mechanical engineering | 30C, 31A + 31B, 34A + 34B | 5 | 5 |
-| Embedded systems and hardware | 32A + 32B, 37A + 37B | 4 | 4 |
-| Control systems and robotics | 33B | 2 | 4 |
-| Mathematics and signal processing | 38A + 38B | 2 | 4 |
+| Software architecture and behavior | 48A + 48B, 56A + 56B | 10 | 2 |
+| Algorithms and data structures | 39A + 39B, 47A + 47B | 7 | 3 |
+| Computer architecture | 28A + 28B, 29B, 40A + 40B, 57A + 57B, 58A + 58B | 6 | 4 |
+| Networking and distributed systems | 46A + 46B, 59A + 59B | 8 | 2 |
+| Digital electronics | 27A + 27B, 36A + 36B, 43A + 43B, 44A | 5 | 5 |
+| Electrical engineering | 25A + 25B, 26A + 26B, 35A + 35B, 41B, 42B, 50A, 53A + 53B | 7 | 3 |
+| Mechanical engineering | 30C, 31A + 31B, 34A + 34B, 45A + 45B, 52A + 52B, 60A + 60B | 8 | 2 |
+| Embedded systems and hardware | 32A + 32B, 37A + 37B, 49A | 5 | 3 |
+| Control systems and robotics | 33B, 51A + 51B | 3 | 3 |
+| Mathematics and signal processing | 38A + 38B, 54A + 54B, 55A + 55B | 4 | 2 |
 | Developer workflows | — | 4 | 0 |
 | Technical illustration and icons | — | 2 | 2 |
 
@@ -73,12 +73,32 @@ Start with “Use $technical-svg to draw…” and the subject below. Include th
 | 38 | Aliasing | Sample 1 Hz and 5 Hz sine waves at 4 Hz from the same zero phase. Compare their phase advances. |
 | 39 | Min-heap insertion | Append 2 to [3, 7, 5, 10, 9, 8]. Check the swaps at indices 6, 2 and 0. |
 | 40 | Byte order | Store 0x12345678 at 0x100 in both byte orders. Follow each byte to its address. |
+| 41 | Amplifier | In an ideal non-inverting amplifier, a 2 kΩ feedback resistor and 1 kΩ resistor to ground return one third of the output. A 1 V input yields 3 V. Assume operation within the supply rails. |
+| 42 | Rectifier | An ideal diode bridge feeds a resistive load. A and B alternate polarity. Whichever AC terminal is positive feeds the top of the load, so both half cycles give a positive output. |
+| 43 | Binary addition | Four-bit unsigned addition of 0111 and 0001 yields 1000. With carry-in zero, bits 0, 1 and 2 each send a carry to the next stage. Final carry-out is zero. |
+| 44 | PWM control | Two ideal 0 to 4 V pulse trains repeat every 4 ms. On-times of 1 and 3 ms produce averages of 1 and 3 V, respectively. |
+| 45 | Lifting mechanism | In an ideal movable pulley the strands each support 50 N of a 100 N load. Pulling the free end up 200 mm lifts the load 100 mm. |
+| 46 | Routing | In this illustrative eight-bit address space, destination 10110110 matches 10, 101 and 1011. The longest matching prefix selects port C. |
+| 47 | Binary search | A lower-bound search of 1, 4, 4, 4, 6, 8, 9 probes indices 3, 1 and 0. Equality keeps the left half. The first 4 is at index 1. |
+| 48 | Concurrent requests | A starts fetching key K. B and C request K before the reply and share the pending work. One backend reply supplies the same result to all three callers. |
+| 49 | Serial framing | An idle-high 8N1 serial link sends a low start bit, 0x53 least significant bit first, and one high stop bit. The eight data samples in time order are 1 1 0 0 1 0 1 0. |
+| 50 | Motor control | In an ideal H-bridge, close only Q1 and Q4 to drive from A to B. With only Q2 and Q3 closed, current flows from B to A. The two drawings show steady states. |
+| 51 | Mobile robot | The left and right wheels move forward at 2 and 4 m/s. With 2 m between the wheels and no slip, the robot turns left at 1 rad/s. Its center follows a 3 m radius at 3 m/s. |
+| 52 | Static balance | A 3 N force acts 4 m left of a pivot. A 6 N force acts 2 m to the right. Both moments are 12 N·m and oppose each other. The beam is ideal and weightless. |
+| 53 | Bridge balance | A 6 V source feeds two unloaded dividers. With upper and lower resistors of 1 and 2 kΩ on the left and 2 and 4 kΩ on the right, both midpoint voltages are 4 V. An ideal voltmeter reads zero. |
+| 54 | Quantization | An ideal two-bit converter partitions 0 to 4 V into four equal bins. Each lower bound is included. Input 2.6 V falls in the third bin and encodes as 10. |
+| 55 | Signal processing | For 1, 4, 7, 7, 1 the three complete windows have means 4, 6 and 5. Each result is assigned to the newest sample in its window. No padding is used. |
+| 56 | File systems | Two hard links called notes and copy point to inode 42. Removing notes reduces the link count from two to one. The same data remains reachable through copy. |
+| 57 | Allocation | A buddy allocator halves 32 KiB twice. It allocates the lowest 8 KiB block, with 2 KiB unused inside. Aligned free blocks of 8 and 16 KiB remain. |
+| 58 | CPU scheduling | A, B and C arrive together in that order needing 5, 3 and 1 ms. With a 2 ms quantum and no switching overhead, C finishes at 5 ms, B at 8 ms and A at 9 ms. |
+| 59 | Network recovery | Frames 1, 2 and 3 are sent in order. Frame 2 is lost. The receiver delivers 1, holds 3 and delivers 2 then 3 when the retry arrives. Acknowledgments are omitted. |
+| 60 | Precision measurement | Ten vernier divisions span nine millimeters. The zero is 0.4 mm past 12 mm and mark 4 aligns at 16 mm. The measured length is 12.4 mm. |
 
-## Next review · 41–60
+## Next review · 61–80
 
-Compare amplifier feedback, bridge rectification, binary addition, pulse-width modulation, a movable pulley, network prefix matching, lower-bound search and concurrent requests for the same resource.
+Compare copy-on-write, interrupt handling, cache line boundaries, deadlock, stable merge, tree rotation, token buckets, a latch, logic simplification and a shift register.
 
-Then compare serial framing, an H-bridge, differential steering, a lever, bridge balance, quantization, a moving average, hard links, buddy allocation, round-robin scheduling, retransmission and a vernier scale. Drafts count only after selection.
+Then compare a transformer, filter response, rack and pinion, a lead screw, switch debounce, a seven-segment display, overshoot, coordinate frames, convolution and connector illustrations. Drafts count only after selection.
 
 ## Review and publication
 

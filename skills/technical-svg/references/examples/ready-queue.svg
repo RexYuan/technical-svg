@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="371" viewBox="0 0 360 371" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Sharing a CPU in two-millisecond turns · Ready queue</title>
+  <desc id="desc">A, B and C arrive together in that order needing 5, 3 and 1 ms. With a 2 ms quantum and no switching overhead, C finishes at 5 ms, B at 8 ms and A at 9 ms.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--violet:#625c99;--lilac:#efedfa}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--violet:#c2bcff;--lilac:#282442}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="371" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="41" y="31" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Start</text>
+  <text x="150" y="31" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Ready queue</text>
+  <text x="294" y="31" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Run</text>
+  <g id="slice-0">
+  <text x="41" y="70" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="185.0" y="49.0" width="36" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="203" y="70" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">A</text>
+  <rect x="139.0" y="49.0" width="36" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <text x="157" y="70" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">B</text>
+  <rect x="93.0" y="49.0" width="36" height="32" rx="4" fill="var(--lilac)" stroke="var(--violet)" stroke-width="1.6"/>
+  <text x="111" y="70" text-anchor="middle" font-size="15" font-weight="600" fill="var(--violet)" class="literal">C</text>
+  <path d="M226 65H251" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <text x="300" y="70" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">A 2 ms</text>
+  </g>
+  <g id="slice-1">
+  <text x="41" y="115" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <rect x="185.0" y="94.0" width="36" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <text x="203" y="115" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">B</text>
+  <rect x="139.0" y="94.0" width="36" height="32" rx="4" fill="var(--lilac)" stroke="var(--violet)" stroke-width="1.6"/>
+  <text x="157" y="115" text-anchor="middle" font-size="15" font-weight="600" fill="var(--violet)" class="literal">C</text>
+  <rect x="93.0" y="94.0" width="36" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="111" y="115" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">A</text>
+  <path d="M226 110H251" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <text x="300" y="115" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">B 2 ms</text>
+  </g>
+  <g id="slice-2">
+  <text x="41" y="160" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <rect x="185.0" y="139.0" width="36" height="32" rx="4" fill="var(--lilac)" stroke="var(--violet)" stroke-width="1.6"/>
+  <text x="203" y="160" text-anchor="middle" font-size="15" font-weight="600" fill="var(--violet)" class="literal">C</text>
+  <rect x="139.0" y="139.0" width="36" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="157" y="160" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">A</text>
+  <rect x="93.0" y="139.0" width="36" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <text x="111" y="160" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">B</text>
+  <path d="M226 155H251" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <text x="300" y="160" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">C 1 ms</text>
+  </g>
+  <g id="slice-3">
+  <text x="41" y="205" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <rect x="185.0" y="184.0" width="36" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="203" y="205" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">A</text>
+  <rect x="139.0" y="184.0" width="36" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <text x="157" y="205" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">B</text>
+  <path d="M226 200H251" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <text x="300" y="205" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">A 2 ms</text>
+  </g>
+  <g id="slice-4">
+  <text x="41" y="250" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">7</text>
+  <rect x="185.0" y="229.0" width="36" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <text x="203" y="250" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">B</text>
+  <rect x="139.0" y="229.0" width="36" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="157" y="250" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">A</text>
+  <path d="M226 245H251" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <text x="300" y="250" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">B 1 ms</text>
+  </g>
+  <g id="slice-5">
+  <text x="41" y="295" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <rect x="185.0" y="274.0" width="36" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="203" y="295" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">A</text>
+  <path d="M226 290H251" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <text x="300" y="295" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">A 1 ms</text>
+  </g>
+  <text x="180" y="352" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Front at right · start times in ms</text>
+</svg>

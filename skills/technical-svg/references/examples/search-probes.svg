@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="354" viewBox="0 0 360 354" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Find the first 4 · Decision path</title>
+  <desc id="desc">A lower-bound search of 1, 4, 4, 4, 6, 8, 9 probes indices 3, 1 and 0. Equality keeps the left half. The first 4 is at index 1.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="354" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <rect x="24.0" y="30.0" width="42" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="45" y="52" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <rect x="69.0" y="30.0" width="42" height="34" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.3"/>
+  <text x="90" y="52" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">4</text>
+  <rect x="114.0" y="30.0" width="42" height="34" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.3"/>
+  <text x="135" y="52" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">4</text>
+  <rect x="159.0" y="30.0" width="42" height="34" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.3"/>
+  <text x="180" y="52" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">4</text>
+  <rect x="204.0" y="30.0" width="42" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="225" y="52" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <rect x="249.0" y="30.0" width="42" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="270" y="52" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <rect x="294.0" y="30.0" width="42" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="315" y="52" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">9</text>
+  <path d="M180 142v16H117v23" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <circle cx="180" cy="122" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="180" y="127" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">3</text>
+  <text x="244" y="127" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4 = 4</text>
+  <text x="294" y="127" text-anchor="start" font-size="14" font-weight="500" fill="var(--blue)">Left</text>
+  <path d="M117 222v16H57v23" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <circle cx="117" cy="202" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="117" y="207" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <text x="181" y="207" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4 = 4</text>
+  <text x="231" y="207" text-anchor="start" font-size="14" font-weight="500" fill="var(--blue)">Left</text>
+  <circle cx="57" cy="282" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="57" y="287" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">0</text>
+  <text x="121" y="287" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1 &lt; 4</text>
+  <text x="180" y="87" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Probe index</text>
+  <path d="M79 305H185" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="205.0" y="290.0" width="104" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="257" y="310" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">Index 1</text>
+</svg>

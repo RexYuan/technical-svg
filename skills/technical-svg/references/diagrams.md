@@ -95,3 +95,18 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 
 - The [heap tree](examples/heap-tree.svg) shows which comparisons lead to the root. The [array](examples/heap-swaps.svg) shows what each swap displaces. With zero-based indices the parent is at `(i - 1) // 2` for i greater than zero. Check each intermediate row and the final heap order.
 - For [byte order](examples/byte-order.svg), use distinct bytes and keep addresses ascending. The [routes](examples/byte-routes.svg) connect equal bytes across two representations of the same word. Check both middle bytes as well as the two ends. The bits inside each byte keep their order.
+
+## Decisions and state changes
+
+- Keep competing matches visible in a [prefix table](examples/prefix-table.svg). In the [trie](examples/prefix-trie.svg), mark the last matching port along the path. For [lower bound](examples/lower-bound.svg), include duplicates and show the [next probe](examples/search-probes.svg) after equality. Check which endpoint is excluded.
+- For [coalesced requests](examples/request-coalescing.svg), count each caller once and draw only one backend fetch. Line up the [waiting intervals](examples/shared-fetch.svg) at the shared reply. For [hard links](examples/hard-links.svg), keep the inode fixed as [one name disappears](examples/unlink.svg). Count references separately from objects.
+- Pair a [split tree](examples/buddy-tree.svg) with an [address strip](examples/buddy-blocks.svg) when size and adjacency both matter. Account for the entire pool. Distinguish unused space inside an allocation from free space.
+- Draw the [ready queue](examples/ready-queue.svg) immediately before each dispatch. Mark the front. Compare each run with the [timeline](examples/round-robin.svg). For a [lost frame](examples/retransmission.svg), show the [buffer](examples/receive-buffer.svg) after each arrival. A missing frame leaves a hole until the retry releases the waiting data.
+
+## Circuits and measured results
+
+- Follow the [amplifier](examples/amplifier-feedback.svg) output back to the inverting input. For a balanced [bridge](examples/wheatstone-bridge.svg), align equal potentials in the [drop diagram](examples/bridge-drops.svg) even when resistances differ. Check both nodes against the same reference.
+- In the [rectifier](examples/bridge-rectifier.svg), align zero crossings across both traces. In the [H-bridge](examples/h-bridge.svg), follow each closed diagonal from supply to return through the motor. Keep inactive branches legible.
+- Trace each [carry](examples/ripple-adder.svg) to the next more significant stage. Put it over the receiving [column](examples/binary-carries.svg). For a [UART frame](examples/uart-frame.svg), separate framing bits and name the first bit transmitted. Check the byte in wire order.
+- For [pulse width](examples/pwm-duty.svg), hold period and amplitude fixed to isolate duty. For [quantization](examples/adc-steps.svg), mark inclusive and exclusive ends. Count [passed thresholds](examples/adc-thresholds.svg) at an exact boundary as well as inside a bin.
+- Place each [window](examples/averaging-windows.svg) under the original sample indices. For a trailing [mean](examples/moving-average.svg) without padding, start the trace at the last sample of the first complete window. Leave earlier positions empty.

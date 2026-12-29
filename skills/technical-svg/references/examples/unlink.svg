@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="350" viewBox="0 0 360 350" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two names, one file · After unlink</title>
+  <desc id="desc">Two hard links called notes and copy point to inode 42. Removing notes reduces the link count from two to one. The same data remains reachable through copy.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--amber:#9a4b12;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--amber:#ffc07e;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="350" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="snapshot-0">
+  <text x="23" y="30" text-anchor="start" font-size="15" font-weight="600" fill="var(--ink)">Before</text>
+  <g transform="translate(49 87) rotate(0)">
+  <path d="M-17 -22H5L17 -10V22H-17Z" fill="var(--soft)" stroke="var(--blue)" stroke-width="1.7"/>
+  <path d="M5 -22V-10H17M-9 -3h17M-9 4h17M-9 11h10" fill="none" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="0" y="46" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">notes</text>
+  </g>
+  <g transform="translate(139 87) rotate(0)">
+  <path d="M-17 -22H5L17 -10V22H-17Z" fill="var(--soft)" stroke="var(--blue)" stroke-width="1.7"/>
+  <path d="M5 -22V-10H17M-9 -3h17M-9 4h17M-9 11h10" fill="none" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="0" y="46" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">copy</text>
+  </g>
+  <path d="M49 61v-12H253V66" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <path d="M160 87H202" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <rect x="204.0" y="69.0" width="104" height="36" rx="6" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="256" y="92" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)">inode 42</text>
+  <text x="256" y="131" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">2 links</text>
+  </g>
+  <g id="snapshot-1">
+  <text x="23" y="198" text-anchor="start" font-size="15" font-weight="600" fill="var(--ink)">After removing notes</text>
+  <g transform="translate(49 255) rotate(0)">
+  <path d="M-17 -22H5L17 -10V22H-17Z" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M5 -22V-10H17M-9 -3h17M-9 4h17M-9 11h10" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M-22 21L22 -21" fill="none" stroke="var(--amber)" stroke-width="2.1"/>
+  <text x="0" y="46" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">notes</text>
+  </g>
+  <g transform="translate(139 255) rotate(0)">
+  <path d="M-17 -22H5L17 -10V22H-17Z" fill="var(--soft)" stroke="var(--blue)" stroke-width="1.7"/>
+  <path d="M5 -22V-10H17M-9 -3h17M-9 4h17M-9 11h10" fill="none" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="0" y="46" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">copy</text>
+  </g>
+  <path d="M160 255H202" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <rect x="204.0" y="237.0" width="104" height="36" rx="6" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="256" y="260" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)">inode 42</text>
+  <text x="256" y="299" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">1 link</text>
+  </g>
+  <path d="M24 163H336" fill="none" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="180" y="333" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">copy still points to the same data</text>
+</svg>

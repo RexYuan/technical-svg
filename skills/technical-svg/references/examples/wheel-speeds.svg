@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="371" viewBox="0 0 360 371" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Which way does the robot turn? · Velocity profile</title>
+  <desc id="desc">The left and right wheels move forward at 2 and 4 m/s. With 2 m between the wheels and no slip, the robot turns left at 1 rad/s. Its center follows a 3 m radius at 3 m/s.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="371" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="speed-line">
+  <path d="M46 47V243H330" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+  <text x="79" y="30" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Speed (m/s)</text>
+  <text x="273" y="30" text-anchor="middle" font-size="14" font-weight="500" fill="var(--blue)">Left · 1 rad/s</text>
+  <text x="28" y="205" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <path d="M46 200H112" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="28" y="162" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <path d="M46 157H178" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="28" y="119" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <path d="M46 114H244" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="28" y="76" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <path d="M46 71H310" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M46 243L310 71" fill="none" stroke="var(--blue)" stroke-width="2.5"/>
+  <circle cx="46" cy="243" r="4" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="46" y="265" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Pivot</text>
+  <path d="M178 243V157" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <circle cx="178" cy="157" r="4" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="178" y="265" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Left</text>
+  <path d="M244 243V114" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <circle cx="244" cy="114" r="4" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="244" y="265" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Center</text>
+  <path d="M310 243V71" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <circle cx="310" cy="71" r="4" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="310" y="265" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Right</text>
+  <path d="M46 279v6H244v-6" fill="none" stroke="var(--blue)" stroke-width="1.45"/>
+  <text x="145.0" y="304" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">3 m radius</text>
+  <path d="M178 316v6H310v-6" fill="none" stroke="var(--edge)" stroke-width="1.45"/>
+  <text x="244.0" y="341" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2 m track</text>
+  </g>
+</svg>

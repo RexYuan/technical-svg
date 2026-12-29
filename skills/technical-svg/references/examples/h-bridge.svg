@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="398" viewBox="0 0 360 398" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Reverse the voltage across a motor · Switch paths</title>
+  <desc id="desc">In an ideal H-bridge, close only Q1 and Q4 to drive from A to B. With only Q2 and Q3 closed, current flows from B to A. The two drawings show steady states.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="398" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="bridge-0" transform="translate(180 99)">
+  <path d="M-85 -66H85" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <text x="0" y="-73" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">+V</text>
+  <path d="M-85 -66V-47M-85 -21V0" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <path d="M-85 -47L-85 -21" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <circle cx="-85" cy="-21" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="-85" cy="-47" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="-128" y="-29" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">Q1</text>
+  <path d="M-85 66V47M-85 21V0" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <path d="M-85 47L-102 21" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <circle cx="-85" cy="21" r="3" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="-85" cy="47" r="3" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <text x="-128" y="39" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Q3</text>
+  <circle cx="-85" cy="0" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="-71" y="-9" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">A</text>
+  <path d="M-85 66H85" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <text x="0" y="85" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0 V</text>
+  <path d="M85 -66V-47M85 -21V0" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <path d="M85 -47L102 -21" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <circle cx="85" cy="-21" r="3" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="85" cy="-47" r="3" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <text x="128" y="-29" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Q2</text>
+  <path d="M85 66V47M85 21V0" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <path d="M85 47L85 21" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <circle cx="85" cy="21" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="85" cy="47" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="128" y="39" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">Q4</text>
+  <circle cx="85" cy="0" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="71" y="-9" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">B</text>
+  <path d="M-85 0H85" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="0" cy="0" r="28" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="23" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.1"/>
+  <text x="0" y="6" text-anchor="middle" font-size="18" font-weight="600" fill="var(--ink)" class="literal">M</text>
+  <path d="M-67 0h22" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <path d="M45 0h22" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  </g>
+  <g id="bridge-1" transform="translate(180 293)">
+  <path d="M-85 -66H85" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <text x="0" y="-73" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">+V</text>
+  <path d="M-85 -66V-47M-85 -21V0" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <path d="M-85 -47L-102 -21" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <circle cx="-85" cy="-21" r="3" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="-85" cy="-47" r="3" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <text x="-128" y="-29" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Q1</text>
+  <path d="M-85 66V47M-85 21V0" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <path d="M-85 47L-85 21" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <circle cx="-85" cy="21" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="-85" cy="47" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="-128" y="39" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">Q3</text>
+  <circle cx="-85" cy="0" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="-71" y="-9" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">A</text>
+  <path d="M-85 66H85" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <text x="0" y="85" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0 V</text>
+  <path d="M85 -66V-47M85 -21V0" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <path d="M85 -47L85 -21" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <circle cx="85" cy="-21" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="85" cy="-47" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="128" y="-29" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">Q2</text>
+  <path d="M85 66V47M85 21V0" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <path d="M85 47L102 21" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <circle cx="85" cy="21" r="3" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="85" cy="47" r="3" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.6"/>
+  <text x="128" y="39" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Q4</text>
+  <circle cx="85" cy="0" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="71" y="-9" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">B</text>
+  <path d="M-85 0H85" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="0" cy="0" r="28" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="23" fill="var(--paper)" stroke="var(--faint)" stroke-width="1.1"/>
+  <text x="0" y="6" text-anchor="middle" font-size="18" font-weight="600" fill="var(--ink)" class="literal">M</text>
+  <path d="M-45 0h-22" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <path d="M67 0h-22" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  </g>
+</svg>

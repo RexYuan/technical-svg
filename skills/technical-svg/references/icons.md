@@ -45,3 +45,10 @@ For rotating parts, lay out the [gear pair face on](examples/gear-reduction.svg)
 
 - In the [two-link arm](examples/robot-arm.svg), measure the shoulder from the horizontal and the elbow relative to the first link. Add the signed joint angles to find the second link’s absolute heading. Verify the tip coordinates in both poses before placing angle arrows.
 - Compare a [bearing face](examples/bearing-face.svg) with its [exploded assembly](examples/bearing-exploded.svg). Keep one center and generate the cage pockets and balls from the same angles. Project their centers together. The rings appear elliptical while each spherical ball retains a circular silhouette in an orthographic view.
+
+## Force, travel and measurement
+
+- Count the strands supporting the moving part of the [pulley](examples/pulley-forces.svg). In the [travel view](examples/pulley-travel.svg), keep the anchor fixed and check that the two shortening runs account for the free end’s travel.
+- Draw [wheel paths](examples/wheel-paths.svg) about one instantaneous center of rotation. Plot [speed](examples/wheel-speeds.svg) against distance from that center. For rolling without slip, divide each wheel speed by its radius of travel and compare the angular rates.
+- Measure [lever arms](examples/lever-balance.svg) perpendicular to each force from the same pivot. For [moment areas](examples/moment-areas.svg), use one unit of force per row and distance per column. Indicate the sense of rotation separately.
+- In a [vernier](examples/vernier.svg), derive both sets of ticks from the same length unit. The [detail](examples/vernier-detail.svg) expands both pitches equally. Verify the zero offset and coincidence independently.

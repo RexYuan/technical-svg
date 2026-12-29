@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="323" viewBox="0 0 360 323" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Carry through three bits · Column arithmetic</title>
+  <desc id="desc">Four-bit unsigned addition of 0111 and 0001 yields 1000. With carry-in zero, bits 0, 1 and 2 each send a carry to the next stage. Final carry-out is zero.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="323" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="addition">
+  <text x="26" y="67" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Carry in</text>
+  <text x="26" y="115" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">A</text>
+  <text x="26" y="160" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">B</text>
+  <text x="26" y="220" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Sum</text>
+  <text x="129" y="31" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">b3</text>
+  <text x="129" y="67" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <text x="129" y="115" text-anchor="middle" font-size="19" font-weight="600" fill="var(--ink)" class="literal">0</text>
+  <text x="129" y="160" text-anchor="middle" font-size="19" font-weight="600" fill="var(--ink)" class="literal">0</text>
+  <circle cx="129" cy="215" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="129" y="220" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <text x="189" y="31" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">b2</text>
+  <text x="189" y="67" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <text x="189" y="115" text-anchor="middle" font-size="19" font-weight="600" fill="var(--ink)" class="literal">1</text>
+  <text x="189" y="160" text-anchor="middle" font-size="19" font-weight="600" fill="var(--ink)" class="literal">0</text>
+  <path d="M184 93Q173 66 143 62" fill="none" stroke="var(--teal)" stroke-width="1.4" marker-end="url(#tip-teal)"/>
+  <circle cx="189" cy="215" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="189" y="220" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">0</text>
+  <text x="249" y="31" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">b1</text>
+  <text x="249" y="67" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <text x="249" y="115" text-anchor="middle" font-size="19" font-weight="600" fill="var(--ink)" class="literal">1</text>
+  <text x="249" y="160" text-anchor="middle" font-size="19" font-weight="600" fill="var(--ink)" class="literal">0</text>
+  <path d="M244 93Q233 66 203 62" fill="none" stroke="var(--teal)" stroke-width="1.4" marker-end="url(#tip-teal)"/>
+  <circle cx="249" cy="215" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="249" y="220" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">0</text>
+  <text x="309" y="31" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">b0</text>
+  <text x="309" y="67" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <text x="309" y="115" text-anchor="middle" font-size="19" font-weight="600" fill="var(--ink)" class="literal">1</text>
+  <text x="309" y="160" text-anchor="middle" font-size="19" font-weight="600" fill="var(--ink)" class="literal">1</text>
+  <path d="M304 93Q293 66 263 62" fill="none" stroke="var(--teal)" stroke-width="1.4" marker-end="url(#tip-teal)"/>
+  <circle cx="309" cy="215" r="16" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="309" y="220" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">0</text>
+  <text x="87" y="160" text-anchor="middle" font-size="19" font-weight="600" fill="var(--edge)" class="literal">+</text>
+  <path d="M82 181H334" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M114 244v6H324v-6" fill="none" stroke="var(--blue)" stroke-width="1.45"/>
+  <text x="219.0" y="269" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">8 in decimal</text>
+  <text x="180" y="304" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Final carry = 0</text>
+  </g>
+</svg>
