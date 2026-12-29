@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="328" viewBox="0 0 360 328" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two equal keys keep their order · Merge paths</title>
+  <desc id="desc">Merge sorted runs [1, 4a, 7] and [2, 4b, 6]. Keys 4a and 4b compare equal. Taking the left run first on ties preserves the original order.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="328" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="merge">
+  <text x="101" y="37" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Left run</text>
+  <path d="M57 93C57 151 52 163 52 224" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M57 93C57 151 52 163 52 224" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  <rect x="37.0" y="60" width="40" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="57" y="81" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <rect x="31.0" y="225" width="42" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="52" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <path d="M101 93C101 151 154 163 154 224" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M101 93C101 151 154 163 154 224" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  <rect x="81.0" y="60" width="40" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="101" y="81" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">4a</text>
+  <rect x="133.0" y="225" width="42" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="154" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">4a</text>
+  <path d="M145 93C145 151 307 163 307 224" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M145 93C145 151 307 163 307 224" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  <rect x="125.0" y="60" width="40" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="145" y="81" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">7</text>
+  <rect x="286.0" y="225" width="42" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="307" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">7</text>
+  <text x="256" y="37" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Right run</text>
+  <path d="M212 93C212 151 103 163 103 224" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M212 93C212 151 103 163 103 224" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <rect x="192.0" y="60" width="40" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="212" y="81" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">2</text>
+  <rect x="82.0" y="225" width="42" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="103" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">2</text>
+  <path d="M256 93C256 151 205 163 205 224" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M256 93C256 151 205 163 205 224" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <rect x="236.0" y="60" width="40" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="256" y="81" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">4b</text>
+  <rect x="184.0" y="225" width="42" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="205" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">4b</text>
+  <path d="M300 93C300 151 256 163 256 224" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M300 93C300 151 256 163 256 224" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <rect x="280.0" y="60" width="40" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="300" y="81" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">6</text>
+  <rect x="235.0" y="225" width="42" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="256" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">6</text>
+  <path d="M132 269v6H227v-6" fill="none" stroke="var(--edge)" stroke-width="1.45"/>
+  <text x="179.5" y="294" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Left wins the tie</text>
+  </g>
+</svg>

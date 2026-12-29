@@ -36,4 +36,24 @@ Read [CPU time](../../skills/technical-svg/references/examples/round-robin.svg) 
   <img src="../../skills/technical-svg/references/examples/ready-queue.svg" width="360" alt="The queue dispatches A, B, C, A, B and A with a maximum of 2 ms each.">
 </p>
 
+Follow the same field through [copy-on-write](../../skills/technical-svg/references/examples/copy-on-write.svg). Which process still sees the original value?
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/copy-on-write.svg" width="360" alt="A keeps 4 in frame 7. B writes 8 in its private copy in frame 9.">
+</p>
+
+Match each break in the [execution lanes](../../skills/technical-svg/references/examples/interrupt-lanes.svg) to the top of the [interrupt stack](../../skills/technical-svg/references/examples/interrupt-stack.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/interrupt-lanes.svg" width="360" alt="A sensor interrupts the timer at 3 ms. The timer resumes at 5 ms and returns to the main task at 6 ms.">
+  <img src="../../skills/technical-svg/references/examples/interrupt-stack.svg" width="360" alt="The main task stays at the bottom while two handlers enter and return in reverse order.">
+</p>
+
+Find where a [four-byte load](../../skills/technical-svg/references/examples/cache-span.svg) crosses a cache line. Check the [offsets](../../skills/technical-svg/references/examples/cache-offsets.svg) on either side of the boundary.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/cache-span.svg" width="360" alt="Bytes 6 and 7 lie in the first line and bytes 8 and 9 in the next.">
+  <img src="../../skills/technical-svg/references/examples/cache-offsets.svg" width="360" alt="The offsets wrap from 7 to 0 when the line number advances.">
+</p>
+
 [Back to top](#processors) · [← SVG gallery](../../GALLERY.md#processors) · [README](../../README.md)

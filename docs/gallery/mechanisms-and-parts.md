@@ -70,4 +70,24 @@ Read the zero on the [vernier scale](../../skills/technical-svg/references/examp
   <img src="../../skills/technical-svg/references/examples/vernier-detail.svg" width="360" alt="Tick offsets decrease by 0.1 mm from 0.4 mm to zero, giving 12.4 mm.">
 </p>
 
+Count the teeth passing the [rack](../../skills/technical-svg/references/examples/rack-pinion.svg) during a quarter turn. Compare [travel](../../skills/technical-svg/references/examples/rack-travel.svg) at three angles.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/rack-pinion.svg" width="360" alt="Four of sixteen teeth pass the rack and move it left by 20 mm.">
+  <img src="../../skills/technical-svg/references/examples/rack-travel.svg" width="360" alt="The rack moves 10 mm per 45 degrees.">
+</p>
+
+Locate the nut on the [lead screw](../../skills/technical-svg/references/examples/lead-screw.svg). Follow three revolutions along the [unwrapped thread](../../skills/technical-svg/references/examples/screw-lead.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/lead-screw.svg" width="360" alt="The carriage moves three pitches to the right.">
+  <img src="../../skills/technical-svg/references/examples/screw-lead.svg" width="360" alt="A single-start screw advances 4 mm per turn for 12 mm total.">
+</p>
+
+Use the robot’s heading to trace a [local displacement](../../skills/technical-svg/references/examples/robot-coordinates.svg) on the world grid.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/robot-coordinates.svg" width="360" alt="From (4, 2) facing north, two units forward and one left reach (3, 4).">
+</p>
+
 [Back to top](#mechanisms-and-parts) · [← SVG gallery](../../GALLERY.md#mechanisms-and-parts) · [README](../../README.md)

@@ -32,26 +32,26 @@ The 38 original SVGs cover 33 scenarios. A plus sign joins files that count toge
 | Technical illustration and icons | 2 | 4 | 2 | tools, download |
 | **Total** | **33** | **100** | **67** | |
 
-## Accepted work · 25–60 and standalone examples
+## Accepted work · 25–80 and standalone examples
 
-**104 files cover 71 scenarios.** The remaining shortfalls total 29. The LED matrix and audio loop each count once under their file stems, outside the numbered reviews.
+**138 files cover 90 scenarios.** The remaining shortfalls total 10. The LED matrix and audio loop each count once under their file stems, outside the numbered reviews.
 
 The combined slider-crank replaces both earlier alternatives. Only the separate robot poses were selected for scenario 33.
 
 | Discipline | Accepted IDs | Covered | Still needed |
 | --- | --- | ---: | ---: |
-| Software architecture and behavior | 48A + 48B, 56A + 56B | 10 | 2 |
-| Algorithms and data structures | 39A + 39B, 47A + 47B | 7 | 3 |
-| Computer architecture | 28A + 28B, 29B, 40A + 40B, 57A + 57B, 58A + 58B | 6 | 4 |
-| Networking and distributed systems | 46A + 46B, 59A + 59B | 8 | 2 |
-| Digital electronics | 27A + 27B, 36A + 36B, 43A + 43B, 44A | 5 | 5 |
-| Electrical engineering | 25A + 25B, 26A + 26B, 35A + 35B, 41B, 42B, 50A, 53A + 53B | 7 | 3 |
-| Mechanical engineering | 30C, 31A + 31B, 34A + 34B, 45A + 45B, 52A + 52B, 60A + 60B | 8 | 2 |
-| Embedded systems and hardware | 32A + 32B, 37A + 37B, 49A, `led-matrix` | 6 | 2 |
-| Control systems and robotics | 33B, 51A + 51B | 3 | 3 |
-| Mathematics and signal processing | 38A + 38B, 54A + 54B, 55A + 55B, `loop-selection` | 5 | 1 |
+| Software architecture and behavior | 48A + 48B, 56A + 56B, 64A + 64B | 11 | 1 |
+| Algorithms and data structures | 39A + 39B, 47A + 47B, 65A + 65B | 8 | 2 |
+| Computer architecture | 28A + 28B, 29B, 40A + 40B, 57A + 57B, 58A + 58B, 61B, 62A + 62B, 63A + 63B | 9 | 1 |
+| Networking and distributed systems | 46A + 46B, 59A + 59B, 67A + 67B | 9 | 1 |
+| Digital electronics | 27A + 27B, 36A + 36B, 43A + 43B, 44A, 68A + 68B, 69A + 69B, 70A + 70B | 8 | 2 |
+| Electrical engineering | 25A + 25B, 26A + 26B, 35A + 35B, 41B, 42B, 50A, 53A + 53B, 71A + 71B, 72A + 72B | 9 | 1 |
+| Mechanical engineering | 30C, 31A + 31B, 34A + 34B, 45A + 45B, 52A + 52B, 60A + 60B, 73A + 73B, 74A + 74B | 10 | 0 |
+| Embedded systems and hardware | 32A + 32B, 37A + 37B, 49A, 75A + 75B, 76A + 76B, `led-matrix` | 8 | 0 |
+| Control systems and robotics | 33B, 51A + 51B, 77A + 77B, 78A | 5 | 1 |
+| Mathematics and signal processing | 38A + 38B, 54A + 54B, 55A + 55B, 79B, `loop-selection` | 6 | 0 |
 | Developer workflows | — | 4 | 0 |
-| Technical illustration and icons | — | 2 | 2 |
+| Technical illustration and icons | 80A | 3 | 1 |
 
 ### Reusable prompts and checks
 
@@ -95,16 +95,46 @@ Start with “Use $technical-svg to draw…” and the subject below. Include th
 | 58 | CPU scheduling | A, B and C arrive together in that order needing 5, 3 and 1 ms. With a 2 ms quantum and no switching overhead, C finishes at 5 ms, B at 8 ms and A at 9 ms. |
 | 59 | Network recovery | Frames 1, 2 and 3 are sent in order. Frame 2 is lost. The receiver delivers 1, holds 3 and delivers 2 then 3 when the retry arrives. Acknowledgments are omitted. |
 | 60 | Precision measurement | Ten vernier divisions span nine millimeters. The zero is 0.4 mm past 12 mm and mark 4 aligns at 16 mm. The measured length is 12.4 mm. |
+| 61 | Copy-on-write | Processes A and B share frame 7 containing 4. On a write by B, the system copies the page into frame 9 and changes its value to 8. A still reads 4 from frame 7. |
+| 62 | Interrupts | At time 2 the timer interrupts the main task. At 3 the higher priority sensor interrupts the timer, then returns at 5. The timer finishes at 6. Overhead is ignored. |
+| 63 | Cache lines | A four-byte load starts at byte address 6 in memory with 8-byte cache lines. Bytes 6 and 7 belong to line 0, bytes 8 and 9 to line 1. The example shows byte coverage. |
+| 64 | Deadlock | Thread A holds X and waits for Y. Thread B holds Y and waits for X. Locks are exclusive, and neither thread releases its lock until it acquires both. |
+| 65 | Stable merge | Merge sorted runs [1, 4a, 7] and [2, 4b, 6]. Keys 4a and 4b compare equal. Taking the left run first on ties preserves the original order. |
+| 67 | Rate limiting | A bucket holds three tokens and starts full. At time zero four packets arrive in order. Each accepted packet spends one token. Packet 4 is dropped. One token arrives at 1 s before packet 5, which passes. |
+| 68 | SR latch | An ideal active-high NOR latch starts reset. Set S is high from 1 to 2, then reset R from 4 to 5. Q stays high between the pulses. S and R never overlap. |
+| 69 | Karnaugh map | Rows AB and columns CD follow Gray order. Only minterms 0, 2, 8 and 10 are true. Wrapping both axes groups the four corners. A and C vary while B and D stay zero. |
+| 70 | Shift register | Start with four zero bits. On each rising edge the register shifts right. Serial input enters the leftmost stage in order 1, 0, 1, 1. After four edges the register reads 1101 from left to right. |
+| 71 | Transformer | An ideal transformer has eight primary turns and four secondary turns. With a resistive load, 12 V and 1 A on the primary correspond to 6 V and 2 A on the secondary. All readings are RMS. |
+| 72 | Low-pass filter | For an unloaded RC low-pass, cutoff is 1/(2πRC). At cutoff a sinusoid has output amplitude 1/√2 of the input and lags by 45 degrees. The frequency axis uses multiples of cutoff. |
+| 73 | Rack and pinion | A 16-tooth pinion engages a straight rack with 5 mm pitch. One clockwise quarter turn moves the rack left by four pitches, or 20 mm. The drawing uses schematic tooth profiles. |
+| 74 | Lead screw | A single-start screw has a 4 mm lead. The nut cannot rotate. It travels 4 mm per revolution and 12 mm in three turns. Positive turns advance it to the right. |
+| 75 | Switch debounce | At 1 ms intervals the contact reads 0, 1, 0, 1, 1, 0, 1, 1, 1. Starting low, the output changes only after three consecutive high samples, at 8 ms. |
+| 76 | Seven-segment display | An active-high driver uses bits 6 through 0 for segments g through a. The mask 0x6D lights a, c, d, f and g. Segments b and e stay off. There is no decimal point. |
+| 77 | Control response | A damped system starts at 0, peaks at 1.20 after 1 s, dips to 0.96 at 2 s and approaches a final value of 1. Peak overshoot is 0.20 of the unit change. |
+| 78 | Robot coordinates | On a square grid the robot is at (4, 2) facing north. Its local axes are forward and left. A point two units forward and one left is at (3, 4) in world coordinates, with east positive x and north positive y. |
+| 79 | Discrete convolution | Full discrete convolution of [1, 2, 1] with [1, 1, 1] gives [1, 3, 4, 3, 1]. Indices start at zero and values beyond each sequence are zero. |
+| 80 | Keyed connectors | Illustrative circular connector with a key at the top. Viewed into each mating face, pins 1 and 2 swap left and right between plug and socket. Pin 3 remains on the centerline. Looking at the socket from the rear reverses its face view. |
 | [led-matrix](../skills/technical-svg/references/examples/led-matrix.svg) | LED matrix addressing | Select R2 and C3 on a 4 × 4 display. Only their intersection lights up. Check all 15 other LEDs. |
 | [loop-selection](../skills/technical-svg/references/examples/loop-selection.svg) | Audio selection and playback | Keep all eight source beats intact. Repeat beats 3 and 4 three times at their original spacing. |
 
-## Next review · 61–80
+## Next review · 66 and 81–100
 
-Compare copy-on-write, interrupt handling, cache line boundaries, deadlock, stable merge, tree rotation, token buckets, a latch, logic simplification and a shift register.
+Neither original view of the tree rotation (66) was selected. Review 66C and 66D under the same ID. It remains outside the totals until approved.
 
-Then compare a transformer, filter response, rack and pinion, a lead screw, switch debounce, a seven-segment display, overshoot, coordinate frames, convolution and connector illustrations. Drafts count only after selection.
+Scenarios 81–90 address all ten remaining gaps even if 66 needs another revision.
 
-If all 20 scenarios earn a selection, coverage will reach 91. Switch debounce and the seven-segment display would complete embedded systems and hardware. Convolution would complete mathematics and signal processing. The rack and pinion and the lead screw would complete mechanical engineering.
+| Discipline | Candidates |
+| --- | --- |
+| Software architecture and behavior | 81 Undo and redo |
+| Algorithms and data structures | 82 Shortest path, 83 Union by size |
+| Computer architecture | 84 Interleaved memory banks |
+| Networking and distributed systems | 85 Redundant links |
+| Digital electronics | 86 Priority encoder, 87 Binary counter |
+| Electrical engineering | 88 Parallel current paths |
+| Control systems and robotics | 89 Range sensing |
+| Technical illustration and icons | 90 Camera controls |
+
+Scenarios 91–100 broaden the collection with a belt drive, a counterbore, an eccentric cam, a heat sink, a board header, stereo vision, hydraulic pistons, parallel springs, disk striping and a patch panel. Keep all drafts outside the counts until selected.
 
 ## Review and publication
 

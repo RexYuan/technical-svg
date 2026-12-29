@@ -33,4 +33,17 @@ The [download glyph](../../skills/technical-svg/references/examples/download.svg
   <img src="../download-preview.png" width="480" alt="The same download glyph in dark ink on white and light ink on a dark background.">
 </p>
 
+Identify each lit bar on the [seven-segment display](../../skills/technical-svg/references/examples/seven-segment.svg). Sum its [bit weights](../../skills/technical-svg/references/examples/segment-mask.svg) to check the driver value.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/seven-segment.svg" width="360" alt="Segments a, c, d, f and g form the digit 5.">
+  <img src="../../skills/technical-svg/references/examples/segment-mask.svg" width="360" alt="The five active bits contribute 1, 4, 8, 32 and 64 for a mask of 0x6D.">
+</p>
+
+Keep both keys upright when comparing the [connector faces](../../skills/technical-svg/references/examples/connector-faces.svg). Locate pin 1 from each side.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/connector-faces.svg" width="360" alt="Looking into the plug and socket reverses pins 1 and 2. Pin 3 stays centered.">
+</p>
+
 [Back to top](#hardware-and-icons) · [← SVG gallery](../../GALLERY.md#hardware-and-icons) · [README](../../README.md)

@@ -121,6 +121,13 @@ Separate views when they answer different questions or need different geometry. 
 
 Cross-check the views with one shared quantity. A byte keeps its offset, a pulse keeps its arrival time and a pair of meshing gears passes the same number of teeth per second. Derive the marks and labels from the same values so changing a parameter updates both.
 
+## Keep track of the same item
+
+- **Fix the viewing direction.** Give the reader a landmark before asking them to compare sides. The [connector keys](references/examples/connector-faces.svg) stay at the top while pin 1 changes sides. In the [robot grid](references/examples/robot-coordinates.svg), the arrow on the chassis defines forward. Put the displacement on that same grid.
+- **Show a local change in context.** Keep enough of the original structure to identify the changed field. The [copied page](references/examples/copy-on-write.svg) retains the same slot in both rows. The [convolution window](references/examples/convolution-overlap.svg) moves while the input stays fixed. Leave the partial overlaps at both ends visible.
+- **Give equal values distinct identities.** Carry a suffix, notch or other persistent mark through a tie. In the [stable merge](references/examples/stable-merge.svg), the labels 4a and 4b reveal which input arrived first even if the colors disappear. Use the [cursor view](references/examples/merge-cursors.svg) to inspect the decision.
+- **Pair the physical view with a different way to check it.** Follow one tooth in the [pinion](references/examples/rack-pinion.svg) and compare its motion with [rack travel](references/examples/rack-travel.svg). When a reader can already verify the result on the object, put the marks there and leave out a redundant conversion table.
+
 ## Make the result readable
 
 - **Keep the evidence in view.** To read a [serial byte](references/examples/uart-frame.svg), put the samples directly on the waveform. To reverse a [motor](references/examples/h-bridge.svg), leave all four contacts visible in both states. A decoded value or a direction arrow works as a check after the reader has traced the cause.

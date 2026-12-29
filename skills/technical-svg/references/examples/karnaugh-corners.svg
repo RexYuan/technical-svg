@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="362" viewBox="0 0 360 362" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Four corners form one group · Wrapped edges</title>
+  <desc id="desc">Rows AB and columns CD follow Gray order. Only minterms 0, 2, 8 and 10 are true. Wrapping both axes groups the four corners. A and C vary while B and D stay zero.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="362" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="kmap">
+  <text x="58" y="46" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">CD</text>
+  <text x="33" y="75" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">AB</text>
+  <path d="M22 30L72 79" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <text x="110" y="65" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">00</text>
+  <text x="48" y="109" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">00</text>
+  <text x="168" y="65" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">01</text>
+  <text x="48" y="162" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">01</text>
+  <text x="226" y="65" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">11</text>
+  <text x="48" y="215" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">11</text>
+  <text x="284" y="65" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">10</text>
+  <text x="48" y="268" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">10</text>
+  <rect x="81" y="77.5" width="58" height="53" rx="0" fill="var(--mint)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="110" y="109" text-anchor="middle" font-size="17" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <rect x="139" y="77.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="168" y="109" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="197" y="77.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="226" y="109" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="255" y="77.5" width="58" height="53" rx="0" fill="var(--mint)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="284" y="109" text-anchor="middle" font-size="17" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <rect x="81" y="130.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="110" y="162" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="139" y="130.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="168" y="162" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="197" y="130.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="226" y="162" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="255" y="130.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="284" y="162" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="81" y="183.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="110" y="215" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="139" y="183.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="168" y="215" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="197" y="183.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="226" y="215" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="255" y="183.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="284" y="215" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="81" y="236.5" width="58" height="53" rx="0" fill="var(--mint)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="110" y="268" text-anchor="middle" font-size="17" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <rect x="139" y="236.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="168" y="268" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="197" y="236.5" width="58" height="53" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="226" y="268" text-anchor="middle" font-size="17" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="255" y="236.5" width="58" height="53" rx="0" fill="var(--mint)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="284" y="268" text-anchor="middle" font-size="17" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <g transform="translate(110 104) scale(1 1)">
+  <path d="M-34 20H8Q22 20 22 6V-32" fill="none" stroke="var(--teal)" stroke-width="2.8"/>
+  </g>
+  <g transform="translate(284 104) scale(-1 1)">
+  <path d="M-34 20H8Q22 20 22 6V-32" fill="none" stroke="var(--teal)" stroke-width="2.8"/>
+  </g>
+  <g transform="translate(110 263) scale(1 -1)">
+  <path d="M-34 20H8Q22 20 22 6V-32" fill="none" stroke="var(--teal)" stroke-width="2.8"/>
+  </g>
+  <g transform="translate(284 263) scale(-1 -1)">
+  <path d="M-34 20H8Q22 20 22 6V-32" fill="none" stroke="var(--teal)" stroke-width="2.8"/>
+  </g>
+  <rect x="95.0" y="313.0" width="198" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="194" y="333" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">B = 0 and D = 0</text>
+  </g>
+</svg>

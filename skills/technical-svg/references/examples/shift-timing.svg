@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="378" viewBox="0 0 360 378" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Four clocks load a word · Clocked outputs</title>
+  <desc id="desc">Start with four zero bits. On each rising edge the register shifts right. Serial input enters the leftmost stage in order 1, 0, 1, 1. After four edges the register reads 1101 from left to right.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="378" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="shift-clock">
+  <path d="M94 49V326" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="94" y="34" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">↑1</text>
+  <path d="M160 49V326" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="160" y="34" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">↑2</text>
+  <path d="M226 49V326" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="226" y="34" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">↑3</text>
+  <path d="M292 49V326" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="292" y="34" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">↑4</text>
+  <text x="35" y="76" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">CLK</text>
+  <path d="M61 82h33V58h33V82h33V58h33V82h33V58h33V82h33V58h33V82h33" fill="none" stroke="var(--ink)" stroke-width="2.6"/>
+  <text x="35" y="123" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">IN</text>
+  <path d="M61 105h33h33V129h33h33V105h33h33h33h33h33" fill="none" stroke="var(--blue)" stroke-width="2.6"/>
+  <text x="35" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">Q3</text>
+  <path d="M61 176h33V152h33h33V176h33h33V152h33h33h33h33" fill="none" stroke="var(--teal)" stroke-width="2.6"/>
+  <text x="338" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <text x="35" y="217" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">Q2</text>
+  <path d="M61 223h33h33h33V199h33h33V223h33h33V199h33h33" fill="none" stroke="var(--teal)" stroke-width="2.6"/>
+  <text x="338" y="217" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <text x="35" y="264" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">Q1</text>
+  <path d="M61 270h33h33h33h33h33V246h33h33V270h33h33" fill="none" stroke="var(--teal)" stroke-width="2.6"/>
+  <text x="338" y="264" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <text x="35" y="311" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">Q0</text>
+  <path d="M61 317h33h33h33h33h33h33h33V293h33h33" fill="none" stroke="var(--teal)" stroke-width="2.6"/>
+  <text x="338" y="311" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <text x="180" y="354" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">Q3 → Q0    1 1 0 1</text>
+  </g>
+</svg>

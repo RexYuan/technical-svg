@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="403" viewBox="0 0 360 403" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Which segments make a 5? · Bit weights</title>
+  <desc id="desc">An active-high driver uses bits 6 through 0 for segments g through a. The mask 0x6D lights a, c, d, f and g. Segments b and e stay off. There is no decimal point.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="403" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="driver">
+  <g transform="translate(262 179) scale(0.84)">
+  <rect x="-82" y="-144" width="164" height="288" rx="12" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.5"/>
+  <g transform="translate(0 -110) rotate(0)">
+  <path d="M-51 0l10 -10h82l10 10 -10 10h-82Z" fill="#72f2cf" stroke="none" stroke-width="0"/>
+  </g>
+  <g transform="translate(55 -55) rotate(90)">
+  <path d="M-51 0l10 -10h82l10 10 -10 10h-82Z" fill="#45617d" stroke="none" stroke-width="0"/>
+  </g>
+  <g transform="translate(55 55) rotate(90)">
+  <path d="M-51 0l10 -10h82l10 10 -10 10h-82Z" fill="#72f2cf" stroke="none" stroke-width="0"/>
+  </g>
+  <g transform="translate(0 110) rotate(0)">
+  <path d="M-51 0l10 -10h82l10 10 -10 10h-82Z" fill="#72f2cf" stroke="none" stroke-width="0"/>
+  </g>
+  <g transform="translate(-55 55) rotate(90)">
+  <path d="M-51 0l10 -10h82l10 10 -10 10h-82Z" fill="#45617d" stroke="none" stroke-width="0"/>
+  </g>
+  <g transform="translate(-55 -55) rotate(90)">
+  <path d="M-51 0l10 -10h82l10 10 -10 10h-82Z" fill="#72f2cf" stroke="none" stroke-width="0"/>
+  </g>
+  <g transform="translate(0 0) rotate(0)">
+  <path d="M-51 0l10 -10h82l10 10 -10 10h-82Z" fill="#72f2cf" stroke="none" stroke-width="0"/>
+  </g>
+  </g>
+  <text x="33" y="44" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Bit</text>
+  <text x="83" y="44" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">LED</text>
+  <text x="135" y="44" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Value</text>
+  <rect x="15" y="62" width="153" height="34" rx="6" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="33" y="84" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <text x="83" y="84" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">a</text>
+  <text x="135" y="84" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <text x="33" y="123" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <text x="83" y="123" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">b</text>
+  <text x="135" y="123" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="15" y="140" width="153" height="34" rx="6" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="33" y="162" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">2</text>
+  <text x="83" y="162" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">c</text>
+  <text x="135" y="162" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">4</text>
+  <rect x="15" y="179" width="153" height="34" rx="6" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="33" y="201" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">3</text>
+  <text x="83" y="201" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">d</text>
+  <text x="135" y="201" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">8</text>
+  <text x="33" y="240" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="83" y="240" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">e</text>
+  <text x="135" y="240" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="15" y="257" width="153" height="34" rx="6" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="33" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">5</text>
+  <text x="83" y="279" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">f</text>
+  <text x="135" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">32</text>
+  <rect x="15" y="296" width="153" height="34" rx="6" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="33" y="318" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">6</text>
+  <text x="83" y="318" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">g</text>
+  <text x="135" y="318" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">64</text>
+  <path d="M20 340H338" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <text x="180" y="374" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">1 + 4 + 8 + 32 + 64 = 0x6D</text>
+  </g>
+</svg>

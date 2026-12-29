@@ -62,4 +62,31 @@ Slide a [three-sample window](../../skills/technical-svg/references/examples/ave
   <img src="../../skills/technical-svg/references/examples/moving-average.svg" width="360" alt="Output starts at sample 3 and ends at sample 5.">
 </p>
 
+At the low-pass filter’s cutoff, read the [gain](../../skills/technical-svg/references/examples/low-pass-gain.svg) and measure the [delay between peaks](../../skills/technical-svg/references/examples/low-pass-phase.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/low-pass-gain.svg" width="360" alt="The output amplitude is about 0.71 of the input at cutoff.">
+  <img src="../../skills/technical-svg/references/examples/low-pass-phase.svg" width="360" alt="The output peak trails the input peak by one eighth of a period.">
+</p>
+
+Compare the [switch contact](../../skills/technical-svg/references/examples/debounce-trace.svg) with the [consecutive sample count](../../skills/technical-svg/references/examples/debounce-count.svg). Find the bounce that resets the count.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/debounce-trace.svg" width="360" alt="Three high samples confirm the press at 8 ms.">
+  <img src="../../skills/technical-svg/references/examples/debounce-count.svg" width="360" alt="A low reading at 5 ms resets the count from two to zero.">
+</p>
+
+Measure the [first peak](../../skills/technical-svg/references/examples/overshoot.svg) relative to the target. Compare the [signed deviations](../../skills/technical-svg/references/examples/response-error.svg) at successive turning points.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/overshoot.svg" width="360" alt="The output peaks at 1.20 after one second, 20 percent above target.">
+  <img src="../../skills/technical-svg/references/examples/response-error.svg" width="360" alt="The error alternates from +0.20 to −0.04 to +0.008.">
+</p>
+
+Slide the [convolution window](../../skills/technical-svg/references/examples/convolution-overlap.svg) past both ends of the input. Count only the samples inside the outline.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/convolution-overlap.svg" width="360" alt="A window of three ones crossing 1, 2, 1 yields 1, 3, 4, 3, 1.">
+</p>
+
 [Back to top](#signals-and-timing) · [← SVG gallery](../../GALLERY.md#signals-and-timing) · [README](../../README.md)

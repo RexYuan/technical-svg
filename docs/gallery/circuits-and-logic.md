@@ -69,4 +69,32 @@ Read the meter in the [Wheatstone bridge](../../skills/technical-svg/references/
   <img src="../../skills/technical-svg/references/examples/bridge-drops.svg" width="360" alt="Both branches drop 2 V above the tap and 4 V below it despite different resistances.">
 </p>
 
+Trace the feedback in a [NOR latch](../../skills/technical-svg/references/examples/nor-latch.svg). Find the [hold interval](../../skills/technical-svg/references/examples/latch-timing.svg) between the two input pulses.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/nor-latch.svg" width="360" alt="Q stays high and its complement stays low with both inputs low after set.">
+  <img src="../../skills/technical-svg/references/examples/latch-timing.svg" width="360" alt="Q rises with set at 1 and stays high until reset at 4.">
+</p>
+
+Group the [four corners](../../skills/technical-svg/references/examples/karnaugh-corners.svg) of a Karnaugh map. Reordering the variables puts the same terms in [one row](../../skills/technical-svg/references/examples/karnaugh-row.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/karnaugh-corners.svg" width="360" alt="The four ones touch across the horizontal and vertical boundaries.">
+  <img src="../../skills/technical-svg/references/examples/karnaugh-row.svg" width="360" alt="With BD on the rows, all four ones occupy row 00.">
+</p>
+
+Read each stage of the [shift register](../../skills/technical-svg/references/examples/shift-register.svg) immediately after the corresponding [clock edge](../../skills/technical-svg/references/examples/shift-timing.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/shift-register.svg" width="360" alt="The register shifts through 1000, 0100, 1010 and 1101.">
+  <img src="../../skills/technical-svg/references/examples/shift-timing.svg" width="360" alt="The first 1 moves from Q3 to Q0 on successive rising edges.">
+</p>
+
+Count the [transformer windings](../../skills/technical-svg/references/examples/transformer.svg) and compare the [power](../../skills/technical-svg/references/examples/transformer-power.svg) on both sides under an ideal resistive load.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/transformer.svg" width="360" alt="Eight primary turns and four secondary turns convert 12 V to 6 V.">
+  <img src="../../skills/technical-svg/references/examples/transformer-power.svg" width="360" alt="Both rectangles cover 12 W as current doubles from 1 A to 2 A.">
+</p>
+
 [Back to top](#circuits-and-logic) · [← SVG gallery](../../GALLERY.md#circuits-and-logic) · [README](../../README.md)

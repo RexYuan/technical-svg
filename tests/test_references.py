@@ -63,6 +63,35 @@ class ReferenceTests(unittest.TestCase):
         self.assertCountEqual(shown, [ROOT / "docs/download-preview.png" if p.name == "download.svg"
                                       else p for p in sources])
 
+    def test_karnaugh_permutation(self):
+        for name in ("karnaugh-corners", "karnaugh-row"):
+            with self.subTest(name=name):
+                root = ET.parse(REFS / "examples" / (name + ".svg"))
+                labels = [t.text for t in root.findall("{*}g/{*}text")]
+                columns, rows = labels[:2]
+                self.assertCountEqual(rows + columns, "ABCD")
+                gray = ["00", "01", "11", "10"]
+                self.assertEqual(labels[2:10:2], gray)
+                self.assertEqual(labels[3:10:2], gray)
+                for i, row in enumerate(gray):
+                    for j, column in enumerate(gray):
+                        bits = dict(zip(rows + columns, row + column))
+                        expected = int(bits["B"] == bits["D"] == "0")
+                        self.assertEqual(int(labels[10 + 4*i + j]), expected)
+
+    def test_shift_register(self):
+        chain = ET.parse(REFS / "examples/shift-register.svg")
+        timing = ET.parse(REFS / "examples/shift-timing.svg")
+        words = chain.findall("{*}g[@id='shift']/{*}text")
+        state = "0000"
+        for edge, bit in enumerate("1011", 1):
+            state = bit + state[:-1]
+            y = next(t.get("y") for t in words if t.text == f"↑{edge}")
+            cells = [t for t in words if t.get("y") == y and t.text in ("0", "1")]
+            self.assertEqual("".join(t.text for t in sorted(cells, key=lambda t: int(t.get("x")))), state)
+        final = [t.text for t in timing.findall("{*}g/{*}text") if t.text in ("0", "1")]
+        self.assertEqual("".join(final), state)
+
     def test_led_matrix_selection(self):
         matrix = ET.parse(REFS / "examples/led-matrix.svg")
         columns = matrix.findall("{*}g[@id='columns']/{*}text")

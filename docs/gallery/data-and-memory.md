@@ -51,4 +51,11 @@ Follow two [file names](../../skills/technical-svg/references/examples/hard-link
   <img src="../../skills/technical-svg/references/examples/unlink.svg" width="360" alt="Removing notes leaves copy linked to inode 42 with a link count of one.">
 </p>
 
+Follow equal keys through a [stable merge](../../skills/technical-svg/references/examples/stable-merge.svg). Compare the [two cursors](../../skills/technical-svg/references/examples/merge-cursors.svg) at the tie.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/stable-merge.svg" width="360" alt="The merged run is 1, 2, 4a, 4b, 6, 7.">
+  <img src="../../skills/technical-svg/references/examples/merge-cursors.svg" width="360" alt="When both keys are 4, the merge takes 4a from the left run first.">
+</p>
+
 [Back to top](#data-and-memory) · [← SVG gallery](../../GALLERY.md#data-and-memory) · [README](../../README.md)

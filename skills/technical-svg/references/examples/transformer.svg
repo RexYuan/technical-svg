@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="352" viewBox="0 0 360 352" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Half the voltage, twice the current · Winding ratio</title>
+  <desc id="desc">An ideal transformer has eight primary turns and four secondary turns. With a resistive load, 12 V and 1 A on the primary correspond to 6 V and 2 A on the secondary. All readings are RMS.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="352" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="windings">
+  <path d="M174 67V245M186 67V245" fill="none" stroke="var(--ink)" stroke-width="3.2"/>
+  <path d="M143 76q31 10.0 0 20.0q31 10.0 0 20.0q31 10.0 0 20.0q31 10.0 0 20.0q31 10.0 0 20.0q31 10.0 0 20.0q31 10.0 0 20.0q31 10.0 0 20.0" fill="none" stroke="var(--blue)" stroke-width="2.7"/>
+  <circle cx="131" cy="86" r="3.5" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <path d="M143 76V51h-92V123M143 236V261h-92V189" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <text x="115" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">8 turns</text>
+  <path d="M217 76q-31 20.0 0 40.0q-31 20.0 0 40.0q-31 20.0 0 40.0q-31 20.0 0 40.0" fill="none" stroke="var(--teal)" stroke-width="2.7"/>
+  <circle cx="229" cy="86" r="3.5" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <path d="M217 76V51h92V123M217 236V261h92V189" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <text x="245" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">4 turns</text>
+  <circle cx="51" cy="156" r="33" fill="var(--ice)" stroke="var(--blue)" stroke-width="2"/>
+  <path d="M30 156q10 -25 21 0t21 0" fill="none" stroke="var(--blue)" stroke-width="2.1"/>
+  <g transform="translate(309 156) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <path d="M62 51H112" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <path d="M235 51H285" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <text x="89" y="80" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1 A</text>
+  <text x="265" y="80" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">2 A</text>
+  <text x="93" y="220" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">12 V</text>
+  <text x="269" y="220" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">6 V</text>
+  <rect x="95.5" y="296.0" width="169" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="180" y="316" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">12 W  →  12 W</text>
+  </g>
+</svg>

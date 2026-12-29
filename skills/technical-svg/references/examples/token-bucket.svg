@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="366" viewBox="0 0 360 366" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A burst empties the token bucket · Token movement</title>
+  <desc id="desc">A bucket holds three tokens and starts full. At time zero four packets arrive in order. Each accepted packet spends one token. Packet 4 is dropped. One token arrives at 1 s before packet 5, which passes.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-amber" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--amber)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="366" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="bucket">
+  <text x="65" y="35" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">0 s · burst</text>
+  <path d="M36 57l10 79h56l10 -79" fill="var(--ice)" stroke="var(--blue)" stroke-width="2.4"/>
+  <circle cx="74" cy="118" r="13" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="74" cy="118" r="9" fill="none" stroke="var(--amber)" stroke-width="1"/>
+  <text x="74" y="123" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <circle cx="74" cy="90" r="13" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="74" cy="90" r="9" fill="none" stroke="var(--amber)" stroke-width="1"/>
+  <text x="74" y="95" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <circle cx="74" cy="62" r="13" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="74" cy="62" r="9" fill="none" stroke="var(--amber)" stroke-width="1"/>
+  <text x="74" y="67" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <path d="M137 53H175" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="180.5" y="37" width="51" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="206" y="58" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">P1</text>
+  <text x="282" y="58" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Pass</text>
+  <path d="M137 87H175" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="180.5" y="71" width="51" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="206" y="92" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">P2</text>
+  <text x="282" y="92" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Pass</text>
+  <path d="M137 121H175" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="180.5" y="105" width="51" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="206" y="126" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">P3</text>
+  <text x="282" y="126" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Pass</text>
+  <path d="M137 155H175" fill="none" stroke="var(--amber)" stroke-width="1.7" marker-end="url(#tip-amber)"/>
+  <rect x="180.5" y="139" width="51" height="32" rx="4" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <text x="206" y="160" text-anchor="middle" font-size="15" font-weight="600" fill="var(--amber)" class="literal">P4</text>
+  <text x="282" y="160" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)">Drop</text>
+  <text x="65" y="200" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">1 s · refill</text>
+  <path d="M36 222l10 79h56l10 -79" fill="var(--ice)" stroke="var(--blue)" stroke-width="2.4"/>
+  <circle cx="74" cy="283" r="13" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="74" cy="283" r="9" fill="none" stroke="var(--amber)" stroke-width="1"/>
+  <text x="74" y="288" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <path d="M137 270H175" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="180.5" y="254" width="51" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="206" y="275" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">P5</text>
+  <text x="282" y="275" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Pass</text>
+  <path d="M74 219v32" fill="none" stroke="var(--amber)" stroke-width="1.7" marker-end="url(#tip-amber)"/>
+  <path d="M24 182H336" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="180" y="342" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Each pass spends one token</text>
+  </g>
+</svg>

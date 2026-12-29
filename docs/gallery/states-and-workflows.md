@@ -41,4 +41,11 @@ The [full export sequence](../../skills/technical-svg/references/examples/export
   <img src="../../skills/technical-svg/references/examples/export.svg" width="640" alt="The client receives 202 Accepted before the worker requests a retry and acknowledges the second delivery.">
 </p>
 
+Walk the [deadlock cycle](../../skills/technical-svg/references/examples/lock-cycle.svg) and find the two [lock requests](../../skills/technical-svg/references/examples/lock-order.svg) that block each other.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/lock-cycle.svg" width="360" alt="A holds X and waits for Y. B holds Y and waits for X.">
+  <img src="../../skills/technical-svg/references/examples/lock-order.svg" width="360" alt="Both threads acquire one lock before either asks for the other.">
+</p>
+
 [Back to top](#states-and-workflows) · [← SVG gallery](../../GALLERY.md#states-and-workflows) · [README](../../README.md)

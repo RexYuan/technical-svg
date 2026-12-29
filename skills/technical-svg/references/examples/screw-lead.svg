@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="354" viewBox="0 0 360 354" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Three turns advance a nut by 12 mm · Unwrapped helix</title>
+  <desc id="desc">A single-start screw has a 4 mm lead. The nut cannot rotate. It travels 4 mm per revolution and 12 mm in three turns. Positive turns advance it to the right.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="354" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="helix">
+  <text x="180" y="33" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">One ramp per revolution</text>
+  <path d="M61 254h86v-61Z" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M61 254l86 -61" fill="none" stroke="var(--teal)" stroke-width="3"/>
+  <path d="M61 254H61" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M147 193V254" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="147" y="278" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <text x="35" y="259" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <circle cx="61" cy="254" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <path d="M147 193h86v-61Z" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M147 193l86 -61" fill="none" stroke="var(--teal)" stroke-width="3"/>
+  <path d="M147 193H61" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M233 132V254" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="233" y="278" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <text x="35" y="198" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <circle cx="147" cy="193" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <path d="M233 132h86v-61Z" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M233 132l86 -61" fill="none" stroke="var(--teal)" stroke-width="3"/>
+  <path d="M233 132H61" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M319 71V254" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="319" y="278" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <text x="35" y="137" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <circle cx="233" cy="132" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="319" cy="71" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="35" y="76" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">12</text>
+  <path d="M61 71H319" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M61 60V254H324" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <text x="61" y="278" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <text x="188" y="307" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Turns</text>
+  <text x="33" y="52" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">mm</text>
+  <text x="188" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">3 × 4 mm = 12 mm</text>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="373" viewBox="0 0 360 373" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Locate a point in the robot’s frame · World grid</title>
+  <desc id="desc">On a square grid the robot is at (4, 2) facing north. Its local axes are forward and left. A point two units forward and one left is at (3, 4) in world coordinates, with east positive x and north positive y.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--steel:#d7e1ed;--metal:#adbed1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--steel:#2c3d54;--metal:#4f6580}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="373" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="map">
+  <path d="M54 45V300M54 300H309" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="54" y="322" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <text x="33" y="305" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M105 45V300M54 249H309" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="105" y="322" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <text x="33" y="254" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <path d="M156 45V300M54 198H309" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="156" y="322" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <text x="33" y="203" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <path d="M207 45V300M54 147H309" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="207" y="322" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <text x="33" y="152" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <path d="M258 45V300M54 96H309" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="258" y="322" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="33" y="101" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <path d="M309 45V300M54 45H309" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="309" y="322" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <text x="33" y="50" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <path d="M54 300V24" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <path d="M54 300H332" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <text x="78" y="30" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">N</text>
+  <text x="333" y="283" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">E</text>
+  <path d="M258 176V96" fill="none" stroke="var(--blue)" stroke-width="2.6" marker-end="url(#tip-blue)"/>
+  <path d="M258 96H213" fill="none" stroke="var(--teal)" stroke-width="2.6" marker-end="url(#tip-teal)"/>
+  <g transform="translate(258 198) rotate(0)">
+  <rect x="-25" y="-15" width="10" height="30" rx="3" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M-23 -9h6" fill="none" stroke="var(--metal)" stroke-width="1.2"/>
+  <path d="M-23 -3h6" fill="none" stroke="var(--metal)" stroke-width="1.2"/>
+  <path d="M-23 3h6" fill="none" stroke="var(--metal)" stroke-width="1.2"/>
+  <path d="M-23 9h6" fill="none" stroke="var(--metal)" stroke-width="1.2"/>
+  <rect x="15" y="-15" width="10" height="30" rx="3" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M17 -9h6" fill="none" stroke="var(--metal)" stroke-width="1.2"/>
+  <path d="M17 -3h6" fill="none" stroke="var(--metal)" stroke-width="1.2"/>
+  <path d="M17 3h6" fill="none" stroke="var(--metal)" stroke-width="1.2"/>
+  <path d="M17 9h6" fill="none" stroke="var(--metal)" stroke-width="1.2"/>
+  <rect x="-15" y="-20" width="30" height="40" rx="6" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M-7 -3L0 -12L7 -3" fill="none" stroke="var(--blue)" stroke-width="2.4"/>
+  <circle cx="0" cy="8" r="4" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <circle cx="207" cy="96" r="6" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <rect x="103.0" y="81.0" width="84" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="145" y="101" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">(3, 4)</text>
+  <text x="231" y="77" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <text x="277" y="148" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">2</text>
+  <rect x="125.0" y="183.0" width="86" height="30" rx="5" fill="var(--soft)" stroke="none" stroke-width="1.5"/>
+  <text x="168" y="203" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">(4, 2)</text>
+  <text x="177" y="353" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">World coordinates</text>
+  </g>
+</svg>

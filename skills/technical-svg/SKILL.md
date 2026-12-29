@@ -34,7 +34,11 @@ When similar outcomes could hide different causes, choose a case that exposes th
 
 Identify the evidence the reader needs. For timing, preserve the intervals. For connectivity, keep the actual paths and switch positions. For a decision, show the alternatives at the point of choice. Try covering the answer label. Can the reader still recover it from the [marks and scale](DESIGN.md#make-the-result-readable)?
 
-Deliver one view by default. In an A/B review, carry the format and numbering into follow-up rounds. Give each view a different question about [the same case](DESIGN.md#show-the-same-facts-two-ways). One can show what happened and the other why. If a small aligned inset answers the second question, keep the main subject intact. Show options at equal width and let the user select either, both or neither.
+When the reader has to translate between views, [choose a common landmark](DESIGN.md#keep-track-of-the-same-item). Locate it in each view before adding arrows. Test the place where the mapping is easiest to misread, such as a line boundary, a tie, a mirrored face or a change of direction.
+
+Deliver one view by default. In an A/B review, give each view a different question about [the same case](DESIGN.md#show-the-same-facts-two-ways). One can show what happened and the other why. Show options at equal width and let the user select either, both or neither.
+
+Keep scenario IDs across rounds. If neither view works, revisit what the reader has to reconstruct mentally. Try a different arrangement that exposes that step. Give revisions fresh letters and preserve the earlier choices. Treat a single pick as evidence about that example. Look for recurring patterns before making a general rule.
 
 Before styling, place the feature that makes the subject recognizable. It might be a real connector, a repeated slice of data or the precise point where paths rejoin. Draw it directly. Use the construction notes for the parts you need.
 

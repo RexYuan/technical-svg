@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="366" viewBox="0 0 360 366" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A burst empties the token bucket · Balance after each event</title>
+  <desc id="desc">A bucket holds three tokens and starts full. At time zero four packets arrive in order. Each accepted packet spends one token. Packet 4 is dropped. One token arrives at 1 s before packet 5, which passes.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--teal:#08786c;--amber:#9a4b12;--sand:#fff2dc}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--teal:#55d3bc;--amber:#ffc07e;--sand:#412b19}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="366" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="balance">
+  <text x="64" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Event</text>
+  <text x="177" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Tokens left</text>
+  <text x="286" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Result</text>
+  <text x="64" y="70" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Start</text>
+  <text x="286" y="70" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">–</text>
+  <circle cx="143" cy="65" r="13" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="143" cy="65" r="9" fill="none" stroke="var(--amber)" stroke-width="1"/>
+  <text x="143" y="70" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <circle cx="177" cy="65" r="13" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="177" cy="65" r="9" fill="none" stroke="var(--amber)" stroke-width="1"/>
+  <text x="177" y="70" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <circle cx="211" cy="65" r="13" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="211" cy="65" r="9" fill="none" stroke="var(--amber)" stroke-width="1"/>
+  <text x="211" y="70" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <text x="64" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">P1</text>
+  <text x="286" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Pass</text>
+  <circle cx="143" cy="109" r="13" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="143" cy="109" r="9" fill="none" stroke="var(--amber)" stroke-width="1"/>
+  <text x="143" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <circle cx="177" cy="109" r="13" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="177" cy="109" r="9" fill="none" stroke="var(--amber)" stroke-width="1"/>
+  <text x="177" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <circle cx="211" cy="109" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <text x="64" y="158" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">P2</text>
+  <text x="286" y="158" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Pass</text>
+  <circle cx="143" cy="153" r="13" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="143" cy="153" r="9" fill="none" stroke="var(--amber)" stroke-width="1"/>
+  <text x="143" y="158" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <circle cx="177" cy="153" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <circle cx="211" cy="153" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <text x="64" y="202" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">P3</text>
+  <text x="286" y="202" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Pass</text>
+  <circle cx="143" cy="197" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <circle cx="177" cy="197" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <circle cx="211" cy="197" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <rect x="20" y="221" width="320" height="40" rx="6" fill="var(--sand)" stroke="none" stroke-width="1.5"/>
+  <text x="64" y="246" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">P4</text>
+  <text x="286" y="246" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)">Drop</text>
+  <circle cx="143" cy="241" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <circle cx="177" cy="241" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <circle cx="211" cy="241" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <text x="64" y="290" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">+1 at 1 s</text>
+  <text x="286" y="290" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Refill</text>
+  <circle cx="143" cy="285" r="13" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="143" cy="285" r="9" fill="none" stroke="var(--amber)" stroke-width="1"/>
+  <text x="143" y="290" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <circle cx="177" cy="285" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <circle cx="211" cy="285" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <text x="64" y="334" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">P5</text>
+  <text x="286" y="334" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Pass</text>
+  <circle cx="143" cy="329" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <circle cx="177" cy="329" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <circle cx="211" cy="329" r="13" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  </g>
+</svg>

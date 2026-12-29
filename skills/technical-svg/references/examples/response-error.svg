@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="342" viewBox="0 0 360 342" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A 20% overshoot on a unit step · Error around target</title>
+  <desc id="desc">A damped system starts at 0, peaks at 1.20 after 1 s, dips to 0.96 at 2 s and approaches a final value of 1. Peak overshoot is 0.20 of the unit change.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="342" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="extrema">
+  <text x="181" y="33" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Output minus target</text>
+  <path d="M66 218H329" fill="none" stroke="var(--ink)" stroke-width="2"/>
+  <rect x="81" y="78.00000000000003" width="48" height="139.99999999999997" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="105" y="64.00000000000003" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">+0.20</text>
+  <text x="105" y="296" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1 s</text>
+  <rect x="170" y="218" width="48" height="28.000000000000025" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="194" y="267.0" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">−0.04</text>
+  <text x="194" y="296" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2 s</text>
+  <rect x="259" y="212.4" width="48" height="5.600000000000005" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="283" y="198.4" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">+0.008</text>
+  <text x="283" y="296" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3 s</text>
+  <text x="40" y="223" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <text x="180" y="324" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Successive turning points</text>
+  </g>
+</svg>

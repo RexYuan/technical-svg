@@ -111,3 +111,22 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 - Trace each [carry](examples/ripple-adder.svg) to the next more significant stage. Put it over the receiving [column](examples/binary-carries.svg). For a [UART frame](examples/uart-frame.svg), separate framing bits and name the first bit transmitted. Check the byte in wire order.
 - For [pulse width](examples/pwm-duty.svg), hold period and amplitude fixed to isolate duty. For [quantization](examples/adc-steps.svg), mark inclusive and exclusive ends. Count [passed thresholds](examples/adc-thresholds.svg) at an exact boundary as well as inside a bin.
 - Place each [window](examples/averaging-windows.svg) under the original sample indices. For a trailing [mean](examples/moving-average.svg) without padding, start the trace at the last sample of the first complete window. Leave earlier positions empty.
+
+## Following one item across views
+
+- In [copy-on-write](examples/copy-on-write.svg), show which address still reaches the original frame. For a [cache line boundary](examples/cache-span.svg), place the split between bytes. Reset the [offset](examples/cache-offsets.svg) when the line advances and count every requested byte once.
+- Pair [interrupt lanes](examples/interrupt-lanes.svg) with the [return stack](examples/interrupt-stack.svg). The suspended task stays on the stack while its lane is empty. Check that the two returns unwind in reverse order.
+- In a [lock cycle](examples/lock-cycle.svg), distinguish holding from waiting with direction, line style and words. Read the [interleaving](examples/lock-order.svg) to check that both first locks are already held.
+- Trace equal keys through the [merge](examples/stable-merge.svg). In the [cursor trace](examples/merge-cursors.svg), advance only the chosen run. When the keys tie, check the source order against the output.
+- In a [token bucket](examples/token-bucket.svg), draw a token for each unit available before the burst. In the [balance](examples/token-balance.svg), record the result after each event, including a rejection that leaves the count unchanged.
+
+## Logic and signals
+
+- Trace each output of the [NOR latch](examples/nor-latch.svg) back to the opposite input. Use a crossing gap. In the [timing view](examples/latch-timing.svg), compare the two low-input intervals on either side of reset.
+- For the [Karnaugh map](examples/karnaugh-corners.svg), preserve Gray order across the seam. In the [reordered map](examples/karnaugh-row.svg), check that exactly the same four input combinations are true after changing the row and column variables.
+- In the [shift register](examples/shift-register.svg), follow the first 1 across the stages. Compare each row with the levels just after the [clock edge](examples/shift-timing.svg). Keep every stage on its own line.
+- The [ideal transformer](examples/transformer.svg) uses a resistive load. Count turns on both sides. Compare the [power areas](examples/transformer-power.svg) using equal units per cell. State the load assumption before equating volt-amperes with watts.
+- Read [low-pass gain](examples/low-pass-gain.svg) on a logarithmic frequency axis. At the same frequency measure the [lag](examples/low-pass-phase.svg) as a fraction of a cycle. Use a linear time axis for that measurement.
+- In the [debounce trace](examples/debounce-trace.svg), show sample dots even when the level repeats. Follow the [streak](examples/debounce-count.svg) through a reset one sample short of confirmation.
+- Measure [overshoot](examples/overshoot.svg) above the final level as a fraction of the step. Give the [signed deviations](examples/response-error.svg) a zero baseline and retain each turning time.
+- For [convolution](examples/convolution-overlap.svg), label the weights and show where the window extends beyond the data. Here the weights are symmetric. For an asymmetric kernel reverse its order before sliding and verify both end samples.

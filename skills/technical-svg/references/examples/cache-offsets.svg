@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="314" viewBox="0 0 360 314" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">One load spans two cache lines · Line and offset</title>
+  <desc id="desc">A four-byte load starts at byte address 6 in memory with 8-byte cache lines. Bytes 6 and 7 belong to line 0, bytes 8 and 9 to line 1. The example shows byte coverage.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="314" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="offsets">
+  <text x="87" y="69" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <text x="121" y="69" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <text x="155" y="69" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <text x="189" y="69" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <text x="223" y="69" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="257" y="69" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <text x="291" y="69" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <text x="325" y="69" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">7</text>
+  <text x="204" y="38" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Offset within line</text>
+  <text x="37" y="115" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">L0</text>
+  <rect x="72" y="95" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="106" y="95" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="140" y="95" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="174" y="95" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="208" y="95" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="242" y="95" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="275.5" y="95" width="31" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="291" y="116" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">6</text>
+  <rect x="309.5" y="95" width="31" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="325" y="116" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">7</text>
+  <text x="37" y="192" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">L1</text>
+  <rect x="71.5" y="172" width="31" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="87" y="193" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">8</text>
+  <rect x="105.5" y="172" width="31" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="121" y="193" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">9</text>
+  <rect x="140" y="172" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="174" y="172" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="208" y="172" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="242" y="172" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="276" y="172" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="310" y="172" width="30" height="32" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M340 111H348V149H53V188H69" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="97.5" y="243.0" width="165" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="180" y="263" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">6, 7  →  8, 9</text>
+  </g>
+</svg>

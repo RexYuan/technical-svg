@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A higher priority interrupt takes over · Return stack</title>
+  <desc id="desc">At time 2 the timer interrupts the main task. At 3 the higher priority sensor interrupts the timer, then returns at 5. The timer finishes at 6. Overhead is ignored.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--steel:#d7e1ed}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--steel:#2c3d54}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-ink" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--ink)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="336" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="stack">
+  <rect x="25" y="210" width="58" height="50" rx="5" fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="54" y="240" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Main</text>
+  <path d="M54 181v24" fill="none" stroke="var(--ink)" stroke-width="1.7" marker-end="url(#tip-ink)"/>
+  <text x="54" y="283" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="88" y="210" width="58" height="50" rx="5" fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="117" y="240" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Main</text>
+  <rect x="88" y="154" width="58" height="50" rx="5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="117" y="184" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Timer</text>
+  <path d="M117 125v24" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <text x="117" y="283" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <rect x="151" y="210" width="58" height="50" rx="5" fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="180" y="240" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Main</text>
+  <rect x="151" y="154" width="58" height="50" rx="5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="180" y="184" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Timer</text>
+  <rect x="151" y="98" width="58" height="50" rx="5" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="180" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">ISR</text>
+  <path d="M180 69v24" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <text x="180" y="283" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <rect x="214" y="210" width="58" height="50" rx="5" fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="243" y="240" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Main</text>
+  <rect x="214" y="154" width="58" height="50" rx="5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="243" y="184" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Timer</text>
+  <path d="M243 125v24" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <text x="243" y="283" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <rect x="277" y="210" width="58" height="50" rx="5" fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="306" y="240" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Main</text>
+  <path d="M306 181v24" fill="none" stroke="var(--ink)" stroke-width="1.7" marker-end="url(#tip-ink)"/>
+  <text x="306" y="283" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <path d="M21 265H339" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <text x="180" y="311" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Time (ms)</text>
+  <text x="180" y="28" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">↓ Running at the top of the stack</text>
+  <text x="180" y="53" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">ISR = sensor handler</text>
+  </g>
+</svg>

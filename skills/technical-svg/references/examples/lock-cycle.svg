@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="351" viewBox="0 0 360 351" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two locks, no way forward · Resource cycle</title>
+  <desc id="desc">Thread A holds X and waits for Y. Thread B holds Y and waits for X. Locks are exclusive, and neither thread releases its lock until it acquires both.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-amber" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--amber)"/></marker>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="351" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="wait-cycle">
+  <circle cx="81" cy="83" r="33" fill="var(--ice)" stroke="var(--blue)" stroke-width="2"/>
+  <text x="81" y="89" text-anchor="middle" font-size="19" font-weight="600" fill="var(--blue)" class="literal">A</text>
+  <circle cx="279" cy="263" r="33" fill="var(--mint)" stroke="var(--teal)" stroke-width="2"/>
+  <text x="279" y="269" text-anchor="middle" font-size="19" font-weight="600" fill="var(--teal)" class="literal">B</text>
+  <g transform="translate(279 83)">
+  <path d="M-14 -10V-23a14 14 0 0 1 28 0V-10" fill="none" stroke="var(--teal)" stroke-width="4"/>
+  <rect x="-25" y="-12" width="50" height="40" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="0" y="14" text-anchor="middle" font-size="18" font-weight="600" fill="var(--teal)" class="literal">Y</text>
+  </g>
+  <g transform="translate(81 263)">
+  <path d="M-14 -10V-23a14 14 0 0 1 28 0V-10" fill="none" stroke="var(--blue)" stroke-width="4"/>
+  <rect x="-25" y="-12" width="50" height="40" rx="6" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="0" y="14" text-anchor="middle" font-size="18" font-weight="600" fill="var(--blue)" class="literal">X</text>
+  </g>
+  <path d="M115 83H252" fill="none" stroke="var(--amber)" stroke-width="2" marker-end="url(#tip-amber)" stroke-dasharray="5 5"/>
+  <path d="M245 263H108" fill="none" stroke="var(--amber)" stroke-width="2" marker-end="url(#tip-amber)" stroke-dasharray="5 5"/>
+  <path d="M81 225V117" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  <path d="M279 111V229" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <text x="180" y="66" text-anchor="middle" font-size="14" font-weight="500" fill="var(--amber)">Waits for</text>
+  <text x="180" y="291" text-anchor="middle" font-size="14" font-weight="500" fill="var(--amber)">Waits for</text>
+  <text x="116" y="177" text-anchor="middle" font-size="14" font-weight="500" fill="var(--blue)">Held by</text>
+  <text x="244" y="177" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">Held by</text>
+  <text x="180" y="329" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">A and B are threads</text>
+  </g>
+</svg>

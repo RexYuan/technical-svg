@@ -44,4 +44,11 @@ Follow the [lost frame](../../skills/technical-svg/references/examples/retransmi
   <img src="../../skills/technical-svg/references/examples/receive-buffer.svg" width="360" alt="The receiver holds 3 until 2 arrives, then delivers both in order.">
 </p>
 
+Send a burst through the [token bucket](../../skills/technical-svg/references/examples/token-bucket.svg), then check the [balance](../../skills/technical-svg/references/examples/token-balance.svg) before and after the refill.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/token-bucket.svg" width="360" alt="Three tokens admit the first three packets. The fourth is dropped and the fifth passes after a refill.">
+  <img src="../../skills/technical-svg/references/examples/token-balance.svg" width="360" alt="Packet 4 leaves the bucket at zero. One new token arrives before packet 5.">
+</p>
+
 [Back to top](#systems-and-routing) · [← SVG gallery](../../GALLERY.md#systems-and-routing) · [README](../../README.md)

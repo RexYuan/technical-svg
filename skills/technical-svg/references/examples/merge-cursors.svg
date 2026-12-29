@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="328" viewBox="0 0 360 328" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two equal keys keep their order · Two cursors</title>
+  <desc id="desc">Merge sorted runs [1, 4a, 7] and [2, 4b, 6]. Keys 4a and 4b compare equal. Taking the left run first on ties preserves the original order.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="328" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="cursors">
+  <text x="67" y="34" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Left</text>
+  <text x="159" y="34" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Right</text>
+  <text x="287" y="34" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Take</text>
+  <text x="67" y="71" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <text x="159" y="71" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <path d="M209 66H247" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <rect x="256.0" y="50" width="62" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="287" y="71" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <text x="67" y="113" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">4a</text>
+  <text x="159" y="113" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">2</text>
+  <path d="M209 108H247" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="256.0" y="92" width="62" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="287" y="113" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">2</text>
+  <rect x="22" y="131" width="313" height="38" rx="6" fill="var(--sand)" stroke="none" stroke-width="1.5"/>
+  <text x="67" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">4a</text>
+  <text x="159" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">4b</text>
+  <path d="M209 150H247" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <rect x="256.0" y="134" width="62" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="287" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">4a</text>
+  <text x="67" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">7</text>
+  <text x="159" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">4b</text>
+  <path d="M209 192H247" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="256.0" y="176" width="62" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="287" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">4b</text>
+  <text x="67" y="239" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">7</text>
+  <text x="159" y="239" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">6</text>
+  <path d="M209 234H247" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="256.0" y="218" width="62" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="287" y="239" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">6</text>
+  <text x="67" y="281" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">7</text>
+  <text x="159" y="281" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">–</text>
+  <path d="M209 276H247" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <rect x="256.0" y="260" width="62" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="287" y="281" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">7</text>
+  <text x="180" y="316" text-anchor="middle" font-size="14" font-weight="500" fill="var(--amber)">On equal keys, take the left one</text>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="371" viewBox="0 0 360 371" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">What gets through at cutoff? · Circuit and gain</title>
+  <desc id="desc">For an unloaded RC low-pass, cutoff is 1/(2πRC). At cutoff a sinusoid has output amplitude 1/√2 of the input and lags by 45 degrees. The frequency axis uses multiples of cutoff.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="371" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="rc-low-pass">
+  <g transform="translate(113 59) rotate(0)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <path d="M43 59H80M146 59H315M222 59V93M200 93H244M200 102H244M222 102V127" fill="none" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M209 127h26m-21 6h16m-11 6h6" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <circle cx="222" cy="59" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="43" cy="59" r="4" fill="var(--paper)" stroke="var(--blue)" stroke-width="2"/>
+  <circle cx="315" cy="59" r="4" fill="var(--paper)" stroke="var(--teal)" stroke-width="2"/>
+  <text x="42" y="41" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">In</text>
+  <text x="113" y="34" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">R</text>
+  <text x="316" y="41" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">Out</text>
+  <text x="265" y="103" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">C</text>
+  <text x="72" y="128" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Amplitude ratio</text>
+  <path d="M60 160V300H323" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <path d="M60 160V300" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="60" y="321" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0.1</text>
+  <path d="M190 160V300" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="190" y="321" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <path d="M320 160V300" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="320" y="321" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">10</text>
+  <text x="32" y="165" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <path d="M60 160H190" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="32" y="206" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0.71</text>
+  <path d="M60 201H190" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="32" y="305" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M60 300H190" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M60.00 160.69 L62.00 160.75 L64.00 160.80 L66.00 160.86 L68.00 160.92 L70.00 160.99 L72.00 161.06 L74.00 161.14 L76.00 161.22 L78.00 161.31 L80.00 161.40 L82.00 161.50 L84.00 161.61 L86.00 161.73 L88.00 161.85 L90.00 161.98 L92.00 162.13 L94.00 162.28 L96.00 162.44 L98.00 162.61 L100.00 162.80 L102.00 163.00 L104.00 163.21 L106.00 163.44 L108.00 163.68 L110.00 163.94 L112.00 164.22 L114.00 164.51 L116.00 164.83 L118.00 165.16 L120.00 165.52 L122.00 165.90 L124.00 166.30 L126.00 166.73 L128.00 167.19 L130.00 167.68 L132.00 168.19 L134.00 168.74 L136.00 169.32 L138.00 169.93 L140.00 170.58 L142.00 171.26 L144.00 171.99 L146.00 172.75 L148.00 173.55 L150.00 174.40 L152.00 175.29 L154.00 176.23 L156.00 177.21 L158.00 178.23 L160.00 179.31 L162.00 180.43 L164.00 181.60 L166.00 182.82 L168.00 184.08 L170.00 185.40 L172.00 186.76 L174.00 188.17 L176.00 189.63 L178.00 191.13 L180.00 192.68 L182.00 194.27 L184.00 195.90 L186.00 197.56 L188.00 199.27 L190.00 201.01 L192.00 202.77 L194.00 204.57 L196.00 206.39 L198.00 208.24 L200.00 210.10 L202.00 211.98 L204.00 213.87 L206.00 215.77 L208.00 217.68 L210.00 219.58 L212.00 221.49 L214.00 223.40 L216.00 225.29 L218.00 227.18 L220.00 229.06 L222.00 230.92 L224.00 232.76 L226.00 234.58 L228.00 236.38 L230.00 238.16 L232.00 239.91 L234.00 241.63 L236.00 243.32 L238.00 244.99 L240.00 246.62 L242.00 248.22 L244.00 249.78 L246.00 251.32 L248.00 252.82 L250.00 254.28 L252.00 255.71 L254.00 257.10 L256.00 258.46 L258.00 259.79 L260.00 261.08 L262.00 262.33 L264.00 263.55 L266.00 264.74 L268.00 265.89 L270.00 267.01 L272.00 268.10 L274.00 269.16 L276.00 270.18 L278.00 271.17 L280.00 272.14 L282.00 273.07 L284.00 273.97 L286.00 274.85 L288.00 275.70 L290.00 276.52 L292.00 277.32 L294.00 278.09 L296.00 278.83 L298.00 279.55 L300.00 280.25 L302.00 280.92 L304.00 281.57 L306.00 282.21 L308.00 282.82 L310.00 283.40 L312.00 283.97 L314.00 284.53 L316.00 285.06 L318.00 285.57 L320.00 286.07" fill="none" stroke="var(--teal)" stroke-width="2.7"/>
+  <circle cx="190" cy="201.00505063388334" r="5" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="249" y="189" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Cutoff</text>
+  <text x="185" y="351" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Frequency / cutoff frequency</text>
+  </g>
+</svg>

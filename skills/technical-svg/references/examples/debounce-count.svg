@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="342" viewBox="0 0 360 342" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Three high samples confirm a press · Consecutive count</title>
+  <desc id="desc">At 1 ms intervals the contact reads 0, 1, 0, 1, 1, 0, 1, 1, 1. Starting low, the output changes only after three consecutive high samples, at 8 ms.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="342" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="count">
+  <text x="42" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">ms</text>
+  <text x="106" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Raw</text>
+  <text x="201" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">High streak</text>
+  <text x="306" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Output</text>
+  <text x="42" y="67" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <text x="106" y="67" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">0</text>
+  <text x="306" y="67" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <rect x="157" y="54" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <rect x="188" y="54" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <rect x="219" y="54" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <text x="42" y="98" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <text x="106" y="98" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <text x="306" y="98" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <rect x="157" y="85" width="27" height="16" rx="3" fill="var(--teal)" stroke="var(--teal)" stroke-width="1"/>
+  <rect x="188" y="85" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <rect x="219" y="85" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <text x="42" y="129" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <text x="106" y="129" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">0</text>
+  <text x="306" y="129" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <rect x="157" y="116" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <rect x="188" y="116" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <rect x="219" y="116" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <text x="42" y="160" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <text x="106" y="160" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <text x="306" y="160" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <rect x="157" y="147" width="27" height="16" rx="3" fill="var(--teal)" stroke="var(--teal)" stroke-width="1"/>
+  <rect x="188" y="147" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <rect x="219" y="147" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <text x="42" y="191" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="106" y="191" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <text x="306" y="191" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <rect x="157" y="178" width="27" height="16" rx="3" fill="var(--teal)" stroke="var(--teal)" stroke-width="1"/>
+  <rect x="188" y="178" width="27" height="16" rx="3" fill="var(--teal)" stroke="var(--teal)" stroke-width="1"/>
+  <rect x="219" y="178" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <text x="42" y="222" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <text x="106" y="222" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">0</text>
+  <text x="306" y="222" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <rect x="157" y="209" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <rect x="188" y="209" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <rect x="219" y="209" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <text x="42" y="253" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <text x="106" y="253" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <text x="306" y="253" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <rect x="157" y="240" width="27" height="16" rx="3" fill="var(--teal)" stroke="var(--teal)" stroke-width="1"/>
+  <rect x="188" y="240" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <rect x="219" y="240" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <text x="42" y="284" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">7</text>
+  <text x="106" y="284" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <text x="306" y="284" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <rect x="157" y="271" width="27" height="16" rx="3" fill="var(--teal)" stroke="var(--teal)" stroke-width="1"/>
+  <rect x="188" y="271" width="27" height="16" rx="3" fill="var(--teal)" stroke="var(--teal)" stroke-width="1"/>
+  <rect x="219" y="271" width="27" height="16" rx="3" fill="var(--soft)" stroke="var(--faint)" stroke-width="1"/>
+  <rect x="19" y="295" width="322" height="30" rx="6" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="42" y="315" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <text x="106" y="315" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <text x="306" y="315" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <rect x="157" y="302" width="27" height="16" rx="3" fill="var(--teal)" stroke="var(--teal)" stroke-width="1"/>
+  <rect x="188" y="302" width="27" height="16" rx="3" fill="var(--teal)" stroke="var(--teal)" stroke-width="1"/>
+  <rect x="219" y="302" width="27" height="16" rx="3" fill="var(--teal)" stroke="var(--teal)" stroke-width="1"/>
+  </g>
+</svg>

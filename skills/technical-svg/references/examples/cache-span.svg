@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="314" viewBox="0 0 360 314" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">One load spans two cache lines · Address boundary</title>
+  <desc id="desc">A four-byte load starts at byte address 6 in memory with 8-byte cache lines. Bytes 6 and 7 belong to line 0, bytes 8 and 9 to line 1. The example shows byte coverage.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="314" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="span">
+  <text x="180" y="34" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Byte addresses</text>
+  <rect x="24" y="79" width="156" height="46" rx="1" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <path d="M43.5 79v46" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  <path d="M63.0 79v46" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  <path d="M82.5 79v46" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  <path d="M102.0 79v46" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  <path d="M121.5 79v46" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  <path d="M141.0 79v46" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  <path d="M160.5 79v46" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  <text x="102" y="66" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">Line 0</text>
+  <text x="32" y="146" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <text x="171" y="146" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">7</text>
+  <rect x="141" y="79" width="39" height="46" rx="0" fill="var(--blue)" stroke="none" stroke-width="1.5"/>
+  <path d="M160.5 79v46" fill="none" stroke="var(--paper)" stroke-width="1.7"/>
+  <path d="M141 126L64 201" fill="none" stroke="var(--blue)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <rect x="180" y="79" width="156" height="46" rx="1" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <path d="M199.5 79v46" fill="none" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M219.0 79v46" fill="none" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M238.5 79v46" fill="none" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M258.0 79v46" fill="none" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M277.5 79v46" fill="none" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M297.0 79v46" fill="none" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M316.5 79v46" fill="none" stroke="var(--teal)" stroke-width="1"/>
+  <text x="258" y="66" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">Line 1</text>
+  <text x="188" y="146" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <text x="327" y="146" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">15</text>
+  <rect x="180" y="79" width="39" height="46" rx="0" fill="var(--teal)" stroke="none" stroke-width="1.5"/>
+  <path d="M199.5 79v46" fill="none" stroke="var(--paper)" stroke-width="1.7"/>
+  <path d="M219 126L296 201" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <rect x="65.0" y="206" width="56" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="93" y="227" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">6</text>
+  <rect x="123.0" y="206" width="56" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="151" y="227" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">7</text>
+  <rect x="181.0" y="206" width="56" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="209" y="227" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">8</text>
+  <rect x="239.0" y="206" width="56" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="267" y="227" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">9</text>
+  <path d="M65 253v6H295v-6" fill="none" stroke="var(--edge)" stroke-width="1.45"/>
+  <text x="180.0" y="278" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4-byte load</text>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="340" viewBox="0 0 360 340" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">The output holds after set is released · Feedback after set</title>
+  <desc id="desc">An ideal active-high NOR latch starts reset. Set S is high from 1 to 2, then reset R from 4 to 5. Q stays high between the pulses. S and R never overlap.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="340" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="nor-latch">
+  <g transform="translate(102 96) rotate(0)">
+  <path d="M0 -35Q23 0 0 35Q70 39 91 0Q70 -39 0 -35Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="98" cy="0" r="7" fill="var(--paper)" stroke="var(--teal)" stroke-width="2"/>
+  <text x="46" y="5" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">NOR</text>
+  </g>
+  <path d="M56 81H111" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <text x="34" y="86" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">R 0</text>
+  <path d="M207 96H282" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="251" cy="96" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="310" y="101" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">Q 1</text>
+  <g transform="translate(102 237) rotate(0)">
+  <path d="M0 -35Q23 0 0 35Q70 39 91 0Q70 -39 0 -35Z" fill="var(--ice)" stroke="var(--blue)" stroke-width="2"/>
+  <circle cx="98" cy="0" r="7" fill="var(--paper)" stroke="var(--blue)" stroke-width="2"/>
+  <text x="46" y="5" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">NOR</text>
+  </g>
+  <path d="M56 252H111" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <text x="34" y="257" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">S 0</text>
+  <path d="M207 237H282" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <circle cx="251" cy="237" r="4" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="310" y="242" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">Q̅ 0</text>
+  <path d="M251 96V133L75 198V222H111" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M198 179.43L113 148.03" fill="none" stroke="var(--paper)" stroke-width="8"/>
+  <path d="M251 237V199L75 134V111H111" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <text x="180" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Hold after set</text>
+  <text x="180" y="311" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Both inputs low · Q remains high</text>
+  </g>
+</svg>

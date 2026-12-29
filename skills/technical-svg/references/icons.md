@@ -54,3 +54,11 @@ For rotating parts, lay out the [gear pair face on](examples/gear-reduction.svg)
 - Draw [wheel paths](examples/wheel-paths.svg) about one instantaneous center of rotation. Plot [speed](examples/wheel-speeds.svg) against distance from that center. For rolling without slip, divide each wheel speed by its radius of travel and compare the angular rates.
 - Measure [lever arms](examples/lever-balance.svg) perpendicular to each force from the same pivot. For [moment areas](examples/moment-areas.svg), use one unit of force per row and distance per column. Indicate the sense of rotation separately.
 - In a [vernier](examples/vernier.svg), derive both sets of ticks from the same length unit. The [detail](examples/vernier-detail.svg) expands both pitches equally. Verify the zero offset and coincidence independently.
+
+## Orientation and indexing
+
+- In the [seven-segment display](examples/seven-segment.svg), label bars at their physical positions. In the [mask](examples/segment-mask.svg), order them by bit and sum only the lit weights. Check polarity and the decimal point for a different driver.
+- Keep both [connector faces](examples/connector-faces.svg) keyed upward. Looking into opposite faces reverses left and right. Follow a numbered off-center pin to check the reflection.
+- In the [robot grid](examples/robot-coordinates.svg), locate the local origin on the chassis. Move along the heading first, then turn to the robot’s left. Verify the resulting location against the world axes.
+- In the [rack and pinion](examples/rack-pinion.svg), keep a witness mark on one tooth. Compare the number of teeth passing the contact with [travel](examples/rack-travel.svg) measured in rack pitches.
+- Keep the supports fixed in the [lead screw](examples/lead-screw.svg). Each revolution in the [unwrapped view](examples/screw-lead.svg) gains one lead. Here one start makes the lead equal to the pitch. Multiply pitch by the number of starts for other screws.
