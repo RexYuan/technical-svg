@@ -49,6 +49,34 @@ class ReferenceTests(unittest.TestCase):
         for image in re.findall(r'<img\b[^>]*>', gallery):
             self.assertRegex(image, r'\balt="[^"]+"')
 
+    def test_slider_crank_alignment(self):
+        root = ET.parse(REFS / "examples/slider-crank.svg")
+        plot = root.find("{*}g[@id='travel']")
+        samples = plot.findall("{*}circle")
+        self.assertEqual(len(samples), 5)
+        # Both scales use 1.7 drawing units per mm. The graph starts at x=264.
+        for degrees, point in zip(range(0, 361, 90), samples):
+            pose = root.find(f"{{*}}g[@id='angle-{degrees}']")
+            row = float(pose.get("transform").split()[1].rstrip(")"))
+            pin = pose.find("{*}use[@href='#slider-pin']")
+            angle = math.radians(degrees)
+            distance = float(pin.get("x")) / 1.7
+            length = math.hypot(distance - 20 * math.cos(angle), 20 * math.sin(angle))
+            self.assertAlmostEqual(length, 60, places=3)
+            self.assertAlmostEqual(float(point.get("cy")), row)
+            self.assertAlmostEqual(float(point.get("cx")), 264 + 1.7 * (distance - 40), delta=.01)
+
+    def test_rc_time_constant(self):
+        for name, baseline, span in [("rc-charging", 293, 121), ("rc-tangent", 262, 166)]:
+            with self.subTest(name=name):
+                root = ET.parse(REFS / "examples" / (name + ".svg"))
+                plot = root.find("{*}g[@id='step-response']")
+                fraction = 1 - math.exp(-1)
+                cursor = plot.find("{*}circle[@r='5']")
+                self.assertEqual(float(cursor.get("cx")), 54 + 66)  # 1 ms
+                self.assertAlmostEqual(float(cursor.get("cy")), baseline - fraction * span)
+                self.assertIn(f"{5 * fraction:.2f} V", [t.text for t in plot.findall("{*}text")])
+
     def test_sequence_messages(self):
         expected = list(rows("diagrams.md", 4))
         self.assertEqual(len(expected), 8)

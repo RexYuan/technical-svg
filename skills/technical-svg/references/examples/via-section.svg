@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="378" viewBox="0 0 360 378" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">How a via connects two layers · Plan and section</title>
+  <desc id="desc">The top trace joins a copper pad. Copper plating along the drilled wall connects it to the bottom pad and trace. The center of the via stays open.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc;--gold:#d38b32}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19;--gold:#ffbc62}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="378" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="board-top">
+  <rect x="35" y="44" width="290" height="82" rx="8" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <circle cx="49" cy="58" r="4" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.1"/>
+  <circle cx="49" cy="112" r="4" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.1"/>
+  <circle cx="311" cy="58" r="4" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.1"/>
+  <circle cx="311" cy="112" r="4" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.1"/>
+  <path d="M80 85H180" fill="none" stroke="var(--amber)" stroke-width="16"/>
+  <path d="M80 85H180" fill="none" stroke="var(--gold)" stroke-width="13"/>
+  <rect x="67" y="69" width="25" height="32" rx="3" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.5"/>
+  <circle cx="180" cy="85" r="30" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="180" cy="85" r="18" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="180" cy="85" r="13" fill="var(--paper)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M202 85H274" fill="none" stroke="var(--amber)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M211 92H274V78H211" fill="none" stroke="var(--amber)" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <text x="35" y="30" text-anchor="start" font-size="15" font-weight="600" fill="var(--ink)">Top view</text>
+  <text x="325" y="30" text-anchor="end" font-size="14" font-weight="500" fill="var(--edge)">Bottom trace hidden</text>
+  <path d="M22 92V67" fill="none" stroke="var(--blue)" stroke-width="1.5" marker-end="url(#tip-blue)"/>
+  <text x="22" y="113" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">A</text>
+  <path d="M338 92V67" fill="none" stroke="var(--blue)" stroke-width="1.5" marker-end="url(#tip-blue)"/>
+  <text x="338" y="113" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">A</text>
+  <path d="M22 85H338" fill="none" stroke="var(--blue)" stroke-width="1.2" stroke-dasharray="11 5 2 5"/>
+  </g>
+  <g id="section">
+  <text x="28" y="167" text-anchor="start" font-size="15" font-weight="600" fill="var(--blue)">Section A–A</text>
+  <rect x="33" y="217" width="117" height="90" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M43 217L33 227" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M55 217L33 239" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M67 217L33 251" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M79 217L33 263" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M91 217L33 275" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M103 217L33 287" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M115 217L33 299" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M127 217L37 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M139 217L49 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M150 218L61 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M150 230L73 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M150 242L85 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M150 254L97 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M150 266L109 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M150 278L121 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M150 290L133 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M150 302L145 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <rect x="210" y="217" width="117" height="90" rx="0" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M220 217L210 227" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M232 217L210 239" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M244 217L210 251" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M256 217L210 263" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M268 217L210 275" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M280 217L210 287" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M292 217L210 299" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M304 217L214 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M316 217L226 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M327 218L238 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M327 230L250 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M327 242L262 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M327 254L274 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M327 266L286 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M327 278L298 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M327 290L310 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M327 302L322 307" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M33 206H160V318H124V307H150V217H33Z" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M200 206H236V217H210V307H327V318H200Z" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <text x="35" y="196" text-anchor="start" font-size="14" font-weight="500" fill="var(--amber)">Top copper</text>
+  <text x="327" y="340" text-anchor="end" font-size="14" font-weight="500" fill="var(--amber)">Bottom copper</text>
+  <text x="180" y="184" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Open hole</text>
+  <path d="M180 191v37" fill="none" stroke="var(--edge)" stroke-width="1.3"/>
+  <g id="plating-label">
+  <rect x="46" y="244" width="83" height="36" rx="4" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="87" y="267" text-anchor="middle" font-size="15" font-weight="600" fill="var(--amber)">Plating</text>
+  <path d="M129 262H155" fill="none" stroke="var(--amber)" stroke-width="1.4"/>
+  <circle cx="155" cy="262" r="2.8" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <rect x="231" y="244" width="76" height="36" rx="4" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="269" y="267" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">Core</text>
+  </g>
+  </g>
+</svg>

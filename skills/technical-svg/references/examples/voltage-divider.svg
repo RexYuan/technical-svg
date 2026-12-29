@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="324" viewBox="0 0 360 324" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A 5 V divider with a 2 V tap · Voltage drops</title>
+  <desc id="desc">Two series resistors carry 1 mA. The 3 kΩ resistor drops 3 V and the 2 kΩ resistor drops 2 V. The ideal meter draws no current.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="324" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="series-path">
+  <path d="M142 42V70 M142 136V188 M142 254V282" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <g transform="translate(142 103) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <g transform="translate(142 221) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <path d="M129 282h26m-21 6h16m-11 6h6" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M127 42H157" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <text x="142" y="29" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">+5 V</text>
+  <text x="176" y="108" text-anchor="start" font-size="15" font-weight="600" fill="var(--ink)" class="literal">3 kΩ</text>
+  <text x="176" y="226" text-anchor="start" font-size="15" font-weight="600" fill="var(--ink)" class="literal">2 kΩ</text>
+  <path d="M255 71V131" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <text x="292" y="106" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1 mA</text>
+  </g>
+  <g id="open-tap">
+  <path d="M142 162H250" fill="none" stroke="var(--teal)" stroke-width="2.3"/>
+  <circle cx="142" cy="162" r="4.3" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="255" cy="162" r="5" fill="var(--paper)" stroke="var(--teal)" stroke-width="2"/>
+  <rect x="272.0" y="147.0" width="58" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="301" y="167" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">2 V</text>
+  <text x="301" y="139" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">Output</text>
+  </g>
+  <g id="drops">
+  <path d="M104 42h-9q-6 0-6 6v108q0 6 6 6h9" fill="none" stroke="var(--blue)" stroke-width="1.6"/>
+  <text x="56" y="107" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">3 V</text>
+  <path d="M104 162h-9q-6 0-6 6v108q0 6 6 6h9" fill="none" stroke="var(--teal)" stroke-width="1.6"/>
+  <text x="56" y="227" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">2 V</text>
+  <text x="89" y="30" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Drop</text>
+  <text x="176" y="288" text-anchor="start" font-size="15" font-weight="600" fill="var(--ink)" class="literal">0 V</text>
+  </g>
+</svg>

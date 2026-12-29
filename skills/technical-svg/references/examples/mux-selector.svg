@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Selecting one of two signals · Selector and table</title>
+  <desc id="desc">A is 0 and B is 1. With S low, Y follows A. With S high, Y follows B. The highlighted case uses S = 1.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="336" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="selector">
+  <path d="M116 30L226 62V146L116 178Z" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.7"/>
+  <path d="M74 71H116" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M74 137H116 M226 104H283 M171 162V190" fill="none" stroke="var(--teal)" stroke-width="2.5"/>
+  <path d="M151 137h8l32-33h35" fill="none" stroke="#76e6ce" stroke-width="2.5"/>
+  <text x="132" y="76" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">0</text>
+  <text x="132" y="142" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">1</text>
+  <circle cx="151" cy="71" r="3" fill="var(--white)" stroke="none" stroke-width="1.6"/>
+  <circle cx="151" cy="137" r="3" fill="#76e6ce" stroke="none" stroke-width="1.6"/>
+  <text x="43" y="76" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">A = 0</text>
+  <text x="43" y="142" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">B = 1</text>
+  <text x="315" y="109" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">Y = 1</text>
+  <rect x="135.0" y="190.0" width="72" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="171" y="210" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">S = 1</text>
+  </g>
+  <g id="selector-table">
+  <text x="90" y="247" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">S</text>
+  <text x="180" y="247" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Input</text>
+  <text x="270" y="247" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Y</text>
+  <path d="M54 257H306" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <rect x="54" y="295" width="252" height="32" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="90" y="281" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">0</text>
+  <text x="180" y="281" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">A</text>
+  <text x="270" y="281" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">0</text>
+  <text x="90" y="316" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <text x="180" y="316" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">B</text>
+  <text x="270" y="316" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  </g>
+</svg>

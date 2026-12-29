@@ -36,7 +36,7 @@ Follow the blue numbers in the [verification walk](skills/technical-svg/referenc
 
 ## General-purpose examples
 
-[Systems and routing](#systems-and-routing) · [States and workflows](#states-and-workflows) · [Data and memory](#data-and-memory) · [Signals and timing](#signals-and-timing) · [Hardware and icons](#hardware-and-icons)
+[Systems and routing](#systems-and-routing) · [States and workflows](#states-and-workflows) · [Data and memory](#data-and-memory) · [Processors](#processors) · [Circuits and logic](#circuits-and-logic) · [Signals and timing](#signals-and-timing) · [Mechanisms and parts](#mechanisms-and-parts) · [Hardware and icons](#hardware-and-icons)
 
 ### Systems and routing
 
@@ -132,6 +132,44 @@ The [address lookup](skills/technical-svg/references/examples/address-translatio
   <img src="skills/technical-svg/references/examples/memory-maps.svg" width="360" alt="Address 0x2A5 maps to 0x5A5 at the same depth within a 256-byte block.">
 </p>
 
+### Processors
+
+Track one instruction across the [pipeline](skills/technical-svg/references/examples/pipeline-instructions.svg), then read the same cycles by [hardware stage](skills/technical-svg/references/examples/pipeline-stages.svg). In cycle 3, all three instructions are in flight.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/pipeline-instructions.svg" width="360" alt="A executes, B decodes and C enters fetch in cycle 3.">
+  <img src="skills/technical-svg/references/examples/pipeline-stages.svg" width="360" alt="The write stage completes A, B and C in cycles 4, 5 and 6.">
+</p>
+
+Both reads in the [cache](skills/technical-svg/references/examples/cache-replacement.svg) use line 1. The second replaces the entire four-byte block.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/cache-replacement.svg" width="360" alt="In a four-line direct-mapped cache, reading 0x34 after 0x24 replaces tag 2 with tag 3 and leaves addresses 0x34 through 0x37 in line 1.">
+</p>
+
+### Circuits and logic
+
+Find the 2 V tap on the [voltage divider](skills/technical-svg/references/examples/voltage-divider.svg). Follow the [meter leads](skills/technical-svg/references/examples/divider-probes.svg) to the same two nodes on the board.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/voltage-divider.svg" width="360" alt="With no load, 1 mA flows through 3 kΩ and 2 kΩ in series. The voltage drops are 3 V and 2 V.">
+  <img src="skills/technical-svg/references/examples/divider-probes.svg" width="360" alt="The red probe touches the tap. The common probe touches the return. The meter reads 2.00 V.">
+</p>
+
+At 1 ms, the [charging capacitor](skills/technical-svg/references/examples/rc-charging.svg) reaches 3.16 V. The [initial tangent](skills/technical-svg/references/examples/rc-tangent.svg) reaches the full 5 V at that same instant.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/rc-charging.svg" width="360" alt="A 5 V step charges a 1 µF capacitor through 1 kΩ. The time constant is 1 ms.">
+  <img src="skills/technical-svg/references/examples/rc-tangent.svg" width="360" alt="At one time constant, the exponential curve reaches 63.2% of the final voltage.">
+</p>
+
+Trace the selected input through the [multiplexer](skills/technical-svg/references/examples/mux-selector.svg) and its [logic gates](skills/technical-svg/references/examples/mux-gates.svg). Both views use the same truth table.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/mux-selector.svg" width="360" alt="A is low and B is high. S selects A at 0 and B at 1.">
+  <img src="skills/technical-svg/references/examples/mux-gates.svg" width="360" alt="With S high, the inverter disables the A path and the B path drives Y high.">
+</p>
+
 ### Signals and timing
 
 Read a bit on each rising edge in the [serial trace](skills/technical-svg/references/examples/serial-timing.svg). In the [request waterfall](skills/technical-svg/references/examples/request-waterfall.svg), use the shared time axis to see which operations overlap.
@@ -148,7 +186,20 @@ The [audio delay](skills/technical-svg/references/examples/parallel-delay.svg) l
   <img src="skills/technical-svg/references/examples/thermostat.svg" width="360" alt="The heater switches on at 19 °C and off at 21 °C. Between thresholds it keeps its prior state.">
 </p>
 
-### Hardware and icons
+### Mechanisms and parts
+
+Read the [slider-crank](skills/technical-svg/references/examples/slider-crank.svg) across each row. At 90° and 270° the pin sits 16.6 mm from full retraction, moving in opposite directions.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/slider-crank.svg" width="360" alt="A 20 mm crank and 60 mm rod give 40 mm of travel at 0°, zero at 180° and 40 mm at 360°. Each pose aligns with the travel curve.">
+</p>
+
+Locate the six holes in the [flange plan](skills/technical-svg/references/examples/flange-plan.svg). Check the central bore and hole pattern in the [oblique view](skills/technical-svg/references/examples/flange-oblique.svg).
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/flange-plan.svg" width="360" alt="Six 8 mm holes are spaced 60 degrees apart on a 60 mm bolt circle around a 24 mm bore.">
+  <img src="skills/technical-svg/references/examples/flange-oblique.svg" width="360" alt="The same pitch circle projects as an ellipse on the upper face of the flange.">
+</p>
 
 Compare the [gear teeth](skills/technical-svg/references/examples/gear-reduction.svg) face on, then use the [angled shafts](skills/technical-svg/references/examples/gear-shafts.svg) to compare turns per second.
 
@@ -162,6 +213,15 @@ The [exploded drive](skills/technical-svg/references/examples/drive-exploded.svg
 <p align="center">
   <img src="skills/technical-svg/references/examples/drive-exploded.svg" width="360" alt="The cover, three-chip board and base share mounting points.">
   <img src="skills/technical-svg/references/examples/drive-parts.svg" width="360" alt="Separate top views show the cover, circuit board and connector in the base.">
+</p>
+
+### Hardware and icons
+
+Follow the [plated via](skills/technical-svg/references/examples/via-section.svg) through the board. The [exploded view](skills/technical-svg/references/examples/via-exploded.svg) isolates the copper that joins the traces.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/via-section.svg" width="360" alt="Section A–A shows plating on the wall of a drilled opening between two copper layers.">
+  <img src="skills/technical-svg/references/examples/via-exploded.svg" width="360" alt="A hollow copper barrel joins the top and bottom pads.">
 </p>
 
 The [transport controller](skills/technical-svg/references/examples/transport-controller.svg) aligns each key with its binding.

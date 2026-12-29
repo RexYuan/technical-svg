@@ -72,3 +72,14 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 
 - In the [parallel delay](examples/parallel-delay.svg), trace the direct path and the send into the summing point. The delay is fully wet, so the original pulse appears only once in the mix. Read down each time guide to check that the three fading echoes keep their timing and amplitude. The spacing is illustrative.
 - In the [thermostat trace](examples/thermostat.svg), the heater starts off. It switches on at 19 °C at minutes 2 and 10 and off at 21 °C at minute 6. Follow the trace through 20 °C in both directions. The heater stays on while warming and off while cooling. Use the system’s actual thresholds and initial state when drawing a different controller.
+
+## Circuits and logic
+
+- Trace each electrical node before placing symbols. Put a dot at a connected branch and leave a clear gap at a crossing without a connection. In the [divider](examples/voltage-divider.svg), 5 V across 3 kΩ and 2 kΩ gives 1 mA with no load. In the [meter view](examples/divider-probes.svg), V touches the tap and COM touches the return. The ideal meter reads 2 V. Recheck the reading if the load or reference changes.
+- Place a cursor at a value the reader can reproduce. The [charging circuit](examples/rc-charging.svg) uses an initially discharged capacitor and an ideal step. The [tangent](examples/rc-tangent.svg) reaches the final level at one time constant. The actual voltage there is only 63.2% of the step. Distinguish the construction line from the physical response by stroke pattern and label.
+- In a [selector](examples/mux-selector.svg), use unlike input values so a swapped input is detectable. Keep the same input order and selection table in the [gate implementation](examples/mux-gates.svg). Follow both values of the select bit through the inverter, AND gates and OR gate.
+
+## Processors and caches
+
+- Decide what should remain stationary. Keep one [instruction](examples/pipeline-instructions.svg) on a row to inspect latency. Keep one [stage](examples/pipeline-stages.svg) on a row to inspect occupancy. Here three independent instructions take six cycles without stalls. A real stall would change the occupied cells. Leave unused slots visible.
+- For a [direct-mapped cache](examples/cache-replacement.svg), derive the block number by integer division by the line size. The remainder after dividing that block number by the number of lines selects the line. The quotient is the tag. Here the reads at 0x24 and 0x34 both use line 1. Label the cells as byte addresses so readers can distinguish addresses from stored values.

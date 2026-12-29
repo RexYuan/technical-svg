@@ -98,6 +98,8 @@ Start with what stays fixed as the eye moves through the drawing. Give a port, r
 | What changed or stayed in place? | Hold the [payload](references/examples/packet-headers.svg) against one edge as headers accumulate. Keep [filtered rows](references/examples/distinct-rows.svg) in matching columns. Keep [addresses](references/examples/circular-buffer.svg) in order and show wraparound with a separate path. |
 | What coincides or overlaps? | Align [samples](references/examples/serial-timing.svg) with the edges that capture them. Plot [durations](references/examples/request-waterfall.svg) on one scale with units. When only order is known, use event rows and omit the time scale. |
 | How does a signal affect the result? | In the [delay mixer](references/examples/parallel-delay.svg), keep the routing small and give the input tracks and sum a shared time axis. In the [thermostat](references/examples/thermostat.svg), drop guides from threshold crossings to changes in heater state. |
+| Which path is active? | Keep the unused branch visible in a [selector](references/examples/mux-selector.svg). Carry the selected input through the [gates](references/examples/mux-gates.svg) to the same output and mark the corresponding row in the table. |
+| What is inside a part? | Mark the cut on the [outside view](references/examples/via-section.svg). Carry the openings and contact surfaces through the cut. Use an [exploded view](references/examples/via-exploded.svg) when the reader needs to follow how the layers connect. |
 | How do parts fit or operate? | Align [controls](references/examples/transport-controller.svg) with their labels. Project the same mounting points through [exploded layers](references/examples/drive-exploded.svg) to explain fit. Use [flat views](references/examples/drive-parts.svg) to compare outlines and ports. |
 
 For an unfamiliar subject, try changing one important fact. If a skipped step, different sample time or moved connector would only require editing a caption, find a way to show that fact in the geometry. Take shape names as hints. A ring suits a rotary dial where angle matters. A strip makes the physical addresses of a circular buffer easy to scan.
@@ -106,7 +108,14 @@ For an unfamiliar subject, try changing one important fact. If a skipped step, d
 
 Combine views when the reader needs to look back and forth. In a signal diagram, repeat a pulse at the same horizontal position wherever it occurs at the same time. Leave an empty interval where a component contributes nothing. For a continuous measurement controlling a switch, align the curve and the state strip in time. Keep their vertical scales independent. Test the same reading on the way up and down to see whether the previous state matters.
 
-Separate views when they answer different questions or need different geometry.
+Choose the axis that lets the reader follow a sample without turning a corner. In the [slider-crank](references/examples/slider-crank.svg), angle runs down the page. Each pose shares a row with its point on the curve. Travel increases to the right at the same scale as the pin displacement. Two poses reach the same position from opposite directions. Keeping both makes the return stroke visible.
+
+When two views explain the same event, keep a landmark fixed. In the [instruction schedule](references/examples/pipeline-instructions.svg) and [hardware schedule](references/examples/pipeline-stages.svg), cycle 3 occupies the same column number. The row changes from an instruction to a stage. Highlight the same cycle in both so the reader can check which instruction each stage holds.
+
+Separate views when they answer different questions or need different geometry. Match the level of detail to the question.
+
+- **Measurement or explanation.** A [divider schematic](references/examples/voltage-divider.svg) makes the voltage drops easy to add. A [probe view](references/examples/divider-probes.svg) shows exactly where each lead lands. Preserve the two measured nodes even if their locations change.
+- **Shape or dimension.** A [plan](references/examples/flange-plan.svg) reveals true spacing. An [inclined view](references/examples/flange-oblique.svg) reveals depth. Project all holes with the same transform and keep dimensions in the part’s coordinate system.
 
 - **Operation or location.** The [address lookup](references/examples/address-translation.svg) sends the changing field through a table and lets the unchanged field pass straight through. The [memory maps](references/examples/memory-maps.svg) place a mark at the same fractional depth in two different blocks. Choose the first to explain the calculation and the second to locate the result.
 - **Contact or motion.** The [front view](references/examples/gear-reduction.svg) exposes tooth counts and the point of contact. The [angled view](references/examples/gear-shafts.svg) reveals the shafts and compares turns over one second. Apply one projection to the whole mechanism. Keep labels level and clear of the moving parts.
@@ -134,6 +143,8 @@ Use 12 CSS px as a review trigger when the project has no minimum. Check the act
 Block out a compact drawing at its narrowest useful width. At 360 px, let it grow taller when another column would squeeze names or routes. Use the 4 px rhythm at the primary design width. Allow 12–16 px inside nodes. Align geometry, then center asymmetric glyphs and visible text by eye. Keep the outer margin at least as wide as the largest marker or keycap overhang.
 
 In the filter, Input and Store share the left margin so the rows and funnel have one uninterrupted axis. The last arrow goes back left. Use that fold when it preserves a comparison or shortens a route. If it could be mistaken for feedback, keep the destination ahead. Reserve clear lanes for labels and turns before placing secondary artwork.
+
+Where several connections converge, give the endpoint a precise meaning. A line aimed at a register, contact or field must reach that feature. When an entire range moves as a unit, bracket the range first, as in [cache replacement](references/examples/cache-replacement.svg). A line leaving the last byte alone can imply that only that byte moves.
 
 Use spacing to group peers. Keep the canvas open around the subject. Add a frame, heading or legend inside the drawing only when it contributes information the surrounding page and nearby labels cannot supply.
 

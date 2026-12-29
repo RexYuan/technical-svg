@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">How fast does the capacitor charge? · Initial slope</title>
+  <desc id="desc">An initially uncharged 1 µF capacitor charges through 1 kΩ after a 5 V step. At 1 ms it reaches 3.16 V, or 63.2% of its final voltage.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--violet:#625c99}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--violet:#c2bcff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="360" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="time-constant">
+  <text x="180" y="32" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">1 kΩ × 1 µF = 1 ms</text>
+  </g>
+  <g id="step-response">
+  <path d="M54 80V262H330" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <path d="M54 262v5" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  <text x="54" y="285" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M120 262v5" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  <text x="120" y="285" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <path d="M186 262v5" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  <text x="186" y="285" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <path d="M252 262v5" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  <text x="252" y="285" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <path d="M318 262v5" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  <text x="318" y="285" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="186" y="308" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Time (ms)</text>
+  <text x="40" y="267" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <text x="40" y="101" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)" class="literal">5 V</text>
+  <path d="M54 96H322" fill="none" stroke="var(--blue)" stroke-width="1.65" stroke-dasharray="6 4"/>
+  <path d="M54 262l66 -166" fill="none" stroke="var(--violet)" stroke-width="1.9" stroke-dasharray="5 4"/>
+  <circle cx="120" cy="96" r="4" fill="var(--paper)" stroke="var(--violet)" stroke-width="1.8"/>
+  <text x="136" y="85" text-anchor="start" font-size="14" font-weight="500" fill="var(--violet)">Initial slope</text>
+  <path d="M120 102V151.06798723445942" fill="none" stroke="var(--violet)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M54 157.06798723445942H120V262" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M54.00 262.00 L57.30 253.90 L60.60 246.20 L63.90 238.88 L67.20 231.91 L70.50 225.28 L73.80 218.98 L77.10 212.98 L80.40 207.27 L83.70 201.85 L87.00 196.68 L90.30 191.77 L93.60 187.10 L96.90 182.66 L100.20 178.43 L103.50 174.41 L106.80 170.59 L110.10 166.95 L113.40 163.49 L116.70 160.20 L120.00 157.07 L123.30 154.09 L126.60 151.26 L129.90 148.56 L133.20 146.00 L136.50 143.56 L139.80 141.24 L143.10 139.03 L146.40 136.94 L149.70 134.94 L153.00 133.04 L156.30 131.23 L159.60 129.51 L162.90 127.88 L166.20 126.33 L169.50 124.85 L172.80 123.44 L176.10 122.10 L179.40 120.83 L182.70 119.62 L186.00 118.47 L189.30 117.37 L192.60 116.33 L195.90 115.34 L199.20 114.39 L202.50 113.50 L205.80 112.64 L209.10 111.83 L212.40 111.06 L215.70 110.32 L219.00 109.63 L222.30 108.96 L225.60 108.33 L228.90 107.73 L232.20 107.16 L235.50 106.61 L238.80 106.09 L242.10 105.60 L245.40 105.13 L248.70 104.69 L252.00 104.26 L255.30 103.86 L258.60 103.48 L261.90 103.11 L265.20 102.77 L268.50 102.44 L271.80 102.12 L275.10 101.82 L278.40 101.54 L281.70 101.27 L285.00 101.01 L288.30 100.77 L291.60 100.54 L294.90 100.31 L298.20 100.10 L301.50 99.90 L304.80 99.71 L308.10 99.53 L311.40 99.36 L314.70 99.20 L318.00 99.04" fill="none" stroke="var(--teal)" stroke-width="2.6"/>
+  <circle cx="120" cy="157.06798723445942" r="5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.6"/>
+  <path d="M125 161.06798723445942l16 14h12" fill="none" stroke="var(--teal)" stroke-width="1.4"/>
+  <text x="161" y="181.06798723445942" text-anchor="start" font-size="15" font-weight="600" fill="var(--teal)" class="literal">3.16 V</text>
+  <text x="161" y="201.06798723445942" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">63.2% of 5 V</text>
+  </g>
+  <text x="180" y="342" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">V(t) = 5 (1 − exp(−t/τ))</text>
+</svg>

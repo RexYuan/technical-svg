@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="340" viewBox="0 0 360 340" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Three instructions in six cycles · By instruction</title>
+  <desc id="desc">The four stages are fetch, decode, execute and write back. In cycle 3, A executes, B decodes and C is fetched. C finishes in cycle 6.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="340" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="issue-order">
+  <rect x="154" y="21" width="44" height="204" rx="7" fill="var(--ice)" stroke="none" stroke-width="1.5"/>
+  <text x="33" y="44" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Cycle</text>
+  <text x="82" y="44" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <text x="129" y="44" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <text x="176" y="44" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">3</text>
+  <text x="223" y="44" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="270" y="44" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <text x="317" y="44" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <text x="33" y="84" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">A</text>
+  <path d="M61 61h36l7 18-7 18h-36l7-18Z" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.35"/>
+  <text x="84" y="84" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">IF</text>
+  <path d="M108 61h36l7 18-7 18h-36l7-18Z" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.35"/>
+  <text x="131" y="84" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">ID</text>
+  <path d="M155 61h36l7 18-7 18h-36l7-18Z" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.35"/>
+  <text x="178" y="84" text-anchor="middle" font-size="14" font-weight="600" fill="var(--white)" class="literal">EX</text>
+  <path d="M202 61h36l7 18-7 18h-36l7-18Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.35"/>
+  <text x="225" y="84" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">WB</text>
+  <text x="33" y="137" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">B</text>
+  <path d="M108 114h36l7 18-7 18h-36l7-18Z" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.35"/>
+  <text x="131" y="137" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">IF</text>
+  <path d="M155 114h36l7 18-7 18h-36l7-18Z" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.35"/>
+  <text x="178" y="137" text-anchor="middle" font-size="14" font-weight="600" fill="var(--white)" class="literal">ID</text>
+  <path d="M202 114h36l7 18-7 18h-36l7-18Z" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.35"/>
+  <text x="225" y="137" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">EX</text>
+  <path d="M249 114h36l7 18-7 18h-36l7-18Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.35"/>
+  <text x="272" y="137" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">WB</text>
+  <text x="33" y="190" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">C</text>
+  <path d="M155 167h36l7 18-7 18h-36l7-18Z" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.35"/>
+  <text x="178" y="190" text-anchor="middle" font-size="14" font-weight="600" fill="var(--white)" class="literal">IF</text>
+  <path d="M202 167h36l7 18-7 18h-36l7-18Z" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.35"/>
+  <text x="225" y="190" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">ID</text>
+  <path d="M249 167h36l7 18-7 18h-36l7-18Z" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.35"/>
+  <text x="272" y="190" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">EX</text>
+  <path d="M296 167h36l7 18-7 18h-36l7-18Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.35"/>
+  <text x="319" y="190" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">WB</text>
+  </g>
+  <g id="unit-IF" transform="translate(38 259)">
+  <rect x="-13" y="-11" width="26" height="6" rx="1" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.2"/>
+  <rect x="-13" y="-3" width="26" height="6" rx="1" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.2"/>
+  <rect x="-13" y="5" width="26" height="6" rx="1" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M-9 0h9" fill="none" stroke="var(--blue)" stroke-width="1.5"/>
+  </g>
+  <text x="79" y="264" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">IF</text>
+  <text x="101" y="264" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Fetch</text>
+  <g id="unit-ID" transform="translate(196 259)">
+  <path d="M-13 0H-7M-7 -9L7 -13V13L-7 9Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M7 -9h7" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M7 -3h7" fill="none" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M7 3h7" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M7 9h7" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <text x="237" y="264" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">ID</text>
+  <text x="259" y="264" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Decode</text>
+  <g id="unit-EX" transform="translate(38 307)">
+  <path d="M-14 -11h10l4 6 4-6h10L7 10H-7Z" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M-4 2h8M0 -2v8" fill="none" stroke="var(--blue)" stroke-width="1.7"/>
+  </g>
+  <text x="79" y="312" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">EX</text>
+  <text x="101" y="312" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Execute</text>
+  <g id="unit-WB" transform="translate(196 307)">
+  <rect x="-9" y="-10" width="22" height="20" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <path d="M-15 0h9m-3-3 3 3-3 3M-1 -5v10M4 -5v10M9 -5v10" fill="none" stroke="var(--teal)" stroke-width="1.4"/>
+  </g>
+  <text x="237" y="312" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">WB</text>
+  <text x="259" y="312" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Write back</text>
+</svg>

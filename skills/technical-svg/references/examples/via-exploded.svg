@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="378" viewBox="0 0 360 378" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">How a via connects two layers · Exploded copper</title>
+  <desc id="desc">The top trace joins a copper pad. Copper plating along the drilled wall connects it to the bottom pad and trace. The center of the via stays open.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--amber:#9a4b12;--sand:#fff2dc;--gold:#d38b32}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--amber:#ffc07e;--sand:#412b19;--gold:#ffbc62}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="378" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="bottom-copper" transform="translate(180 299)">
+  <g transform="translate(0 5) matrix(1 .20 -.32 .64 10.88 -21.76)">
+  <path d="M0 34H60L93 0H144" fill="none" stroke="var(--amber)" stroke-width="24"/>
+  <circle cx="0" cy="34" r="51" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.7"/>
+  <circle cx="0" cy="34" r="25" fill="var(--paper)" stroke="var(--amber)" stroke-width="1.7"/>
+  </g>
+  <g transform="translate(0 0) matrix(1 .20 -.32 .64 10.88 -21.76)">
+  <path d="M0 34H60L93 0H144" fill="none" stroke="var(--amber)" stroke-width="24"/>
+  <path d="M0 34H60L93 0H144" fill="none" stroke="var(--gold)" stroke-width="20"/>
+  <circle cx="0" cy="34" r="51" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.7"/>
+  <circle cx="0" cy="34" r="25" fill="var(--paper)" stroke="var(--amber)" stroke-width="1.7"/>
+  </g>
+  </g>
+  <g id="copper-barrel" transform="translate(180 184)">
+  <path d="M-26 -106V-52 M-26 51V113" fill="none" stroke="var(--blue)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M26 -106V-52 M26 51V113" fill="none" stroke="var(--blue)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M-26 -47V47A26 17 0 0 0 26 47V-47Z" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.8"/>
+  <path d="M-17 -34V57M-12 -32V58" fill="none" stroke="var(--sand)" stroke-width="1.7"/>
+  <ellipse cx="0" cy="-47" rx="26" ry="17" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.7"/>
+  <ellipse cx="0" cy="-47" rx="20" ry="12" fill="var(--amber)"/>
+  </g>
+  <g id="top-copper" transform="translate(180 71)">
+  <g transform="translate(0 5) matrix(1 .20 -.32 .64 10.88 -21.76)">
+  <path d="M-141 0H-96L-61 34H0" fill="none" stroke="var(--amber)" stroke-width="24"/>
+  <circle cx="0" cy="34" r="51" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.7"/>
+  <circle cx="0" cy="34" r="25" fill="var(--paper)" stroke="var(--amber)" stroke-width="1.7"/>
+  </g>
+  <g transform="translate(0 0) matrix(1 .20 -.32 .64 10.88 -21.76)">
+  <path d="M-141 0H-96L-61 34H0" fill="none" stroke="var(--amber)" stroke-width="24"/>
+  <path d="M-141 0H-96L-61 34H0" fill="none" stroke="var(--gold)" stroke-width="20"/>
+  <circle cx="0" cy="34" r="51" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.7"/>
+  <circle cx="0" cy="34" r="25" fill="var(--paper)" stroke="var(--amber)" stroke-width="1.7"/>
+  </g>
+  </g>
+  <g id="labels">
+  <text x="329" y="43" text-anchor="end" font-size="15" font-weight="600" fill="var(--amber)">Top pad</text>
+  <path d="M219 55L255 38H260" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  <circle cx="219" cy="55" r="2.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="24" y="174" text-anchor="start" font-size="15" font-weight="600" fill="var(--ink)">Plated wall</text>
+  <path d="M24 185H155" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  <circle cx="155" cy="185" r="2.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="28" y="346" text-anchor="start" font-size="15" font-weight="600" fill="var(--amber)">Bottom pad</text>
+  <path d="M142 313L119 327H28" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  <circle cx="142" cy="313" r="2.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="30" y="85" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Top trace</text>
+  <path d="M52 67V31" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="52" cy="31" r="2.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="332" y="257" text-anchor="end" font-size="14" font-weight="500" fill="var(--edge)">Bottom trace</text>
+  <path d="M312 265V301" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="312" cy="301" r="2.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  </g>
+</svg>

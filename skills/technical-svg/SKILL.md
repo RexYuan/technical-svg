@@ -1,7 +1,7 @@
 ---
 name: technical-svg
 license: MIT
-description: Draw, refine and review editable SVG diagrams, technical illustrations and icons. Use for architecture, graphs, state machines, sequences, data structures, timing charts, hardware and light/dark variants. Also use when asked to save a selected or recently created SVG as a reusable reference.
+description: Draw, refine and review editable SVG diagrams, technical illustrations and icons. Use for architecture, graphs, state machines, sequences, data structures, timing charts, circuits, mechanical assemblies, motion plots and light/dark variants. Also use when asked to save a selected or recently created SVG as a reusable reference.
 ---
 
 # Technical SVG
@@ -28,6 +28,8 @@ For a new diagram, decide what the reader should be able to **trace, compare or 
 
 When the layout is open, compare plausible arrangements using one concrete case from the source. Follow a signal into the result, track a value through a lookup or check how far a part moves in one second. Favor the view where the reader can verify the hardest case directly. Preserve measurements, notation and physical order. Label sample values as illustrative.
 
+For measured or simulated behavior, choose a **checkable case** before drawing. Identify the reference point, units, inputs and assumptions. Compute a boundary and an interior case. Use the same values to place the artwork, plot points and labels. When combining views, align the common variable and check that a reader can follow one sample across them. See the [slider-crank](references/examples/slider-crank.svg).
+
 Deliver one view by default. In an A/B review, carry the format and numbering into follow-up rounds. Vary [what the reader can inspect](DESIGN.md#show-the-same-facts-two-ways) while keeping the facts and visual vocabulary consistent. Show the options together at the same width. Keep each source identifiable so the user can select either, both or neither.
 
 Before styling, place the feature that makes the subject recognizable. It might be a real connector, a repeated slice of data or the precise point where paths rejoin. Draw it directly. Use the construction notes for the parts you need.
@@ -35,6 +37,9 @@ Before styling, place the feature that makes the subject recognizable. It might 
 | Work | Guidance and examples |
 | --- | --- |
 | Architecture, networks and pipelines | [Flows and ports](references/diagrams.md#architecture-and-flows), [systems and routing](references/diagrams.md#systems-and-routing) and [cache decision](references/examples/tile-cache.svg) |
+| Circuits, logic and measurement | [Nodes, probes, gates and responses](references/diagrams.md#circuits-and-logic) |
+| Processor timing and memory | [Stage occupancy and cache replacement](references/diagrams.md#processors-and-caches) |
+| Parts, cutaways and motion | [Projection, section planes and travel](references/icons.md#sections-and-motion) |
 | Signals and feedback | [Aligned traces and switching thresholds](references/diagrams.md#signals-and-feedback) |
 | Branches, dependencies and ownership | [Decisions and handoffs](references/diagrams.md#decisions-and-handoffs) |
 | Hierarchies, records, memory and traces | [Structure and timing](references/diagrams.md#structure-and-timing) |
@@ -47,7 +52,7 @@ Before styling, place the feature that makes the subject recognizable. It might 
 1. Block out the content at the intended width and check the narrowest embed. If essential type falls below the project’s minimum (default review trigger of 12 CSS px), review the layout using [the sizing guidance](DESIGN.md#typography). Reserve space for labels, ports, loops and outer margins before routing. Keep the main path obvious at a glance.
 2. Author the requested vector source. Default to standalone SVG using a viewBox, editable text, internal CSS and descriptive groups. Respect source formats and build systems already in use. Keep related art consistent across files.
 3. For standalone diagrams give the title and description separate IDs. Use `role="img"`, `aria-labelledby` for the title and `aria-describedby` for the description. In a README add useful alt text and a relative image path. Include a text equivalent nearby if following the drawing is essential. For inline icons, label the control and hide a redundant glyph from assistive technology.
-4. Run the checks below. Inspect the PNGs beside the relevant reference at the intended scale. Apply the [visual review](DESIGN.md#dos-and-donts) and answer the reader’s question from the drawing alone. Trace every connector and verify labels against the source. Correct and rerender affected views. If small versions fail, simplify or split the view without losing information.
+4. Run the checks below. Inspect the PNGs beside the relevant reference at the intended scale. Apply the [visual review](DESIGN.md#dos-and-donts) and answer the reader’s question from the drawing alone. Trace every connector and verify labels against the source. Check the chosen case in every view, including the inactive path, return stroke or empty slot where applicable. Correct and rerender affected views. If small versions fail, simplify or split the view without losing information.
 5. Return the editable files and requested integration. Keep temporary renders out of the user's repository unless requested. State what was actually checked, any missing visual checks and important assumptions.
 
 ## Check the output

@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="564" viewBox="0 0 360 564" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Slider travel over one crank revolution</title>
+  <desc id="desc">A 20 mm crank and 60 mm connecting rod drive a slider through a 40 mm stroke. Each row aligns the pin and the travel curve at the same angle. Measured from full retraction, travel is 40 mm at 0°, 16.6 mm at 90°, zero at 180°, 16.6 mm at 270° and 40 mm at 360°.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--steel:#d7e1ed}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--steel:#2c3d54}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  <g id="wheel">
+  <circle cx="0" cy="0" r="41" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="-6.8" cy="20.92" r="6.4" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.3"/>
+  <circle cx="-22.0" cy="0.0" r="6.4" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.3"/>
+  <circle cx="-6.8" cy="-20.92" r="6.4" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.3"/>
+  <path d="M0 0H34" fill="none" stroke="var(--blue)" stroke-width="14"/>
+  <circle cx="0" cy="0" r="9" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.9"/>
+  <circle cx="0" cy="0" r="3.6" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g id="guides">
+  <rect x="43" y="19" width="118" height="6" rx="1" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <path d="M49 26l-5 5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M61 26l-5 5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M73 26l-5 5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M85 26l-5 5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M97 26l-5 5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M109 26l-5 5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M121 26l-5 5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M133 26l-5 5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M145 26l-5 5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M157 26l-5 5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <rect x="43" y="-25" width="118" height="6" rx="1" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <path d="M49 -26l-5 -5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M61 -26l-5 -5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M73 -26l-5 -5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M85 -26l-5 -5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M97 -26l-5 -5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M109 -26l-5 -5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M121 -26l-5 -5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M133 -26l-5 -5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M145 -26l-5 -5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M157 -26l-5 -5" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  </g>
+  <g id="shoe">
+  <rect x="-20" y="-16" width="40" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.8"/>
+  <path d="M-15 -11v22" fill="none" stroke="var(--teal)" stroke-width="1.45"/>
+  <path d="M15 -11v22" fill="none" stroke="var(--teal)" stroke-width="1.45"/>
+  </g>
+  <g id="link">
+  <path d="M0 -7L102 -5V5L0 7Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.45"/>
+  <path d="M13 0H90" fill="none" stroke="var(--faint)" stroke-width="2.6"/>
+  </g>
+  <g id="crank-pin">
+  <circle cx="0" cy="0" r="9" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="3.6" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g id="slider-pin">
+  <circle cx="0" cy="0" r="8" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="3.6" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  </g>
+  </defs>
+  <rect x="0" y="0" width="360" height="564" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="dimensions">
+  <text x="62" y="24" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Crank</text>
+  <text x="62" y="44" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">r = 20 mm</text>
+  <text x="179" y="24" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Rod</text>
+  <text x="179" y="44" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">60 mm</text>
+  <text x="298" y="24" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Travel (mm)</text>
+  <text x="264" y="49" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M264 57v6" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  <path d="M264 68V492" fill="none" stroke="var(--faint)" stroke-width="1.1" stroke-dasharray="2 4"/>
+  <text x="298" y="49" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">20</text>
+  <path d="M298 57v6" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  <path d="M298 68V492" fill="none" stroke="var(--faint)" stroke-width="1.1" stroke-dasharray="2 4"/>
+  <text x="332" y="49" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">40</text>
+  <path d="M332 57v6" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  <path d="M332 68V492" fill="none" stroke="var(--faint)" stroke-width="1.1" stroke-dasharray="2 4"/>
+  <path d="M264 58H332" fill="none" stroke="var(--edge)" stroke-width="1.35"/>
+  </g>
+  <g id="stroke-limits">
+  <path d="M154 134v28" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M154 230v28" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M154 326v28" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M154 422v28" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M154 518v24" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M222 134v28" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M222 230v28" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M222 326v28" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M222 422v28" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M222 518v24" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M154 542H222" fill="none" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M154 542l8 -3v6Z" fill="var(--teal)" stroke="none" stroke-width="0"/>
+  <path d="M222 542l-8 -3v6Z" fill="var(--teal)" stroke="none" stroke-width="0"/>
+  <text x="140" y="547" text-anchor="end" font-size="14" font-weight="600" fill="var(--teal)" class="literal">40 mm stroke</text>
+  </g>
+  <g id="angle-0" transform="translate(86 100)">
+  <text x="-52" y="5" text-anchor="end" font-size="14" font-weight="600" fill="var(--blue)" class="literal">0°</text>
+  <use href="#guides" x="0" y="0"/>
+  <use href="#wheel" transform="rotate(0)"/>
+  <path d="M42 0H161" fill="none" stroke="var(--faint)" stroke-width="1.1" stroke-dasharray="4 4"/>
+  <use href="#shoe" x="136" y="0"/>
+  <use href="#link" transform="translate(34 -0) rotate(0.000000)"/>
+  <use href="#crank-pin" x="34" y="-0"/>
+  <use href="#slider-pin" x="136" y="0"/>
+  </g>
+  <g id="angle-90" transform="translate(86 196)">
+  <text x="-52" y="5" text-anchor="end" font-size="14" font-weight="600" fill="var(--blue)" class="literal">90°</text>
+  <use href="#guides" x="0" y="0"/>
+  <use href="#wheel" transform="rotate(-90)"/>
+  <path d="M42 0H161" fill="none" stroke="var(--faint)" stroke-width="1.1" stroke-dasharray="4 4"/>
+  <use href="#shoe" x="96.1665" y="0"/>
+  <use href="#link" transform="translate(0 -34) rotate(19.471225)"/>
+  <use href="#crank-pin" x="0" y="-34"/>
+  <use href="#slider-pin" x="96.1665" y="0"/>
+  </g>
+  <g id="angle-180" transform="translate(86 292)">
+  <text x="-52" y="5" text-anchor="end" font-size="14" font-weight="600" fill="var(--blue)" class="literal">180°</text>
+  <use href="#guides" x="0" y="0"/>
+  <use href="#wheel" transform="rotate(-180)"/>
+  <path d="M42 0H161" fill="none" stroke="var(--faint)" stroke-width="1.1" stroke-dasharray="4 4"/>
+  <use href="#shoe" x="68" y="0"/>
+  <use href="#link" transform="translate(-34 -0) rotate(0.000000)"/>
+  <use href="#crank-pin" x="-34" y="-0"/>
+  <use href="#slider-pin" x="68" y="0"/>
+  </g>
+  <g id="angle-270" transform="translate(86 388)">
+  <text x="-52" y="5" text-anchor="end" font-size="14" font-weight="600" fill="var(--blue)" class="literal">270°</text>
+  <use href="#guides" x="0" y="0"/>
+  <use href="#wheel" transform="rotate(-270)"/>
+  <path d="M42 0H161" fill="none" stroke="var(--faint)" stroke-width="1.1" stroke-dasharray="4 4"/>
+  <use href="#shoe" x="96.1665" y="0"/>
+  <use href="#link" transform="translate(-0 34) rotate(-19.471225)"/>
+  <use href="#crank-pin" x="-0" y="34"/>
+  <use href="#slider-pin" x="96.1665" y="0"/>
+  </g>
+  <g id="angle-360" transform="translate(86 484)">
+  <text x="-52" y="5" text-anchor="end" font-size="14" font-weight="600" fill="var(--blue)" class="literal">360°</text>
+  <use href="#guides" x="0" y="0"/>
+  <use href="#wheel" transform="rotate(-360)"/>
+  <path d="M42 0H161" fill="none" stroke="var(--faint)" stroke-width="1.1" stroke-dasharray="4 4"/>
+  <use href="#shoe" x="136" y="0"/>
+  <use href="#link" transform="translate(34 0) rotate(-0.000000)"/>
+  <use href="#crank-pin" x="34" y="0"/>
+  <use href="#slider-pin" x="136" y="0"/>
+  </g>
+  <g id="travel">
+  <path d="M249 100H332" fill="none" stroke="var(--faint)" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <path d="M249 196H292" fill="none" stroke="var(--faint)" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <path d="M249 292H332" fill="none" stroke="var(--faint)" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <path d="M249 388H292" fill="none" stroke="var(--faint)" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <path d="M249 484H332" fill="none" stroke="var(--faint)" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <path d="M332 100 L331.94 103.2 L331.75 106.4 L331.44 109.6 L331.01 112.8 L330.46 116 L329.79 119.2 L329.01 122.4 L328.12 125.6 L327.12 128.8 L326.02 132 L324.82 135.2 L323.53 138.4 L322.15 141.6 L320.7 144.8 L319.17 148 L317.57 151.2 L315.92 154.4 L314.21 157.6 L312.45 160.8 L310.66 164 L308.83 167.2 L306.98 170.4 L305.12 173.6 L303.25 176.8 L301.37 180 L299.49 183.2 L297.63 186.4 L295.79 189.6 L293.96 192.8 L292.17 196 L290.4 199.2 L288.68 202.4 L286.99 205.6 L285.36 208.8 L283.77 212 L282.23 215.2 L280.75 218.4 L279.33 221.6 L277.96 224.8 L276.66 228 L275.42 231.2 L274.24 234.4 L273.12 237.6 L272.07 240.8 L271.08 244 L270.16 247.2 L269.31 250.4 L268.52 253.6 L267.79 256.8 L267.13 260 L266.53 263.2 L266 266.4 L265.53 269.6 L265.12 272.8 L264.78 276 L264.5 279.2 L264.28 282.4 L264.12 285.6 L264.03 288.8 L264 292 L264.03 295.2 L264.12 298.4 L264.28 301.6 L264.5 304.8 L264.78 308 L265.12 311.2 L265.53 314.4 L266 317.6 L266.53 320.8 L267.13 324 L267.79 327.2 L268.52 330.4 L269.31 333.6 L270.16 336.8 L271.08 340 L272.07 343.2 L273.12 346.4 L274.24 349.6 L275.42 352.8 L276.66 356 L277.96 359.2 L279.33 362.4 L280.75 365.6 L282.23 368.8 L283.77 372 L285.36 375.2 L286.99 378.4 L288.68 381.6 L290.4 384.8 L292.17 388 L293.96 391.2 L295.79 394.4 L297.63 397.6 L299.49 400.8 L301.37 404 L303.25 407.2 L305.12 410.4 L306.98 413.6 L308.83 416.8 L310.66 420 L312.45 423.2 L314.21 426.4 L315.92 429.6 L317.57 432.8 L319.17 436 L320.7 439.2 L322.15 442.4 L323.53 445.6 L324.82 448.8 L326.02 452 L327.12 455.2 L328.12 458.4 L329.01 461.6 L329.79 464.8 L330.46 468 L331.01 471.2 L331.44 474.4 L331.75 477.6 L331.94 480.8 L332 484" fill="none" stroke="var(--teal)" stroke-width="2.5"/>
+  <circle cx="332.0" cy="100.0" r="5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.6"/>
+  <rect x="299" y="184.0" width="48" height="24" rx="1" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="322" y="201.0" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">16.6</text>
+  <circle cx="292.17" cy="196.0" r="5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.6"/>
+  <circle cx="264.0" cy="292.0" r="5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.6"/>
+  <rect x="299" y="376.0" width="48" height="24" rx="1" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="322" y="393.0" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">16.6</text>
+  <circle cx="292.17" cy="388.0" r="5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.6"/>
+  <circle cx="332.0" cy="484.0" r="5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.6"/>
+  </g>
+</svg>
