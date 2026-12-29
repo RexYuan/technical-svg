@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="354" viewBox="0 0 360 354" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Insert 2 into a min-heap · Array swaps</title>
+  <desc id="desc">Append 2 at index 6 of a zero-based min-heap. Swap with 5 at index 2, then with 3 at index 0. The array becomes 2, 7, 3, 10, 9, 8, 5.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="354" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="22" y="29" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Index</text>
+  <text x="45" y="56" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <text x="90" y="56" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <text x="135" y="56" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <text x="180" y="56" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <text x="225" y="56" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <text x="270" y="56" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <text x="315" y="56" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <g id="array-0">
+  <rect x="25" y="71" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="45" y="94" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">3</text>
+  <rect x="70" y="71" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="90" y="94" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">7</text>
+  <rect x="115" y="71" width="40" height="36" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.4"/>
+  <text x="135" y="94" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">5</text>
+  <rect x="160" y="71" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="180" y="94" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">10</text>
+  <rect x="205" y="71" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="225" y="94" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">9</text>
+  <rect x="250" y="71" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="270" y="94" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">8</text>
+  <rect x="295" y="71" width="40" height="36" rx="4" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.4"/>
+  <text x="315" y="94" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">2</text>
+  <path d="M135 110C135 135 315 139 315 169" fill="none" stroke="var(--teal)" stroke-width="1.9" marker-end="url(#tip-teal)"/>
+  <path d="M315 110C315 135 135 139 135 169" fill="none" stroke="var(--paper)" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M315 110C315 135 135 139 135 169" fill="none" stroke="var(--blue)" stroke-width="1.9" marker-end="url(#tip-blue)"/>
+  <text x="65" y="146" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">2 ↔ 5</text>
+  </g>
+  <g id="array-1">
+  <rect x="25" y="174" width="40" height="36" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.4"/>
+  <text x="45" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">3</text>
+  <rect x="70" y="174" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="90" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">7</text>
+  <rect x="115" y="174" width="40" height="36" rx="4" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.4"/>
+  <text x="135" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">2</text>
+  <rect x="160" y="174" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="180" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">10</text>
+  <rect x="205" y="174" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="225" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">9</text>
+  <rect x="250" y="174" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="270" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">8</text>
+  <rect x="295" y="174" width="40" height="36" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.4"/>
+  <text x="315" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">5</text>
+  <path d="M45 213C45 238 135 242 135 272" fill="none" stroke="var(--teal)" stroke-width="1.9" marker-end="url(#tip-teal)"/>
+  <path d="M135 213C135 238 45 242 45 272" fill="none" stroke="var(--paper)" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M135 213C135 238 45 242 45 272" fill="none" stroke="var(--blue)" stroke-width="1.9" marker-end="url(#tip-blue)"/>
+  <text x="233" y="249" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">2 ↔ 3</text>
+  </g>
+  <g id="array-2">
+  <rect x="25" y="277" width="40" height="36" rx="4" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.4"/>
+  <text x="45" y="300" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">2</text>
+  <rect x="70" y="277" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="90" y="300" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">7</text>
+  <rect x="115" y="277" width="40" height="36" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.4"/>
+  <text x="135" y="300" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">3</text>
+  <rect x="160" y="277" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="180" y="300" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">10</text>
+  <rect x="205" y="277" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="225" y="300" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">9</text>
+  <rect x="250" y="277" width="40" height="36" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.4"/>
+  <text x="270" y="300" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">8</text>
+  <rect x="295" y="277" width="40" height="36" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.4"/>
+  <text x="315" y="300" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">5</text>
+  </g>
+  <text x="180" y="339" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Minimum at index 0</text>
+</svg>

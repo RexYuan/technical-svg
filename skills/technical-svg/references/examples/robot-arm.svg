@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="380" viewBox="0 0 360 380" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two elbows, one target · Joint angles</title>
+  <desc id="desc">Two links of 100 mm reach (100, 100) mm. The shoulder and relative elbow angles are 90° and −90°, or 0° and +90°, measured counterclockwise from the positive x direction and the first link respectively.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--steel:#d7e1ed}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--steel:#2c3d54}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="380" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="pose-0">
+  <path d="M51 138V38H151V138Z" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <g transform="translate(51 138) rotate(-90)">
+  <path d="M0 -11L100 -8v16L0 11Z" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <rect x="20" y="-3" width="60" height="6" rx="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.1"/>
+  </g>
+  <g transform="translate(51 38) rotate(0)">
+  <path d="M0 -11L100 -8v16L0 11Z" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <rect x="20" y="-3" width="60" height="6" rx="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.1"/>
+  </g>
+  <circle cx="51" cy="38" r="14" fill="var(--ice)" stroke="var(--blue)" stroke-width="2"/>
+  <circle cx="51" cy="38" r="8" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M48 41l6-6" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <circle cx="151" cy="38" r="11" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+  <path d="M134 38h11m12 0h11M151 21v11m0 12v11" fill="none" stroke="var(--ink)" stroke-width="1.4"/>
+  <circle cx="151" cy="38" r="4" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <g transform="translate(51 138) rotate(0)">
+  <path d="M-13 0L-22 23H22L13 0Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <rect x="-30" y="21" width="60" height="6" rx="2" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="-19" cy="17" r="2" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="19" cy="17" r="2" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="15" fill="var(--soft)" stroke="var(--edge)" stroke-width="2"/>
+  <circle cx="0" cy="0" r="9" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="3" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <text x="198" y="48" text-anchor="start" font-size="16" font-weight="600" fill="var(--blue)">Elbow up</text>
+  <text x="198" y="82" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Shoulder</text>
+  <text x="333" y="82" text-anchor="end" font-size="15" font-weight="600" fill="var(--blue)" class="literal">90°</text>
+  <text x="198" y="112" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Elbow</text>
+  <text x="333" y="112" text-anchor="end" font-size="15" font-weight="600" fill="var(--blue)" class="literal">−90°</text>
+  <text x="265" y="147" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">(100, 100)</text>
+  <path d="M82 137A31 31 0 0 0 52 107" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  </g>
+  <g id="pose-1" transform="translate(0 172)">
+  <path d="M51 138V38H151V138Z" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <g transform="translate(51 138) rotate(0)">
+  <path d="M0 -11L100 -8v16L0 11Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <rect x="20" y="-3" width="60" height="6" rx="3" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.1"/>
+  </g>
+  <g transform="translate(151 138) rotate(-90)">
+  <path d="M0 -11L100 -8v16L0 11Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <rect x="20" y="-3" width="60" height="6" rx="3" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.1"/>
+  </g>
+  <circle cx="151" cy="138" r="14" fill="var(--mint)" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="151" cy="138" r="8" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M148 141l6-6" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="151" cy="38" r="11" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+  <path d="M134 38h11m12 0h11M151 21v11m0 12v11" fill="none" stroke="var(--ink)" stroke-width="1.4"/>
+  <circle cx="151" cy="38" r="4" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <g transform="translate(51 138) rotate(0)">
+  <path d="M-13 0L-22 23H22L13 0Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <rect x="-30" y="21" width="60" height="6" rx="2" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="-19" cy="17" r="2" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="19" cy="17" r="2" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="15" fill="var(--soft)" stroke="var(--edge)" stroke-width="2"/>
+  <circle cx="0" cy="0" r="9" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="3" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <text x="198" y="48" text-anchor="start" font-size="16" font-weight="600" fill="var(--teal)">Elbow down</text>
+  <text x="198" y="82" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Shoulder</text>
+  <text x="333" y="82" text-anchor="end" font-size="15" font-weight="600" fill="var(--teal)" class="literal">0°</text>
+  <text x="198" y="112" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">Elbow</text>
+  <text x="333" y="112" text-anchor="end" font-size="15" font-weight="600" fill="var(--teal)" class="literal">+90°</text>
+  <text x="265" y="147" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">(100, 100)</text>
+  <path d="M184 138A33 33 0 0 0 151 105" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  </g>
+  <text x="180" y="364" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Two 100 mm links · positions in mm</text>
+</svg>

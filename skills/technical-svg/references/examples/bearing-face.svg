@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="372" viewBox="0 0 360 372" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">What rolls between the rings? · Face and cage</title>
+  <desc id="desc">Eight balls sit between the inner and outer rings. The cage spaces the balls around the bore at 45° intervals.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--steel:#d7e1ed}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--steel:#2c3d54}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="372" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="bearing" transform="translate(180 186)">
+  <circle cx="0" cy="0" r="117" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="112" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="94" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="90" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="59" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="56" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="40" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="35" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="75.0" cy="0.0" r="21" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.4"/>
+  <circle cx="75.0" cy="0.0" r="18.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M63.34 0.00a11.65 11.65 0 0 1 11.65 -11.65" fill="none" stroke="var(--blue)" stroke-width="1.65"/>
+  <circle cx="69.29" cy="28.7" r="2.5" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="53.03" cy="53.03" r="21" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.4"/>
+  <circle cx="53.03" cy="53.03" r="18.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M41.38 53.03a11.65 11.65 0 0 1 11.65 -11.65" fill="none" stroke="var(--blue)" stroke-width="1.65"/>
+  <circle cx="28.7" cy="69.29" r="2.5" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="0.0" cy="75.0" r="21" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.4"/>
+  <circle cx="0.0" cy="75.0" r="18.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M-11.65 75.00a11.65 11.65 0 0 1 11.65 -11.65" fill="none" stroke="var(--blue)" stroke-width="1.65"/>
+  <circle cx="-28.7" cy="69.29" r="2.5" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="-53.03" cy="53.03" r="21" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.4"/>
+  <circle cx="-53.03" cy="53.03" r="18.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M-64.69 53.03a11.65 11.65 0 0 1 11.65 -11.65" fill="none" stroke="var(--blue)" stroke-width="1.65"/>
+  <circle cx="-69.29" cy="28.7" r="2.5" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="-75.0" cy="0.0" r="21" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.4"/>
+  <circle cx="-75.0" cy="0.0" r="18.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M-86.66 0.00a11.65 11.65 0 0 1 11.65 -11.65" fill="none" stroke="var(--blue)" stroke-width="1.65"/>
+  <circle cx="-69.29" cy="-28.7" r="2.5" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="-53.03" cy="-53.03" r="21" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.4"/>
+  <circle cx="-53.03" cy="-53.03" r="18.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M-64.69 -53.03a11.65 11.65 0 0 1 11.65 -11.65" fill="none" stroke="var(--blue)" stroke-width="1.65"/>
+  <circle cx="-28.7" cy="-69.29" r="2.5" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="-0.0" cy="-75.0" r="21" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.4"/>
+  <circle cx="-0.0" cy="-75.0" r="18.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M-11.65 -75.00a11.65 11.65 0 0 1 11.65 -11.65" fill="none" stroke="var(--blue)" stroke-width="1.65"/>
+  <circle cx="28.7" cy="-69.29" r="2.5" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="53.03" cy="-53.03" r="21" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.4"/>
+  <circle cx="53.03" cy="-53.03" r="18.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M41.38 -53.03a11.65 11.65 0 0 1 11.65 -11.65" fill="none" stroke="var(--blue)" stroke-width="1.65"/>
+  <circle cx="69.29" cy="-28.7" r="2.5" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="0" y="5" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Bore</text>
+  </g>
+  <path d="M140 88L103 42H22" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+  <text x="22" y="33" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Outer ring</text>
+  <path d="M233 133L281 54H339" fill="none" stroke="var(--blue)" stroke-width="1.4"/>
+  <text x="339" y="44" text-anchor="end" font-size="14" font-weight="600" fill="var(--blue)">8 balls</text>
+  <path d="M111 215L62 322H22" fill="none" stroke="var(--teal)" stroke-width="1.4"/>
+  <text x="22" y="344" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Cage</text>
+  <path d="M226 210L302 250V320H339" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+  <text x="339" y="342" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">Inner ring</text>
+</svg>

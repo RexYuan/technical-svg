@@ -32,22 +32,22 @@ The 38 original SVGs cover 33 scenarios. A plus sign joins files that count toge
 | Technical illustration and icons | 2 | 4 | 2 | tools, download |
 | **Total** | **33** | **100** | **67** | |
 
-## Accepted work · 25–32
+## Accepted work · 25–40
 
-**52 files cover 41 scenarios.** The remaining shortfalls total 59. The picks below add 14 files and eight scenarios. The combined slider-crank replaces both earlier alternatives.
+**67 files cover 49 scenarios.** The remaining shortfalls total 51. The combined slider-crank replaces both earlier alternatives. Only the separate robot poses were selected for scenario 33.
 
 | Discipline | Accepted IDs | Covered | Still needed |
 | --- | --- | ---: | ---: |
 | Software architecture and behavior | — | 8 | 4 |
-| Algorithms and data structures | — | 5 | 5 |
-| Computer architecture | 28A + 28B, 29B | 3 | 7 |
+| Algorithms and data structures | 39A + 39B | 6 | 4 |
+| Computer architecture | 28A + 28B, 29B, 40A + 40B | 4 | 6 |
 | Networking and distributed systems | — | 6 | 4 |
-| Digital electronics | 27A + 27B | 2 | 8 |
-| Electrical engineering | 25A + 25B, 26A + 26B | 2 | 8 |
-| Mechanical engineering | 30C, 31A + 31B | 4 | 6 |
-| Embedded systems and hardware | 32A + 32B | 3 | 5 |
-| Control systems and robotics | — | 1 | 5 |
-| Mathematics and signal processing | — | 1 | 5 |
+| Digital electronics | 27A + 27B, 36A + 36B | 3 | 7 |
+| Electrical engineering | 25A + 25B, 26A + 26B, 35A + 35B | 3 | 7 |
+| Mechanical engineering | 30C, 31A + 31B, 34A + 34B | 5 | 5 |
+| Embedded systems and hardware | 32A + 32B, 37A + 37B | 4 | 4 |
+| Control systems and robotics | 33B | 2 | 4 |
+| Mathematics and signal processing | 38A + 38B | 2 | 4 |
 | Developer workflows | — | 4 | 0 |
 | Technical illustration and icons | — | 2 | 2 |
 
@@ -65,14 +65,24 @@ Start with “Use $technical-svg to draw…” and the subject below. Include th
 | 30 | Slider-crank | A 20 mm crank radius produces 40 mm of slider travel. |
 | 31 | Mounting flange | Six equally spaced holes sit on a 60 mm bolt circle. The central bore is separate. |
 | 32 | Plated through via | Follow the copper from a top trace through the hole wall to a bottom trace. |
+| 33 | Two-link robot arm | Reach (100, 100) mm with two 100 mm links. Show both signed joint solutions separately. |
+| 34 | Radial ball bearing | Align eight balls at 45° intervals with the cage pockets in face and exploded views. |
+| 35 | NPN inverter | Compare cutoff and saturation with a 5 V pull-up. Align the input pulse with the low output. |
+| 36 | Rising-edge D flip-flop | Start Q low. Sample 1, 0, 0, 1. Add a pulse between the second and third rising edges. |
+| 37 | Quadrature encoder | Count every transition in 00 → 10 → 11 → 01 → 00 and reverse the sequence. |
+| 38 | Aliasing | Sample 1 Hz and 5 Hz sine waves at 4 Hz from the same zero phase. Compare their phase advances. |
+| 39 | Min-heap insertion | Append 2 to [3, 7, 5, 10, 9, 8]. Check the swaps at indices 6, 2 and 0. |
+| 40 | Byte order | Store 0x12345678 at 0x100 in both byte orders. Follow each byte to its address. |
 
-## Next review · 33–40
+## Next review · 41–60
 
-Compare a two-link robot arm, radial ball bearing, transistor switch, D flip-flop, quadrature encoder, sampled signals, binary heap and byte order. These drafts do not count until selected.
+Compare amplifier feedback, bridge rectification, binary addition, pulse-width modulation, a movable pulley, network prefix matching, lower-bound search and concurrent requests for the same resource.
+
+Then compare serial framing, an H-bridge, differential steering, a lever, bridge balance, quantization, a moving average, hard links, buddy allocation, round-robin scheduling, retransmission and a vernier scale. Drafts count only after selection.
 
 ## Review and publication
 
-1. Choose eight scenarios at a time from the remaining gaps. Next priorities include transistor switching, sequential logic, bearings, sensor feedback, robot joints and sampled signals. After each review, record accepted IDs and views by discipline. Sum the remaining shortfalls across disciplines, counting any surplus as zero shortfall.
+1. Review 20 scenarios at a time, each with an A and B candidate. Use any extra slots for new relationships even if a discipline has reached its minimum. After each review, record accepted IDs and views by discipline. Sum the remaining shortfalls across disciplines, counting any surplus as zero shortfall.
 2. Give each scenario a stable number and two genuinely different compositions. Keep candidates outside the skill. Check source facts, geometry, labels, both themes and narrow embeds. Present both at equal width.
 3. Accept A, B, both or neither. Save approved views with descriptive filenames, a text equivalent, a reusable prompt and a short lesson. Add a test when a numerical or structural invariant can catch a plausible drawing error.
 4. Put reusable construction lessons in the relevant reference guide. Promote a rule to DESIGN.md or SKILL.md only when it transfers across subjects. Try the rule on an unseen problem.

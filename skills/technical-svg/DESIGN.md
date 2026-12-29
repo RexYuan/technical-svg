@@ -116,11 +116,16 @@ Separate views when they answer different questions or need different geometry. 
 
 - **Measurement or explanation.** A [divider schematic](references/examples/voltage-divider.svg) makes the voltage drops easy to add. A [probe view](references/examples/divider-probes.svg) shows exactly where each lead lands. Preserve the two measured nodes even if their locations change.
 - **Shape or dimension.** A [plan](references/examples/flange-plan.svg) reveals true spacing. An [inclined view](references/examples/flange-oblique.svg) reveals depth. Project all holes with the same transform and keep dimensions in the part’s coordinate system.
-
 - **Operation or location.** The [address lookup](references/examples/address-translation.svg) sends the changing field through a table and lets the unchanged field pass straight through. The [memory maps](references/examples/memory-maps.svg) place a mark at the same fractional depth in two different blocks. Choose the first to explain the calculation and the second to locate the result.
 - **Contact or motion.** The [front view](references/examples/gear-reduction.svg) exposes tooth counts and the point of contact. The [angled view](references/examples/gear-shafts.svg) reveals the shafts and compares turns over one second. Apply one projection to the whole mechanism. Keep labels level and clear of the moving parts.
 
 Cross-check the views with one shared quantity. A byte keeps its offset, a pulse keeps its arrival time and a pair of meshing gears passes the same number of teeth per second. Derive the marks and labels from the same values so changing a parameter updates both.
+
+## Compare causes and results
+
+- **Same result, different geometry.** Repeat the subject at the same scale and orientation when an overlay would hide either silhouette. Keep the origin and target in the same place within each view. In the [robot arm](references/examples/robot-arm.svg), the elbow moves to the opposite corner while the two joint readings stay in aligned columns.
+- **Same readings, different histories.** Put the observations on shared guides. Let the unsampled interval show what the readings leave out. In the [sampling comparison](references/examples/sampling-alias.svg), both sets of dots agree even though the curves differ. Draw a continuous path between measurements only when the source or a stated model supports it.
+- **Same items, different order.** Keep positions fixed and move the values. For [swaps](references/examples/heap-swaps.svg), each row shows the result of one operation. For [byte order](references/examples/byte-routes.svg), only the endpoints represent stored layouts. Separate crossing lines with a small gap and omit intermediate cells unless they represent real states.
 
 ## Colors
 

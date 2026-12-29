@@ -83,3 +83,15 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 
 - Decide what should remain stationary. Keep one [instruction](examples/pipeline-instructions.svg) on a row to inspect latency. Keep one [stage](examples/pipeline-stages.svg) on a row to inspect occupancy. Here three independent instructions take six cycles without stalls. A real stall would change the occupied cells. Leave unused slots visible.
 - For a [direct-mapped cache](examples/cache-replacement.svg), derive the block number by integer division by the line size. The remainder after dividing that block number by the number of lines selects the line. The quotient is the tag. Here the reads at 0x24 and 0x34 both use line 1. Label the cells as byte addresses so readers can distinguish addresses from stored values.
+
+## Sampling and direction
+
+- The [NPN switch](examples/npn-inverter.svg) keeps the same collector node in both bias states. Trace the pull-up path when the transistor is off. In the [timing view](examples/npn-timing.svg), carry the conducting interval through both signals. The high input and low output share an interval. These are idealized levels.
+- Mark exactly which edge captures a signal. The [flip-flop trace](examples/flip-flop-timing.svg) includes a pulse wholly between two rising edges. The [event rows](examples/flip-flop-edges.svg) show why the third sample holds the previous value. Retain repeated samples. Include delays if the specification gives them.
+- Define channel order, direction and counting mode for a [quadrature encoder](examples/encoder-phases.svg). Here A leads B going forward. Check the [state ring](examples/encoder-states.svg) in both directions. Each legal edge changes one bit and contributes one signed count in this example.
+- In the [aliasing example](examples/sampling-alias.svg), compare both signals at every sample time. At four samples per second, the [phase advances](examples/sampling-phase.svg) are 90° and 450° per sample. Show the extra revolution before reducing the angle to its final position.
+
+## Swaps and permutations
+
+- The [heap tree](examples/heap-tree.svg) shows which comparisons lead to the root. The [array](examples/heap-swaps.svg) shows what each swap displaces. With zero-based indices the parent is at `(i - 1) // 2` for i greater than zero. Check each intermediate row and the final heap order.
+- For [byte order](examples/byte-order.svg), use distinct bytes and keep addresses ascending. The [routes](examples/byte-routes.svg) connect equal bytes across two representations of the same word. Check both middle bytes as well as the two ends. The bits inside each byte keep their order.

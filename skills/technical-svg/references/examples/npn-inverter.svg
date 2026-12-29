@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="332" viewBox="0 0 360 332" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">An NPN inverter · Two bias states</title>
+  <desc id="desc">A pull-up resistor connects the output to 5 V. Low input turns the NPN off and the collector rises to 5 V. With sufficient base drive, the transistor saturates and pulls the output near ground.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="332" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="npn-111" transform="translate(111 165)">
+  <path d="M0 -116V-103M0 -37V-27M0 27V50" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <g transform="translate(0 -70) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <path d="M-13 50h26m-21 6h16m-11 6h6" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M-12 -116h24" fill="none" stroke="var(--edge)" stroke-width="1.9"/>
+  <circle cx="-7" cy="0" r="25" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M-16 -14V14" fill="none" stroke="var(--edge)" stroke-width="3.3"/>
+  <path d="M0 -27V-19L-16 -7M-16 7L0 19V27" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M0 19L-11 16L-6 9Z" fill="var(--edge)" stroke="none" stroke-width="0"/>
+  <path d="M-16 0H-36M-78 0H-87" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <g transform="translate(-57 0) scale(.63 .75)">
+  <g transform="translate(0 0) rotate(0)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  </g>
+  <circle cx="-87" cy="0" r="3.6" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M0 -32H38" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="0" cy="-32" r="3.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="38" cy="-32" r="3.5" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.9"/>
+  <text x="0" y="-127" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">+5 V</text>
+  </g>
+  <text x="44" y="150" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Low</text>
+  <text x="146" y="119" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">5 V</text>
+  <rect x="33.0" y="250.0" width="114" height="30" rx="5" fill="var(--soft)" stroke="none" stroke-width="1.5"/>
+  <text x="90" y="270" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">Cutoff</text>
+  <g id="npn-286" transform="translate(286 165)">
+  <path d="M0 -116V-103M0 -37V-27M0 27V50" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <g transform="translate(0 -70) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <path d="M-13 50h26m-21 6h16m-11 6h6" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M-12 -116h24" fill="none" stroke="var(--edge)" stroke-width="1.9"/>
+  <circle cx="-7" cy="0" r="25" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <path d="M-16 -14V14" fill="none" stroke="var(--teal)" stroke-width="3.3"/>
+  <path d="M0 -27V-19L-16 -7M-16 7L0 19V27" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M0 19L-11 16L-6 9Z" fill="var(--teal)" stroke="none" stroke-width="0"/>
+  <path d="M-16 0H-36M-78 0H-87" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <g transform="translate(-57 0) scale(.63 .75)">
+  <g transform="translate(0 0) rotate(0)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  </g>
+  <circle cx="-87" cy="0" r="3.6" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M0 -32H38" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="0" cy="-32" r="3.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="38" cy="-32" r="3.5" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.9"/>
+  <text x="0" y="-127" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">+5 V</text>
+  </g>
+  <text x="219" y="150" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">High</text>
+  <text x="321" y="119" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">≈0 V</text>
+  <path d="M312 163v34" fill="none" stroke="var(--teal)" stroke-width="1.9" marker-end="url(#tip-teal)"/>
+  <rect x="208.0" y="250.0" width="114" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="265" y="270" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">Saturated</text>
+  <path d="M180 28V281" fill="none" stroke="var(--faint)" stroke-width="1.1" stroke-dasharray="3 5"/>
+  <text x="180" y="310" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Input at base · output at collector</text>
+</svg>

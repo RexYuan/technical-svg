@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="382" viewBox="0 0 360 382" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A flip-flop holds its sample · Edge by edge</title>
+  <desc id="desc">Q starts at 0. At the four rising edges the D input is 1, 0, 0 and 1. Q keeps its value between rising edges, ignoring a short high pulse between edges 2 and 3. Propagation delay is omitted.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="382" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="edge-1" transform="translate(0 72)">
+  <path d="M39 16V60" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <circle cx="39" cy="0" r="13" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  <text x="39" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <path d="M79 11h12V-9h15" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M91 10V-12" fill="none" stroke="var(--blue)" stroke-width="1.3" marker-end="url(#tip-blue)"/>
+  <text x="139" y="5" text-anchor="middle" font-size="17" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <rect x="185" y="-16" width="28" height="32" rx="5" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="199" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M221 0h28" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="258" y="-16" width="28" height="32" rx="5" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="272" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  </g>
+  <g id="edge-2" transform="translate(0 148)">
+  <path d="M39 16V60" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <circle cx="39" cy="0" r="13" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  <text x="39" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <path d="M79 11h12V-9h15" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M91 10V-12" fill="none" stroke="var(--blue)" stroke-width="1.3" marker-end="url(#tip-blue)"/>
+  <text x="139" y="5" text-anchor="middle" font-size="17" font-weight="600" fill="var(--blue)" class="literal">0</text>
+  <rect x="185" y="-16" width="28" height="32" rx="5" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="199" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <path d="M221 0h28" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="258" y="-16" width="28" height="32" rx="5" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="272" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  </g>
+  <g id="edge-3" transform="translate(0 224)">
+  <path d="M39 16V60" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <circle cx="39" cy="0" r="13" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  <text x="39" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <path d="M79 11h12V-9h15" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M91 10V-12" fill="none" stroke="var(--blue)" stroke-width="1.3" marker-end="url(#tip-blue)"/>
+  <text x="139" y="5" text-anchor="middle" font-size="17" font-weight="600" fill="var(--blue)" class="literal">0</text>
+  <rect x="185" y="-16" width="28" height="32" rx="5" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="199" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M221 0h28" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="258" y="-16" width="28" height="32" rx="5" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="272" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <text x="319" y="5" text-anchor="middle" font-size="14" font-weight="500" fill="var(--amber)">Hold</text>
+  </g>
+  <g id="edge-4" transform="translate(0 300)">
+  <circle cx="39" cy="0" r="13" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  <text x="39" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <path d="M79 11h12V-9h15" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M91 10V-12" fill="none" stroke="var(--blue)" stroke-width="1.3" marker-end="url(#tip-blue)"/>
+  <text x="139" y="5" text-anchor="middle" font-size="17" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <rect x="185" y="-16" width="28" height="32" rx="5" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <text x="199" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M221 0h28" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="258" y="-16" width="28" height="32" rx="5" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="272" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  </g>
+  <text x="39" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Edge</text>
+  <text x="92" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">CLK</text>
+  <text x="139" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">D</text>
+  <text x="199" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">Old Q</text>
+  <text x="272" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)">New Q</text>
+  <path d="M42 350h20v-20h28v20h20" fill="none" stroke="var(--amber)" stroke-width="2"/>
+  <text x="126" y="339" text-anchor="start" font-size="14" font-weight="500" fill="var(--amber)">Pulse between edges 2 and 3</text>
+  <text x="126" y="360" text-anchor="start" font-size="14" font-weight="500" fill="var(--edge)">No rising edge, so Q stays low.</text>
+</svg>

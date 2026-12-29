@@ -30,6 +30,8 @@ When the layout is open, compare plausible arrangements using one concrete case 
 
 For measured or simulated behavior, choose a **checkable case** before drawing. Identify the reference point, units, inputs and assumptions. Compute a boundary and an interior case. Use the same values to place the artwork, plot points and labels. When combining views, align the common variable and check that a reader can follow one sample across them. See the [slider-crank](references/examples/slider-crank.svg).
 
+When similar outcomes could hide different causes, choose a case that exposes the difference. Two arms can reach the same target with different joint angles. A pulse can occur between readings and leave no trace in the sampled data. Decide what the reader can observe and which details require a second view. [Choose a comparison](DESIGN.md#compare-causes-and-results) before adding more labels.
+
 Deliver one view by default. In an A/B review, carry the format and numbering into follow-up rounds. Vary [what the reader can inspect](DESIGN.md#show-the-same-facts-two-ways) while keeping the facts and visual vocabulary consistent. Show the options together at the same width. Keep each source identifiable so the user can select either, both or neither.
 
 Before styling, place the feature that makes the subject recognizable. It might be a real connector, a repeated slice of data or the precise point where paths rejoin. Draw it directly. Use the construction notes for the parts you need.
@@ -39,10 +41,10 @@ Before styling, place the feature that makes the subject recognizable. It might 
 | Architecture, networks and pipelines | [Flows and ports](references/diagrams.md#architecture-and-flows), [systems and routing](references/diagrams.md#systems-and-routing) and [cache decision](references/examples/tile-cache.svg) |
 | Circuits, logic and measurement | [Nodes, probes, gates and responses](references/diagrams.md#circuits-and-logic) |
 | Processor timing and memory | [Stage occupancy and cache replacement](references/diagrams.md#processors-and-caches) |
-| Parts, cutaways and motion | [Projection, section planes and travel](references/icons.md#sections-and-motion) |
-| Signals and feedback | [Aligned traces and switching thresholds](references/diagrams.md#signals-and-feedback) |
+| Parts, cutaways and motion | [Projection, section planes and travel](references/icons.md#sections-and-motion), [joints and assemblies](references/icons.md#joints-and-assemblies) |
+| Signals and feedback | [Aligned traces and switching thresholds](references/diagrams.md#signals-and-feedback), [sampling and direction](references/diagrams.md#sampling-and-direction) |
 | Branches, dependencies and ownership | [Decisions and handoffs](references/diagrams.md#decisions-and-handoffs) |
-| Hierarchies, records, memory and traces | [Structure and timing](references/diagrams.md#structure-and-timing) |
+| Hierarchies, records, memory and traces | [Structure and timing](references/diagrams.md#structure-and-timing), [swaps and permutations](references/diagrams.md#swaps-and-permutations) |
 | Sequence diagrams | [Event list](references/diagrams.md#sequence-diagrams), [full sequence](references/examples/export.svg) and [compact sequence](references/examples/export-compact.svg) |
 | State machines, numbered walks | [Transitions and loops](references/diagrams.md#finite-state-machines) and [custom project style](references/examples/reservation.svg) |
 | Icons, hardware and mechanisms | [Icon construction](references/icons.md), [physical layout and motion](references/icons.md#hardware-illustrations), [icon family](references/examples/tools.svg), [inline glyph](references/examples/download.svg) and [keypad](references/examples/uwu-layout.svg) |
@@ -52,7 +54,7 @@ Before styling, place the feature that makes the subject recognizable. It might 
 1. Block out the content at the intended width and check the narrowest embed. If essential type falls below the project’s minimum (default review trigger of 12 CSS px), review the layout using [the sizing guidance](DESIGN.md#typography). Reserve space for labels, ports, loops and outer margins before routing. Keep the main path obvious at a glance.
 2. Author the requested vector source. Default to standalone SVG using a viewBox, editable text, internal CSS and descriptive groups. Respect source formats and build systems already in use. Keep related art consistent across files.
 3. For standalone diagrams give the title and description separate IDs. Use `role="img"`, `aria-labelledby` for the title and `aria-describedby` for the description. In a README add useful alt text and a relative image path. Include a text equivalent nearby if following the drawing is essential. For inline icons, label the control and hide a redundant glyph from assistive technology.
-4. Run the checks below. Inspect the PNGs beside the relevant reference at the intended scale. Apply the [visual review](DESIGN.md#dos-and-donts) and answer the reader’s question from the drawing alone. Trace every connector and verify labels against the source. Check the chosen case in every view, including the inactive path, return stroke or empty slot where applicable. Correct and rerender affected views. If small versions fail, simplify or split the view without losing information.
+4. Run the checks below. Inspect the PNGs beside the relevant reference at the intended scale. Apply the [visual review](DESIGN.md#dos-and-donts) and answer the reader’s question from the drawing alone. Trace every connector and verify labels against the source. Check the chosen case in every view, including the inactive path, return stroke or empty slot where applicable. For rearrangements, follow one item end to end, then account for every item at the destination. Correct and rerender affected views. If small versions fail, simplify or split the view without losing information.
 5. Return the editable files and requested integration. Keep temporary renders out of the user's repository unless requested. State what was actually checked, any missing visual checks and important assumptions.
 
 ## Check the output

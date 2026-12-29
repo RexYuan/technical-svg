@@ -118,6 +118,13 @@ The [project tree](skills/technical-svg/references/examples/project-tree.svg) us
   <img src="skills/technical-svg/references/examples/breadth-first-search.svg" width="360" alt="From A, visit B and C first, then D, E and F.">
 </p>
 
+Follow 2 up the [min-heap](skills/technical-svg/references/examples/heap-tree.svg), then check the [array after each swap](skills/technical-svg/references/examples/heap-swaps.svg). The values it passes move down into its old positions.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/heap-tree.svg" width="360" alt="The new value 2 rises from the last leaf past 5 and 3 to the root.">
+  <img src="skills/technical-svg/references/examples/heap-swaps.svg" width="360" alt="The insertion moves from index 6 to 2 to 0. The final array is 2, 7, 3, 10, 9, 8, 5.">
+</p>
+
 The [circular buffer](skills/technical-svg/references/examples/circular-buffer.svg) keeps addresses in order while reads wrap around. The [packet stack](skills/technical-svg/references/examples/packet-headers.svg) holds the payload in place as headers accumulate.
 
 <p align="center">
@@ -147,6 +154,13 @@ Both reads in the [cache](skills/technical-svg/references/examples/cache-replace
   <img src="skills/technical-svg/references/examples/cache-replacement.svg" width="360" alt="In a four-line direct-mapped cache, reading 0x34 after 0x24 replaces tag 2 with tag 3 and leaves addresses 0x34 through 0x37 in line 1.">
 </p>
 
+Read [byte order](skills/technical-svg/references/examples/byte-order.svg) by address or [trace each byte](skills/technical-svg/references/examples/byte-routes.svg) between the two layouts of the same word.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/byte-order.svg" width="360" alt="For 0x12345678, address 0x100 contains 78 in little-endian order and 12 in big-endian order.">
+  <img src="skills/technical-svg/references/examples/byte-routes.svg" width="360" alt="At ascending addresses the hex bytes 12, 34, 56, 78 become 78, 56, 34, 12.">
+</p>
+
 ### Circuits and logic
 
 Find the 2 V tap on the [voltage divider](skills/technical-svg/references/examples/voltage-divider.svg). Follow the [meter leads](skills/technical-svg/references/examples/divider-probes.svg) to the same two nodes on the board.
@@ -170,6 +184,20 @@ Trace the selected input through the [multiplexer](skills/technical-svg/referenc
   <img src="skills/technical-svg/references/examples/mux-gates.svg" width="360" alt="With S high, the inverter disables the A path and the B path drives Y high.">
 </p>
 
+Compare the [NPN switch](skills/technical-svg/references/examples/npn-inverter.svg) in cutoff and saturation. The [timing diagram](skills/technical-svg/references/examples/npn-timing.svg) shows how a high input pulls the collector low.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/npn-inverter.svg" width="360" alt="With the transistor off, the pull-up holds the output at 5 V. In saturation it falls near zero.">
+  <img src="skills/technical-svg/references/examples/npn-timing.svg" width="360" alt="The input pulse coincides with a low output for the duration of conduction.">
+</p>
+
+The [D flip-flop](skills/technical-svg/references/examples/flip-flop-timing.svg) misses a pulse. Check the [four rising edges](skills/technical-svg/references/examples/flip-flop-edges.svg) to see why Q stays low at the third edge.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/flip-flop-timing.svg" width="360" alt="The D pulse falls entirely between rising clock edges two and three.">
+  <img src="skills/technical-svg/references/examples/flip-flop-edges.svg" width="360" alt="Q starts low and takes the values 1, 0, 0, 1 at consecutive rising edges.">
+</p>
+
 ### Signals and timing
 
 Read a bit on each rising edge in the [serial trace](skills/technical-svg/references/examples/serial-timing.svg). In the [request waterfall](skills/technical-svg/references/examples/request-waterfall.svg), use the shared time axis to see which operations overlap.
@@ -186,12 +214,39 @@ The [audio delay](skills/technical-svg/references/examples/parallel-delay.svg) l
   <img src="skills/technical-svg/references/examples/thermostat.svg" width="360" alt="The heater switches on at 19 °C and off at 21 °C. Between thresholds it keeps its prior state.">
 </p>
 
+Read the [encoder channels](skills/technical-svg/references/examples/encoder-phases.svg) in time order, then walk the [state ring](skills/technical-svg/references/examples/encoder-states.svg) forward and backward.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/encoder-phases.svg" width="360" alt="A leads B in forward motion. B leads A in reverse.">
+  <img src="skills/technical-svg/references/examples/encoder-states.svg" width="360" alt="Forward motion visits 00, 10, 11, 01 and 00. Reversing the order subtracts one count per edge.">
+</p>
+
+The [sampled waves](skills/technical-svg/references/examples/sampling-alias.svg) agree at every dot. The [phase comparison](skills/technical-svg/references/examples/sampling-phase.svg) reveals the extra turn between samples.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/sampling-alias.svg" width="360" alt="At four samples per second, 1 Hz and 5 Hz sine waves both yield 0, 1, 0, −1, 0 in one second.">
+  <img src="skills/technical-svg/references/examples/sampling-phase.svg" width="360" alt="The two waves advance 90 and 450 degrees per sample, ending at the same phase.">
+</p>
+
 ### Mechanisms and parts
+
+Compare two poses of a [robot arm](skills/technical-svg/references/examples/robot-arm.svg). Each pair of joint angles brings the tip to the same point.
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/robot-arm.svg" width="360" alt="Two 100 mm links reach (100, 100) mm with shoulder and elbow angles of 90° and −90° or 0° and 90°.">
+</p>
 
 Read the [slider-crank](skills/technical-svg/references/examples/slider-crank.svg) across each row. At 90° and 270° the pin sits 16.6 mm from full retraction, moving in opposite directions.
 
 <p align="center">
   <img src="skills/technical-svg/references/examples/slider-crank.svg" width="360" alt="A 20 mm crank and 60 mm rod give 40 mm of travel at 0°, zero at 180° and 40 mm at 360°. Each pose aligns with the travel curve.">
+</p>
+
+Count the balls in the [bearing](skills/technical-svg/references/examples/bearing-face.svg), then match them to the cage pockets in the [exploded view](skills/technical-svg/references/examples/bearing-exploded.svg).
+
+<p align="center">
+  <img src="skills/technical-svg/references/examples/bearing-face.svg" width="360" alt="Eight balls spaced 45 degrees apart run between an inner and outer ring.">
+  <img src="skills/technical-svg/references/examples/bearing-exploded.svg" width="360" alt="The outer ring, cage, eight balls and inner ring separate along their common axis.">
 </p>
 
 Locate the six holes in the [flange plan](skills/technical-svg/references/examples/flange-plan.svg). Check the central bore and hole pattern in the [oblique view](skills/technical-svg/references/examples/flange-oblique.svg).

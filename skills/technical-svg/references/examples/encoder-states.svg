@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="366" viewBox="0 0 360 366" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Direction from a quadrature encoder · State ring</title>
+  <desc id="desc">For the illustrated wiring, A rises before B in forward motion. The sequence is 00, 10, 11, 01, 00. Reverse motion follows the same states backwards. Each edge advances one count.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--steel:#d7e1ed}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--steel:#2c3d54}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="366" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="state-ring">
+  <g transform="rotate(0 180 158)">
+  <path d="M125 45Q180 11 235 45" fill="none" stroke="var(--blue)" stroke-width="1.9" marker-end="url(#tip-blue)"/>
+  <path d="M235 75Q180 111 125 75" fill="none" stroke="var(--teal)" stroke-width="1.9" marker-end="url(#tip-teal)"/>
+  </g>
+  <g transform="rotate(90 180 158)">
+  <path d="M125 45Q180 11 235 45" fill="none" stroke="var(--blue)" stroke-width="1.9" marker-end="url(#tip-blue)"/>
+  <path d="M235 75Q180 111 125 75" fill="none" stroke="var(--teal)" stroke-width="1.9" marker-end="url(#tip-teal)"/>
+  </g>
+  <g transform="rotate(180 180 158)">
+  <path d="M125 45Q180 11 235 45" fill="none" stroke="var(--blue)" stroke-width="1.9" marker-end="url(#tip-blue)"/>
+  <path d="M235 75Q180 111 125 75" fill="none" stroke="var(--teal)" stroke-width="1.9" marker-end="url(#tip-teal)"/>
+  </g>
+  <g transform="rotate(270 180 158)">
+  <path d="M125 45Q180 11 235 45" fill="none" stroke="var(--blue)" stroke-width="1.9" marker-end="url(#tip-blue)"/>
+  <path d="M235 75Q180 111 125 75" fill="none" stroke="var(--teal)" stroke-width="1.9" marker-end="url(#tip-teal)"/>
+  </g>
+  <circle cx="83" cy="61" r="34" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.6"/>
+  <text x="83" y="67" text-anchor="middle" font-size="18" font-weight="600" fill="var(--ink)" class="literal">00</text>
+  <circle cx="277" cy="61" r="34" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.6"/>
+  <text x="277" y="67" text-anchor="middle" font-size="18" font-weight="600" fill="var(--ink)" class="literal">10</text>
+  <circle cx="277" cy="255" r="34" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.6"/>
+  <text x="277" y="261" text-anchor="middle" font-size="18" font-weight="600" fill="var(--ink)" class="literal">11</text>
+  <circle cx="83" cy="255" r="34" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.6"/>
+  <text x="83" y="261" text-anchor="middle" font-size="18" font-weight="600" fill="var(--ink)" class="literal">01</text>
+  <g transform="rotate(0 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(30 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(60 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(90 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(120 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(150 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(180 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(210 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(240 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(270 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(300 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(330 180 158)">
+  <rect x="176" y="111" width="8" height="16" rx="1" fill="var(--edge)" stroke="none" stroke-width="1.5"/>
+  </g>
+  <circle cx="180" cy="158" r="34" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="180" cy="158" r="17" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="197.68" cy="175.68" r="4" fill="var(--paper)" stroke="none" stroke-width="1.6"/>
+  <circle cx="162.32" cy="175.68" r="4" fill="var(--paper)" stroke="none" stroke-width="1.6"/>
+  <circle cx="162.32" cy="140.32" r="4" fill="var(--paper)" stroke="none" stroke-width="1.6"/>
+  <circle cx="197.68" cy="140.32" r="4" fill="var(--paper)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <text x="180" y="163" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">AB</text>
+  <path d="M40 317h42" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  <text x="95" y="322" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Forward +1</text>
+  <path d="M82 344H40" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <text x="95" y="349" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Reverse −1</text>
+  <text x="331" y="337" text-anchor="end" font-size="14" font-weight="500" fill="var(--edge)">per edge</text>
+</svg>

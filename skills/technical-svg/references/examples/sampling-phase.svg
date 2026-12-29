@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two frequencies, identical samples · Phase advance</title>
+  <desc id="desc">At four samples per second, zero-phase 1 Hz and 5 Hz sine waves both produce 0, 1, 0, −1, 0 over one second. The faster wave turns one extra cycle per sample.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="360" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="phase-0" transform="translate(96 116)">
+  <text x="0" y="-80" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)" class="literal">1 Hz</text>
+  <circle cx="0" cy="0" r="55" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <path d="M-60 0H60M0 -60V60" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M38 0A38 38 0 0 0 0 -38" fill="none" stroke="var(--blue)" stroke-width="2.6" marker-end="url(#tip-blue)"/>
+  <circle cx="38" cy="0" r="3" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <path d="M0 0V-51" fill="none" stroke="var(--blue)" stroke-width="2.1"/>
+  <circle cx="0" cy="-51" r="4" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="0" y="82" text-anchor="middle" font-size="17" font-weight="600" fill="var(--blue)" class="literal">90°</text>
+  <text x="0" y="104" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">¼ turn</text>
+  </g>
+  <g id="phase-1" transform="translate(264 116)">
+  <text x="0" y="-80" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">5 Hz</text>
+  <circle cx="0" cy="0" r="55" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <path d="M-60 0H60M0 -60V60" fill="none" stroke="var(--faint)" stroke-width="1.25"/>
+  <path d="M54 0A54 54 0 1 0 -54 0A54 54 0 0 0 54 0" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M-50 20Q-46 30 -38 39" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+  <path d="M38 0A38 38 0 0 0 0 -38" fill="none" stroke="var(--teal)" stroke-width="2.6" marker-end="url(#tip-teal)"/>
+  <circle cx="38" cy="0" r="3" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <path d="M0 0V-51" fill="none" stroke="var(--teal)" stroke-width="2.1"/>
+  <circle cx="0" cy="-51" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="0" y="82" text-anchor="middle" font-size="17" font-weight="600" fill="var(--teal)" class="literal">450°</text>
+  <text x="0" y="104" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">1¼ turns</text>
+  </g>
+  <text x="180" y="253" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Phase at 0.25 s intervals</text>
+  <circle cx="44" cy="289" r="17" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.6"/>
+  <path d="M44 289L58.0 289.0" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <circle cx="58.0" cy="289.0" r="3.6" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="44" y="333" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">0</text>
+  <circle cx="112" cy="289" r="17" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.6"/>
+  <path d="M112 289L112.0 275.0" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <circle cx="112.0" cy="275.0" r="3.6" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="112" y="333" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">1</text>
+  <circle cx="180" cy="289" r="17" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.6"/>
+  <path d="M180 289L166.0 289.0" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <circle cx="166.0" cy="289.0" r="3.6" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="180" y="333" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">0</text>
+  <circle cx="248" cy="289" r="17" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.6"/>
+  <path d="M248 289L248.0 303.0" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <circle cx="248.0" cy="303.0" r="3.6" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="248" y="333" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">−1</text>
+  <circle cx="316" cy="289" r="17" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.6"/>
+  <path d="M316 289L330.0 289.0" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <circle cx="330.0" cy="289.0" r="3.6" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="316" y="333" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">0</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="381" viewBox="0 0 360 381" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A flip-flop holds its sample · Timing diagram</title>
+  <desc id="desc">Q starts at 0. At the four rising edges the D input is 1, 0, 0 and 1. Q keeps its value between rising edges, ignoring a short high pulse between edges 2 and 3. Propagation delay is omitted.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--amber:#9a4b12;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--amber:#ffc07e;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="381" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g transform="translate(180 56) rotate(0)">
+  <rect x="-36" y="-33" width="72" height="66" rx="5" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.5"/>
+  <path d="M-35 9l11 8-11 8" fill="none" stroke="var(--white)" stroke-width="1.5"/>
+  <text x="-22" y="-7" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">D</text>
+  <text x="22" y="-7" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">Q</text>
+  <path d="M-52 -12H-36" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <path d="M36 -12H52" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <text x="-65" y="-7" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <text x="65" y="-7" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <path d="M-61 26h10V17h15" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  </g>
+  <text x="180" y="114" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Rising-edge D flip-flop</text>
+  <g id="capture">
+  <path d="M106 139V320" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="106" y="343" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <path d="M172 139V320" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="172" y="343" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <path d="M238 139V320" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="238" y="343" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <path d="M304 139V320" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="304" y="343" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <path d="M81 173H106V147H139V173H172V147H205V173H238V147H271V173H304V147H337V173H336" fill="none" stroke="var(--edge)" stroke-width="2.4"/>
+  <path d="M81 238H91V212H150V238H193V212H216V238H273V212H336" fill="none" stroke="var(--blue)" stroke-width="2.4"/>
+  <path d="M81 303H106V277H172V303H304V277H336" fill="none" stroke="var(--teal)" stroke-width="2.4"/>
+  <circle cx="106" cy="212" r="4.3" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <path d="M106 174v-29" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <circle cx="172" cy="238" r="4.3" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <path d="M172 174v-29" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <circle cx="238" cy="238" r="4.3" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <path d="M238 174v-29" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <circle cx="304" cy="212" r="4.3" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <path d="M304 174v-29" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <text x="45" y="165" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">CLK</text>
+  <text x="45" y="230" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">D</text>
+  <text x="45" y="295" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">Q</text>
+  <path d="M193 206v-6h23v6" fill="none" stroke="var(--amber)" stroke-width="1.5"/>
+  <text x="205" y="193" text-anchor="middle" font-size="14" font-weight="500" fill="var(--amber)">Missed</text>
+  </g>
+  <text x="205" y="367" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Q after each rising edge</text>
+</svg>

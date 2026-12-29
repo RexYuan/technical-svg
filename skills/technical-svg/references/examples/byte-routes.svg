@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="365" viewBox="0 0 360 365" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Where does the low byte go? · Byte routes</title>
+  <desc id="desc">Store 0x12345678 at address 0x100. The low byte 78 goes to 0x100 in little-endian order and 0x103 in big-endian order. All byte values are hexadecimal.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="365" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <rect x="115.0" y="16.0" width="130" height="30" rx="5" fill="var(--navy)" stroke="none" stroke-width="1.5"/>
+  <text x="180" y="36" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">0x12345678</text>
+  <text x="180" y="72" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">Big-endian</text>
+  <text x="60" y="100" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0x100</text>
+  <rect x="34" y="109" width="52" height="34" rx="5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.35"/>
+  <text x="60" y="131" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">12</text>
+  <text x="140" y="100" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0x101</text>
+  <rect x="114" y="109" width="52" height="34" rx="5" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.35"/>
+  <text x="140" y="131" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">34</text>
+  <text x="220" y="100" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0x102</text>
+  <rect x="194" y="109" width="52" height="34" rx="5" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.35"/>
+  <text x="220" y="131" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">56</text>
+  <text x="300" y="100" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0x103</text>
+  <rect x="274" y="109" width="52" height="34" rx="5" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.35"/>
+  <text x="300" y="131" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">78</text>
+  <g id="route-0">
+  <path d="M140 144C140 156 60 164 60 176" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M140 144C140 156 60 164 60 176" fill="none" stroke="var(--edge)" stroke-width="2.1"/>
+  <path d="M220 144C220 156 300 164 300 176" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M220 144C220 156 300 164 300 176" fill="none" stroke="var(--edge)" stroke-width="2.1"/>
+  <path d="M60 144C60 156 140 164 140 176" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M60 144C60 156 140 164 140 176" fill="none" stroke="var(--blue)" stroke-width="2.1"/>
+  <path d="M300 144C300 156 220 164 220 176" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M300 144C300 156 220 164 220 176" fill="none" stroke="var(--teal)" stroke-width="2.1"/>
+  </g>
+  <g id="route-1">
+  <path d="M60 176C60 188 60 196 60 208" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M60 176C60 188 60 196 60 208" fill="none" stroke="var(--edge)" stroke-width="2.1"/>
+  <path d="M300 176C300 188 300 196 300 208" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M300 176C300 188 300 196 300 208" fill="none" stroke="var(--edge)" stroke-width="2.1"/>
+  <path d="M140 176C140 188 220 196 220 208" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M140 176C140 188 220 196 220 208" fill="none" stroke="var(--blue)" stroke-width="2.1"/>
+  <path d="M220 176C220 188 140 196 140 208" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M220 176C220 188 140 196 140 208" fill="none" stroke="var(--teal)" stroke-width="2.1"/>
+  </g>
+  <g id="route-2">
+  <path d="M60 208C60 220 140 228 140 240" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M60 208C60 220 140 228 140 240" fill="none" stroke="var(--edge)" stroke-width="2.1"/>
+  <path d="M300 208C300 220 220 228 220 240" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M300 208C300 220 220 228 220 240" fill="none" stroke="var(--edge)" stroke-width="2.1"/>
+  <path d="M140 208C140 220 60 228 60 240" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M140 208C140 220 60 228 60 240" fill="none" stroke="var(--teal)" stroke-width="2.1"/>
+  <path d="M220 208C220 220 300 228 300 240" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M220 208C220 220 300 228 300 240" fill="none" stroke="var(--blue)" stroke-width="2.1"/>
+  </g>
+  <g id="route-3">
+  <path d="M140 240C140 252 220 260 220 272" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M140 240C140 252 220 260 220 272" fill="none" stroke="var(--edge)" stroke-width="2.1"/>
+  <path d="M220 240C220 252 140 260 140 272" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M220 240C220 252 140 260 140 272" fill="none" stroke="var(--edge)" stroke-width="2.1"/>
+  <path d="M60 240C60 252 60 260 60 272" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M60 240C60 252 60 260 60 272" fill="none" stroke="var(--teal)" stroke-width="2.1"/>
+  <path d="M300 240C300 252 300 260 300 272" fill="none" stroke="var(--paper)" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M300 240C300 252 300 260 300 272" fill="none" stroke="var(--blue)" stroke-width="2.1"/>
+  </g>
+  <rect x="34" y="273" width="52" height="34" rx="5" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.35"/>
+  <text x="60" y="295" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">78</text>
+  <text x="60" y="326" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0x100</text>
+  <rect x="114" y="273" width="52" height="34" rx="5" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.35"/>
+  <text x="140" y="295" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">56</text>
+  <text x="140" y="326" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0x101</text>
+  <rect x="194" y="273" width="52" height="34" rx="5" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.35"/>
+  <text x="220" y="295" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">34</text>
+  <text x="220" y="326" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0x102</text>
+  <rect x="274" y="273" width="52" height="34" rx="5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.35"/>
+  <text x="300" y="295" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">12</text>
+  <text x="300" y="326" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0x103</text>
+  <text x="180" y="351" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">Little-endian</text>
+</svg>

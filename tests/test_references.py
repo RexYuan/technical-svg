@@ -77,6 +77,38 @@ class ReferenceTests(unittest.TestCase):
                 self.assertAlmostEqual(float(cursor.get("cy")), baseline - fraction * span)
                 self.assertIn(f"{5 * fraction:.2f} V", [t.text for t in plot.findall("{*}text")])
 
+    def test_sampling_alias(self):
+        waves = ET.parse(REFS / "examples/sampling-alias.svg")
+        phase = ET.parse(REFS / "examples/sampling-phase.svg")
+        dots = waves.findall("{*}g[@id='sampling-grid']/{*}circle")
+        self.assertEqual(len(dots), 10)
+        for i, frequency in enumerate((1, 5)):
+            advance = 360 * frequency // 4
+            labels = phase.findall(f"{{*}}g[@id='phase-{i}']/{{*}}text")
+            self.assertIn(f"{advance}°", [t.text for t in labels])
+            for n, dot in enumerate(dots[5*i:5*i+5]):
+                value = math.sin(math.radians(n * advance))
+                self.assertEqual(float(dot.get("cx")), 48 + 66 * n)
+                self.assertAlmostEqual(float(dot.get("cy")), (92, 218)[i] - 39 * value)
+
+    def test_heap_insertion(self):
+        arrays = ET.parse(REFS / "examples/heap-swaps.svg")
+        tree = ET.parse(REFS / "examples/heap-tree.svg")
+        labels = tree.findall("{*}g[@id='bubble-up']/{*}text")
+        heap = [int(t.text) for t in labels[:7]]
+        self.assertEqual(heap, [3, 7, 5, 10, 9, 8, 2])
+        child = len(heap) - 1
+        for step in range(3):
+            cells = arrays.findall(f"{{*}}g[@id='array-{step}']/{{*}}text")
+            self.assertEqual([int(t.text) for t in cells if t.text.isdigit()], heap)
+            if child:
+                parent = (child - 1) // 2
+                self.assertLess(heap[child], heap[parent])
+                heap[child], heap[parent] = heap[parent], heap[child]
+                child = parent
+        self.assertEqual(heap, [int(t.text) for t in labels[-7:]])
+        self.assertTrue(all(heap[(i-1)//2] <= heap[i] for i in range(1, len(heap))))
+
     def test_sequence_messages(self):
         expected = list(rows("diagrams.md", 4))
         self.assertEqual(len(expected), 8)
