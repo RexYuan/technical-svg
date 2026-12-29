@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="351" viewBox="0 0 360 351" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two paths share the same voltage · Current widths</title>
+  <desc id="desc">An ideal 6 V supply drives parallel resistors of 2 kΩ and 3 kΩ. They draw 3 mA and 2 mA respectively. The current entering and leaving the pair is 5 mA.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-paper" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--paper)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="351" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="flows">
+  <path d="M164.0 50V69C164.0 113 86 99 86 156V194C86 250 164.0 228 164.0 278V296" fill="none" stroke="var(--blue)" stroke-width="48" stroke-linecap="butt"/>
+  <rect x="59.0" y="155" width="54" height="39" rx="4" fill="var(--soft)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="86" y="179" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">2 kΩ</text>
+  <text x="152" y="157" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">3 mA</text>
+  <path d="M86 207v23" fill="none" stroke="var(--paper)" stroke-width="2.8" marker-end="url(#tip-paper)"/>
+  <path d="M204.0 50V69C204.0 113 274 99 274 156V194C274 250 204.0 228 204.0 278V296" fill="none" stroke="var(--teal)" stroke-width="32" stroke-linecap="butt"/>
+  <rect x="255.0" y="155" width="38" height="39" rx="4" fill="var(--soft)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="274" y="179" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">3 kΩ</text>
+  <text x="208" y="157" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">2 mA</text>
+  <path d="M274 207v23" fill="none" stroke="var(--paper)" stroke-width="2.8" marker-end="url(#tip-paper)"/>
+  <text x="180" y="31" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">5 mA</text>
+  <text x="180" y="328" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">5 mA</text>
+  <text x="180" y="190" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">6 V each</text>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="344" viewBox="0 0 360 344" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Same belt speed, half the turns · One turn of the driver</title>
+  <desc id="desc">With no slip, one full turn of the 40 mm pulley and half a turn of the 80 mm pulley each move the belt 40π mm. Equal bars compare the two distances.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--steel:#d7e1ed}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--steel:#2c3d54}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="344" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="rim-distance">
+  <circle cx="80" cy="125" r="33" fill="var(--ice)" stroke="var(--ink)" stroke-width="2"/>
+  <circle cx="80" cy="125" r="27" fill="none" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="98.2" cy="130.91" r="4.784999999999999" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="80.0" cy="144.14" r="4.784999999999999" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="61.8" cy="130.91" r="4.784999999999999" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="68.75" cy="109.52" r="4.784999999999999" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="91.25" cy="109.52" r="4.784999999999999" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="80" cy="125" r="9.24" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="80" cy="125" r="4.62" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M80 102v-12" fill="none" stroke="var(--blue)" stroke-width="3.5"/>
+  <path d="M80.0 82.0A43 43 0 1 1 73.27 82.53" fill="none" stroke="var(--blue)" stroke-width="3" marker-end="url(#tip-blue)"/>
+  <text x="80" y="29" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">40 mm</text>
+  <text x="80" y="226" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Full turn</text>
+  <rect x="58" y="251" width="244" height="15" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <circle cx="250" cy="125" r="66" fill="var(--mint)" stroke="var(--ink)" stroke-width="2"/>
+  <circle cx="250" cy="125" r="60" fill="none" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="286.41" cy="136.83" r="9.569999999999999" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="250.0" cy="163.28" r="9.569999999999999" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="213.59" cy="136.83" r="9.569999999999999" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="227.5" cy="94.03" r="9.569999999999999" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="272.5" cy="94.03" r="9.569999999999999" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="250" cy="125" r="18.48" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="250" cy="125" r="9.24" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M250 69v-12" fill="none" stroke="var(--teal)" stroke-width="3.5"/>
+  <path d="M250.0 49.0A76 76 0 0 1 250.0 201.0" fill="none" stroke="var(--teal)" stroke-width="3" marker-end="url(#tip-teal)"/>
+  <text x="250" y="29" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">80 mm</text>
+  <text x="250" y="226" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Half turn</text>
+  <rect x="58" y="277" width="244" height="15" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <path d="M58 304v6H302v-6" fill="none" stroke="var(--edge)" stroke-width="1.45"/>
+  <text x="180.0" y="329" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Same travel · 40π mm</text>
+  </g>
+</svg>

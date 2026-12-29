@@ -32,11 +32,13 @@ For measured or simulated behavior, choose a **checkable case** before drawing. 
 
 When similar outcomes could hide different causes, choose a case that exposes the difference. Two arms can reach the same target with different joint angles. A pulse can occur between readings and leave no trace in the sampled data. Decide what the reader can observe and which details require a second view. [Choose a comparison](DESIGN.md#compare-causes-and-results) before adding more labels.
 
-Identify the evidence the reader needs. For timing, preserve the intervals. For connectivity, keep the actual paths and switch positions. For a decision, show the alternatives at the point of choice. Try covering the answer label. Can the reader still recover it from the [marks and scale](DESIGN.md#make-the-result-readable)?
+Identify the evidence the reader needs. For timing, preserve the intervals. For connectivity, keep the actual paths and switch positions. For a decision, try marking the choice on the original structure first. Include a plausible rival and the evidence that rules it out. Cover the answer label. Can the reader still recover the result from the [marks and scale](DESIGN.md#make-the-result-readable)?
 
-When the reader has to translate between views, [choose a common landmark](DESIGN.md#keep-track-of-the-same-item). Locate it in each view before adding arrows. Test the place where the mapping is easiest to misread, such as a line boundary, a tie, a mirrored face or a change of direction.
+For a before-and-after comparison, list what changes and what stays put. Lock the unchanged order, viewpoint or port positions before routing the changed links. [Track one item](DESIGN.md#keep-track-of-the-same-item) that could easily be misplaced, such as the middle key in a [tree rotation](references/examples/tree-rotation.svg). Check its neighbors in both views.
 
 Deliver one view by default. In an A/B review, give each view a different question about [the same case](DESIGN.md#show-the-same-facts-two-ways). One can show what happened and the other why. Show options at equal width and let the user select either, both or neither.
+
+When asked to combine candidates, identify the comparison that requires switching between them. Build one layout around the shared variable. Align corresponding marks, remove repeated labels and recheck the result at the target width. For a cycle, include a return sample and verify that the final state matches the start. See the [cam and lift curve](references/examples/eccentric-cam.svg).
 
 Keep scenario IDs across rounds. If neither view works, revisit what the reader has to reconstruct mentally. Try a different arrangement that exposes that step. Give revisions fresh letters and preserve the earlier choices. Treat a single pick as evidence about that example. Look for recurring patterns before making a general rule.
 

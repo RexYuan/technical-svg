@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="373" viewBox="0 0 360 373" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Four times the force, one quarter the stroke · Equal volumes</title>
+  <desc id="desc">Two pistons enclose an ideal incompressible fluid. With areas 1 and 4 cm², a 10 N input balances 40 N at the output. An input stroke of 20 mm pushes the output up 5 mm. Losses, weight and elevation effects are ignored.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="373" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="displacement">
+  <rect x="68" y="89" width="40" height="176" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <path d="M68 133h40" fill="none" stroke="var(--blue)" stroke-width="1.7"/>
+  <path d="M68 177h40" fill="none" stroke="var(--blue)" stroke-width="1.7"/>
+  <path d="M68 221h40" fill="none" stroke="var(--blue)" stroke-width="1.7"/>
+  <text x="88.0" y="293" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">1 cm²</text>
+  <text x="88.0" y="72" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Input</text>
+  <rect x="154" y="221" width="160" height="44" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <path d="M194 221v44" fill="none" stroke="var(--teal)" stroke-width="1.7"/>
+  <path d="M234 221v44" fill="none" stroke="var(--teal)" stroke-width="1.7"/>
+  <path d="M274 221v44" fill="none" stroke="var(--teal)" stroke-width="1.7"/>
+  <text x="234.0" y="293" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">4 cm²</text>
+  <text x="234.0" y="204" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Output</text>
+  <path d="M43 90V265" fill="none" stroke="var(--blue)" stroke-width="2.4" marker-end="url(#tip-blue)"/>
+  <path d="M331 265V221" fill="none" stroke="var(--teal)" stroke-width="2.4" marker-end="url(#tip-teal)"/>
+  <text x="93" y="40" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">20 mm ↓</text>
+  <text x="246" y="176" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">5 mm ↑</text>
+  <text x="180" y="339" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Both displace 2 cm³</text>
+  </g>
+</svg>

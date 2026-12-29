@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="355" viewBox="0 0 360 355" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">An echo returns in 20 nanoseconds · Optical path</title>
+  <desc id="desc">In this ideal time-of-flight example a light pulse travels 0.30 m per ns to a target and back. At 20 ns it has traveled 6 m, so the target is 3 m away.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--navy:#162e46;--white:#ffffff;--steel:#d7e1ed;--metal:#adbed1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--navy:#1e3e62;--white:#ffffff;--steel:#2c3d54;--metal:#4f6580}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="355" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="sensor">
+  <rect x="23" y="86" width="79" height="145" rx="11" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="23" y="82" width="74" height="145" rx="11" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="87" y="98" width="27" height="38" rx="4" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="106" y="101" width="8" height="32" rx="3" fill="var(--blue)" stroke="none" stroke-width="1.5"/>
+  <text x="55" y="122" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)">Tx</text>
+  <path d="M115 117L304 154" fill="none" stroke="var(--blue)" stroke-width="2.3" marker-end="url(#tip-blue)"/>
+  <text x="201" y="104" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">10 ns out</text>
+  <rect x="87" y="173" width="27" height="38" rx="4" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="106" y="176" width="8" height="32" rx="3" fill="var(--teal)" stroke="none" stroke-width="1.5"/>
+  <text x="55" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)">Rx</text>
+  <path d="M304 154L115 192" fill="none" stroke="var(--teal)" stroke-width="2.3" marker-end="url(#tip-teal)"/>
+  <text x="201" y="216" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">10 ns back</text>
+  <path d="M307 72l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 86l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 100l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 114l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 128l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 142l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 156l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 170l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 184l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 198l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 212l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 226l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 240l20 -13" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M307 60V248" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <circle cx="306" cy="154" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="64" y="57" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Sensor</text>
+  <text x="304" y="40" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Target</text>
+  <path d="M114 218V272M307 249V272" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <g transform="translate(114 270) rotate(0.0)">
+  <path d="M0 -5V5M0 0H193.0M193.0 -5V5" fill="none" stroke="var(--blue)" stroke-width="1.4"/>
+  <path d="M0 0l7 -3v6Z" fill="var(--blue)" stroke="none" stroke-width="0"/>
+  <path d="M193.0 0l-7 -3v6Z" fill="var(--blue)" stroke="none" stroke-width="0"/>
+  </g>
+  <text x="210" y="295" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">3 m</text>
+  <text x="180" y="334" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Out and back · 6 m total</text>
+  </g>
+</svg>

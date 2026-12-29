@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="344" viewBox="0 0 360 344" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Same belt speed, half the turns · Tangent belt</title>
+  <desc id="desc">An open belt connects pulleys with pitch diameters 40 and 80 mm. With no slip, two clockwise turns of the small pulley turn the large one clockwise once. Each rim travels 80π mm.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--steel:#d7e1ed}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--steel:#2c3d54}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-ink" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--ink)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="344" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="pulley-pair">
+  <circle cx="76" cy="165" r="36" fill="var(--ice)" stroke="var(--ink)" stroke-width="2"/>
+  <circle cx="76" cy="165" r="30" fill="none" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="95.86" cy="171.45" r="5.22" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="76.0" cy="185.88" r="5.22" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="56.14" cy="171.45" r="5.22" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="63.73" cy="148.11" r="5.22" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="88.27" cy="148.11" r="5.22" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.6"/>
+  <circle cx="76" cy="165" r="10.080000000000002" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="76" cy="165" r="5.040000000000001" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M52.5 145.97A30.24 30.24 0 0 1 98.47 144.77" fill="none" stroke="var(--blue)" stroke-width="2.3" marker-end="url(#tip-blue)"/>
+  <g transform="translate(40 263) rotate(0.0)">
+  <path d="M0 -5V5M0 0H72.0M72.0 -5V5" fill="none" stroke="var(--blue)" stroke-width="1.4"/>
+  <path d="M0 0l7 -3v6Z" fill="var(--blue)" stroke="none" stroke-width="0"/>
+  <path d="M72.0 0l-7 -3v6Z" fill="var(--blue)" stroke="none" stroke-width="0"/>
+  </g>
+  <text x="76" y="289" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">40 mm</text>
+  <path d="M40 173V253M112 173V253" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <circle cx="250" cy="165" r="72" fill="var(--mint)" stroke="var(--ink)" stroke-width="2"/>
+  <circle cx="250" cy="165" r="66" fill="none" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="289.72" cy="177.9" r="10.44" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="250.0" cy="206.76" r="10.44" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="210.28" cy="177.9" r="10.44" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="225.45" cy="131.22" r="10.44" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="274.55" cy="131.22" r="10.44" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="250" cy="165" r="20.160000000000004" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="250" cy="165" r="10.080000000000002" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M203.0 126.94A60.48 60.48 0 0 1 294.95 124.53" fill="none" stroke="var(--teal)" stroke-width="2.3" marker-end="url(#tip-teal)"/>
+  <g transform="translate(178 263) rotate(0.0)">
+  <path d="M0 -5V5M0 0H144.0M144.0 -5V5" fill="none" stroke="var(--teal)" stroke-width="1.4"/>
+  <path d="M0 0l7 -3v6Z" fill="var(--teal)" stroke="none" stroke-width="0"/>
+  <path d="M144.0 0l-7 -3v6Z" fill="var(--teal)" stroke="none" stroke-width="0"/>
+  </g>
+  <text x="250" y="289" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">80 mm</text>
+  <path d="M178 173V253M322 173V253" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M68.55 129.78L235.1 94.56" fill="none" stroke="var(--ink)" stroke-width="4"/>
+  <path d="M68.55 200.22L235.1 235.44" fill="none" stroke="var(--ink)" stroke-width="4"/>
+  <path d="M68.55 200.22A36 36 0 0 1 68.55 129.78" fill="none" stroke="var(--ink)" stroke-width="4"/>
+  <path d="M235.1 94.56A72 72 0 1 1 235.1 235.44" fill="none" stroke="var(--ink)" stroke-width="4"/>
+  <path d="M110 106L173 92" fill="none" stroke="var(--ink)" stroke-width="1.7" marker-end="url(#tip-ink)"/>
+  <path d="M173 238L110 225" fill="none" stroke="var(--ink)" stroke-width="1.7" marker-end="url(#tip-ink)"/>
+  <text x="76" y="48" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">2 turns</text>
+  <text x="250" y="48" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">1 turn</text>
+  <text x="180" y="325" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Open belt · clockwise</text>
+  </g>
+</svg>

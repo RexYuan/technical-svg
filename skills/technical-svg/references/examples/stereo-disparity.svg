@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="372" viewBox="0 0 360 372" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">The closer point shifts twice as far · Matched image points</title>
+  <desc id="desc">In a rectified stereo pair with a 0.10 m baseline and 200 pixel focal length, the left and right points are four 5-pixel intervals apart at 1 m and two intervals apart at 2 m.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="372" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="stereo">
+  <text x="180" y="34" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Near · 1 m</text>
+  <text x="48" y="80" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Left</text>
+  <rect x="88" y="59" width="244" height="32" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M110 91v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M130 91v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M150 91v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M170 91v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M190 91v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M210 91v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M230 91v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M250 91v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M270 91v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M290 91v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M310 91v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <circle cx="250" cy="75" r="6" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <path d="M250 82V147" fill="none" stroke="var(--blue)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="48" y="122" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Right</text>
+  <rect x="88" y="101" width="244" height="32" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M110 133v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M130 133v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M150 133v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M170 133v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M190 133v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M210 133v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M230 133v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M250 133v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M270 133v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M290 133v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M310 133v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <circle cx="170" cy="117" r="6" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <path d="M170 124V147" fill="none" stroke="var(--blue)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <g transform="translate(170 149) rotate(0.0)">
+  <path d="M0 -5V5M0 0H80.0M80.0 -5V5" fill="none" stroke="var(--blue)" stroke-width="1.4"/>
+  <path d="M0 0l7 -3v6Z" fill="var(--blue)" stroke="none" stroke-width="0"/>
+  <path d="M80.0 0l-7 -3v6Z" fill="var(--blue)" stroke="none" stroke-width="0"/>
+  </g>
+  <text x="210" y="172" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">20 px</text>
+  <text x="180" y="196" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Far · 2 m</text>
+  <text x="48" y="242" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Left</text>
+  <rect x="88" y="221" width="244" height="32" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M110 253v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M130 253v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M150 253v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M170 253v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M190 253v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M210 253v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M230 253v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M250 253v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M270 253v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M290 253v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M310 253v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <circle cx="230" cy="237" r="6" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <path d="M230 244V309" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="48" y="284" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Right</text>
+  <rect x="88" y="263" width="244" height="32" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M110 295v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M130 295v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M150 295v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M170 295v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M190 295v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M210 295v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M230 295v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M250 295v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M270 295v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M290 295v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M310 295v-5" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <circle cx="190" cy="279" r="6" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <path d="M190 286V309" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <g transform="translate(190 311) rotate(0.0)">
+  <path d="M0 -5V5M0 0H40.0M40.0 -5V5" fill="none" stroke="var(--teal)" stroke-width="1.4"/>
+  <path d="M0 0l7 -3v6Z" fill="var(--teal)" stroke="none" stroke-width="0"/>
+  <path d="M40.0 0l-7 -3v6Z" fill="var(--teal)" stroke="none" stroke-width="0"/>
+  </g>
+  <text x="210" y="334" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">10 px</text>
+  <text x="180" y="359" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Each tick spans 5 pixels</text>
+  </g>
+</svg>

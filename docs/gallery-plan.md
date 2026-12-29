@@ -1,6 +1,6 @@
 # Engineering gallery plan
 
-Grow the [gallery](../GALLERY.md) to **at least 100 distinct engineering scenarios**. Each discipline has its own minimum. Extra scenarios in one discipline cannot fill a gap in another. There is no upper limit on scenarios or SVG files.
+**All 12 disciplines meet their minimums.** The [gallery](../GALLERY.md) covers 111 distinct engineering scenarios in 173 SVG files. The target is at least 100 scenarios. Extra scenarios in one discipline cannot fill a gap in another. There is no upper limit on scenarios or SVG files.
 
 ## Keep the existing work
 
@@ -8,7 +8,7 @@ Keep all 38 original SVGs in place with stable links. Open the gallery with the 
 
 ## Counting coverage
 
-- Assign each scenario to one primary discipline. A alone, B alone or both together earn one count. Neither earns zero. A later revision or extra view keeps the same scenario ID.
+- Assign each scenario to one primary discipline. A alone, B alone or both together earn one count. If neither view is accepted, leave the scenario out of the totals. A later revision or extra view keeps the same scenario ID.
 - Group earlier variants by the task they explain. The full and compact exports cover the same eight messages. The four uwu-display drawings cover different tasks — tracing connections, locating keys, predicting a state and checking an ordered test run.
 - Keep every approved view that helps readers. Track SVG file totals separately for packaging. Theme variants and preview images add no coverage.
 
@@ -32,26 +32,27 @@ The 38 original SVGs cover 33 scenarios. A plus sign joins files that count toge
 | Technical illustration and icons | 2 | 4 | 2 | tools, download |
 | **Total** | **33** | **100** | **67** | |
 
-## Accepted work · 25–80 and standalone examples
+## Accepted work · 25–100 and standalone examples
 
-**138 files cover 90 scenarios.** The remaining shortfalls total 10. The LED matrix and audio loop each count once under their file stems, outside the numbered reviews.
+The original 33 scenarios, 76 numbered scenarios and two standalone examples bring the total to **111**. The LED matrix and audio loop each count once under their file stems. The revised tree (66C) and combined mechanisms (30C and 93C) each replace their earlier candidates.
 
-The combined slider-crank replaces both earlier alternatives. Only the separate robot poses were selected for scenario 33.
+Covered totals include the starting inventory. A plus sign joins views of one scenario. The gallery groups drawings by what readers want to see, so its topic pages can span disciplines.
 
-| Discipline | Accepted IDs | Covered | Still needed |
-| --- | --- | ---: | ---: |
-| Software architecture and behavior | 48A + 48B, 56A + 56B, 64A + 64B | 11 | 1 |
-| Algorithms and data structures | 39A + 39B, 47A + 47B, 65A + 65B | 8 | 2 |
-| Computer architecture | 28A + 28B, 29B, 40A + 40B, 57A + 57B, 58A + 58B, 61B, 62A + 62B, 63A + 63B | 9 | 1 |
-| Networking and distributed systems | 46A + 46B, 59A + 59B, 67A + 67B | 9 | 1 |
-| Digital electronics | 27A + 27B, 36A + 36B, 43A + 43B, 44A, 68A + 68B, 69A + 69B, 70A + 70B | 8 | 2 |
-| Electrical engineering | 25A + 25B, 26A + 26B, 35A + 35B, 41B, 42B, 50A, 53A + 53B, 71A + 71B, 72A + 72B | 9 | 1 |
-| Mechanical engineering | 30C, 31A + 31B, 34A + 34B, 45A + 45B, 52A + 52B, 60A + 60B, 73A + 73B, 74A + 74B | 10 | 0 |
-| Embedded systems and hardware | 32A + 32B, 37A + 37B, 49A, 75A + 75B, 76A + 76B, `led-matrix` | 8 | 0 |
-| Control systems and robotics | 33B, 51A + 51B, 77A + 77B, 78A | 5 | 1 |
-| Mathematics and signal processing | 38A + 38B, 54A + 54B, 55A + 55B, 79B, `loop-selection` | 6 | 0 |
-| Developer workflows | — | 4 | 0 |
-| Technical illustration and icons | 80A | 3 | 1 |
+| Discipline | Accepted IDs | Covered | Minimum | Still needed |
+| --- | --- | ---: | ---: | ---: |
+| Software architecture and behavior | 48A + 48B, 56A + 56B, 64A + 64B, 81A + 81B | 12 | 12 | 0 |
+| Algorithms and data structures | 39A + 39B, 47A + 47B, 65A + 65B, 66C, 82A, 83A | 11 | 10 | 0 |
+| Computer architecture | 28A + 28B, 29B, 40A + 40B, 57A + 57B, 58A + 58B, 61B, 62A + 62B, 63A + 63B, 84A, 99A + 99B | 11 | 10 | 0 |
+| Networking and distributed systems | 46A + 46B, 59A + 59B, 67A + 67B, 85A | 10 | 10 | 0 |
+| Digital electronics | 27A + 27B, 36A + 36B, 43A + 43B, 44A, 68A + 68B, 69A + 69B, 70A + 70B, 86A, 87A + 87B | 10 | 10 | 0 |
+| Electrical engineering | 25A + 25B, 26A + 26B, 35A + 35B, 41B, 42B, 50A, 53A + 53B, 71A + 71B, 72A + 72B, 88A + 88B | 10 | 10 | 0 |
+| Mechanical engineering | 30C, 31A + 31B, 34A + 34B, 45A + 45B, 52A + 52B, 60A + 60B, 73A + 73B, 74A + 74B, 91A + 91B, 92A + 92B, 93C, 94A + 94B, 97A + 97B, 98A + 98B | 16 | 10 | 0 |
+| Embedded systems and hardware | 32A + 32B, 37A + 37B, 49A, 75A + 75B, 76A + 76B, 95A + 95B, 100A + 100B, `led-matrix` | 10 | 8 | 0 |
+| Control systems and robotics | 33B, 51A + 51B, 77A + 77B, 78A, 89A + 89B, 96A + 96B | 7 | 6 | 0 |
+| Mathematics and signal processing | 38A + 38B, 54A + 54B, 55A + 55B, 79B, `loop-selection` | 6 | 6 | 0 |
+| Developer workflows | — | 4 | 4 | 0 |
+| Technical illustration and icons | 80A, 90A + 90B | 4 | 4 | 0 |
+| **Total** | | **111** | **100** | **0** |
 
 ### Reusable prompts and checks
 
@@ -100,6 +101,7 @@ Start with “Use $technical-svg to draw…” and the subject below. Include th
 | 63 | Cache lines | A four-byte load starts at byte address 6 in memory with 8-byte cache lines. Bytes 6 and 7 belong to line 0, bytes 8 and 9 to line 1. The example shows byte coverage. |
 | 64 | Deadlock | Thread A holds X and waits for Y. Thread B holds Y and waits for X. Locks are exclusive, and neither thread releases its lock until it acquires both. |
 | 65 | Stable merge | Merge sorted runs [1, 4a, 7] and [2, 4b, 6]. Keys 4a and 4b compare equal. Taking the left run first on ties preserves the original order. |
+| 66 | Binary search tree rotation | A binary search tree with root 30 has children 20 and 40. Node 20 has children 10 and 25. After a right rotation 20 becomes root, 30 becomes its right child and 25 is now the left child of 30. The sorted order stays fixed. |
 | 67 | Rate limiting | A bucket holds three tokens and starts full. At time zero four packets arrive in order. Each accepted packet spends one token. Packet 4 is dropped. One token arrives at 1 s before packet 5, which passes. |
 | 68 | SR latch | An ideal active-high NOR latch starts reset. Set S is high from 1 to 2, then reset R from 4 to 5. Q stays high between the pulses. S and R never overlap. |
 | 69 | Karnaugh map | Rows AB and columns CD follow Gray order. Only minterms 0, 2, 8 and 10 are true. Wrapping both axes groups the four corners. A and C vary while B and D stay zero. |
@@ -114,27 +116,28 @@ Start with “Use $technical-svg to draw…” and the subject below. Include th
 | 78 | Robot coordinates | On a square grid the robot is at (4, 2) facing north. Its local axes are forward and left. A point two units forward and one left is at (3, 4) in world coordinates, with east positive x and north positive y. |
 | 79 | Discrete convolution | Full discrete convolution of [1, 2, 1] with [1, 1, 1] gives [1, 3, 4, 3, 1]. Indices start at zero and values beyond each sequence are zero. |
 | 80 | Keyed connectors | Illustrative circular connector with a key at the top. Viewed into each mating face, pins 1 and 2 swap left and right between plug and socket. Pin 3 remains on the centerline. Looking at the socket from the rear reverses its face view. |
+| 81 | Undo history | A drawing contains a square, then a circle, then a line. Undo removes the line and makes it available to redo. Redo restores the same line. No edit occurs in between. |
+| 82 | Shortest path | Undirected edges S–A, S–B, A–B, A–T and B–T cost 5, 2, 1, 2 and 6. Route S–B–A–T costs 5, beating both two-hop routes at 7 and 8. |
+| 83 | Union by size | A, B and C form a set rooted at A. D and E form a smaller set rooted at D. Union by size makes D a child of A. E still points to D. The combined size is five. |
+| 84 | Memory banks | Word address modulo four selects the bank. Each bank serves one word per cycle. Requests 0, 1, 2, 3 take one cycle. Requests 0, 4, 8, 12 all use bank 0 and take four cycles. |
+| 85 | Redundant links | Three switches form a triangle. Initially AB and AC forward traffic and BC is blocked. After AC fails and the network converges, BC forwards traffic and the path from A to C runs via B. |
+| 86 | Priority encoder | A four-input priority encoder selects the highest numbered active input. D3 through D0 read 0110. D2 wins over D1, so the two-bit output is 10 and valid is high. |
+| 87 | Binary counter | A three-bit up counter starts at zero. On every rising edge it adds one modulo eight. After 111 the next state is 000. The timing diagram ignores propagation delay. |
+| 88 | Current divider | An ideal 6 V supply drives parallel resistors of 2 kΩ and 3 kΩ. They draw 3 mA and 2 mA respectively. The current entering and leaving the pair is 5 mA. |
+| 89 | Range sensing | In this ideal time-of-flight example a light pulse travels 0.30 m per ns to a target and back. At 20 ns it has traveled 6 m, so the target is 3 m away. |
+| 90 | Camera controls | Illustrative camera controls use a framed dot for focus, a split circle for exposure compensation and a segmented aperture for iris. The same glyphs appear on three rear buttons. |
+| 91 | Open belt drive | An open belt connects pulleys with pitch diameters 40 and 80 mm. With no slip, two clockwise turns of the small pulley turn the large one clockwise once. Each rim travels 80π mm. Over one small-pulley turn the large pulley makes half a turn and the belt travels 40π mm. |
+| 92 | Counterbore | A 10 mm thick block has a centered 6 mm through hole. The upper 4 mm is bored to 12 mm diameter, leaving a flat annular shoulder and 6 mm of material below. Dimensions in mm. |
+| 93 | Eccentric cam | A circular cam turns about a shaft 5 mm from its center. A flat follower stays in contact. Starting at minimum lift, the readings at 0°, 90°, 180°, 270° and 360° are 0, 5, 10, 5 and 0 mm. The two 5 mm readings occur on opposite strokes. |
+| 94 | Heat sink | Six parallel fins are 2 mm thick with 4 mm clear gaps. With no margins the fin pack spans 32 mm. Air can travel along five internal channels. |
+| 95 | Board header | A two-row board header has ten pins. Viewed from the component side the odd row runs 1 to 9 from left to right. Flip about a vertical axis to inspect the solder side. Pin 7 is second from the left in that view. |
+| 96 | Stereo depth | In a rectified stereo pair the cameras are 0.10 m apart with a focal length of 200 pixels. A point straight ahead at 1 m has 20 px disparity. At 2 m it has 10 px. The drawing exaggerates the baseline. |
+| 97 | Hydraulic lift | Two pistons enclose an ideal incompressible fluid. With areas 1 and 4 cm², a 10 N input balances 40 N at the output. An input stroke of 20 mm pushes the output up 5 mm. Losses, weight and elevation effects are ignored. Pressure is 10 N/cm² and each piston displaces 2 cm³. |
+| 98 | Parallel springs | A guided plate stretches two parallel linear springs by 4 mm each. At stiffnesses of 2 and 3 N/mm the springs carry 8 and 12 N, sharing the 20 N load. Both begin unstretched. |
+| 99 | Disk striping | A zero-based stripe distributes equal chunks in order over three disks without parity. Chunk 7 lands on disk 1 in stripe 2. The disk is the remainder of division by three, the stripe the integer quotient. |
+| 100 | Patch panel | Three sources feed three inputs. The microphone goes to input 2, the keyboard to 3, and the guitar to 1. The blue and teal leads stay separate from the amber lead at the crossings. |
 | [led-matrix](../skills/technical-svg/references/examples/led-matrix.svg) | LED matrix addressing | Select R2 and C3 on a 4 × 4 display. Only their intersection lights up. Check all 15 other LEDs. |
 | [loop-selection](../skills/technical-svg/references/examples/loop-selection.svg) | Audio selection and playback | Keep all eight source beats intact. Repeat beats 3 and 4 three times at their original spacing. |
-
-## Next review · 66 and 81–100
-
-Neither original view of the tree rotation (66) was selected. Review 66C and 66D under the same ID. It remains outside the totals until approved.
-
-Scenarios 81–90 address all ten remaining gaps even if 66 needs another revision.
-
-| Discipline | Candidates |
-| --- | --- |
-| Software architecture and behavior | 81 Undo and redo |
-| Algorithms and data structures | 82 Shortest path, 83 Union by size |
-| Computer architecture | 84 Interleaved memory banks |
-| Networking and distributed systems | 85 Redundant links |
-| Digital electronics | 86 Priority encoder, 87 Binary counter |
-| Electrical engineering | 88 Parallel current paths |
-| Control systems and robotics | 89 Range sensing |
-| Technical illustration and icons | 90 Camera controls |
-
-Scenarios 91–100 broaden the collection with a belt drive, a counterbore, an eccentric cam, a heat sink, a board header, stereo vision, hydraulic pistons, parallel springs, disk striping and a patch panel. Keep all drafts outside the counts until selected.
 
 ## Review and publication
 
@@ -142,4 +145,4 @@ Scenarios 91–100 broaden the collection with a belt drive, a counterbore, an e
 2. Give each scenario a stable number and two genuinely different compositions. Keep candidates outside the skill. Check source facts, geometry, labels, both themes and narrow embeds. Present both at equal width.
 3. Accept A, B, both or neither. Save approved views with descriptive filenames, a text equivalent, a reusable prompt and a short lesson. Add a test when a numerical or structural invariant can catch a plausible drawing error.
 4. Put reusable construction lessons in the relevant reference guide. Promote a rule to DESIGN.md or SKILL.md only when it transfers across subjects. Try the rule on an unseen problem.
-5. As the collection grows, feature six to eight drawings in the README. Turn the gallery into a visual index linking to discipline pages. Keep existing links working, verify every image and update gallery tests and the plugin listing before release.
+5. Keep the README showcase curated and the gallery index linked to topic pages. Keep existing links working, verify every image and update gallery tests and the plugin listing before release.

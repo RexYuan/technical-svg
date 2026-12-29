@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="436" viewBox="0 0 360 436" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Rotate right at 30. Where does 25 go? · Follow the middle key</title>
+  <desc id="desc">A binary search tree with root 30 has children 20 and 40. Node 20 has children 10 and 25. After a right rotation 20 becomes root, 30 becomes its right child and 25 is now the left child of 30. The sorted order stays fixed.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="436" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="fixed-key-columns">
+  <rect x="156" y="25" width="48" height="385" rx="19" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <path d="M99.83 119.66L62.17 153.34" fill="none" stroke="var(--edge)" stroke-width="1.8" marker-end="url(#tip-edge)"/>
+  <path d="M260.17 60.66L297.83 94.34" fill="none" stroke="var(--edge)" stroke-width="1.8" marker-end="url(#tip-edge)"/>
+  <path d="M228.65 55.75L131.35 99.25" fill="none" stroke="var(--blue)" stroke-width="1.8" marker-end="url(#tip-blue)"/>
+  <path d="M128.17 119.66L165.83 153.34" fill="none" stroke="var(--teal)" stroke-width="2.8" marker-end="url(#tip-teal)"/>
+  <circle cx="48" cy="166" r="19" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.9"/>
+  <text x="48" y="171" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">10</text>
+  <circle cx="114" cy="107" r="19" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.9"/>
+  <text x="114" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">20</text>
+  <circle cx="180" cy="166" r="19" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.9"/>
+  <text x="180" y="171" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">25</text>
+  <circle cx="246" cy="48" r="19" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.9"/>
+  <text x="246" y="53" text-anchor="middle" font-size="16" font-weight="600" fill="var(--white)" class="literal">30</text>
+  <circle cx="312" cy="107" r="19" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.9"/>
+  <text x="312" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">40</text>
+  <text x="49" y="53" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Before</text>
+  <text x="261" y="171" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">Right of 20</text>
+  <path d="M99.83 281.66L62.17 315.34" fill="none" stroke="var(--edge)" stroke-width="1.8" marker-end="url(#tip-edge)"/>
+  <path d="M260.17 340.66L297.83 374.34" fill="none" stroke="var(--edge)" stroke-width="1.8" marker-end="url(#tip-edge)"/>
+  <path d="M131.35 276.75L228.65 320.25" fill="none" stroke="var(--blue)" stroke-width="1.8" marker-end="url(#tip-blue)"/>
+  <path d="M231.83 340.66L194.17 374.34" fill="none" stroke="var(--teal)" stroke-width="2.8" marker-end="url(#tip-teal)"/>
+  <circle cx="48" cy="328" r="19" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.9"/>
+  <text x="48" y="333" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">10</text>
+  <circle cx="114" cy="269" r="19" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.9"/>
+  <text x="114" y="274" text-anchor="middle" font-size="16" font-weight="600" fill="var(--white)" class="literal">20</text>
+  <circle cx="180" cy="387" r="19" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.9"/>
+  <text x="180" y="392" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">25</text>
+  <circle cx="246" cy="328" r="19" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.9"/>
+  <text x="246" y="333" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">30</text>
+  <circle cx="312" cy="387" r="19" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.9"/>
+  <text x="312" y="392" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">40</text>
+  <text x="302" y="274" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">After</text>
+  <text x="95" y="392" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">Left of 30</text>
+  <path d="M20 216H134M226 216H340" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  <path d="M163 205a22 22 0 0 1 36 22" fill="none" stroke="var(--teal)" stroke-width="2.5" marker-end="url(#tip-teal)"/>
+  </g>
+</svg>

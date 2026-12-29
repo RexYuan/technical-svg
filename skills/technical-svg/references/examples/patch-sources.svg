@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="370" viewBox="0 0 360 370" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Trace three cables through a crossover · Signal sources</title>
+  <desc id="desc">Each source has its own row. The microphone feeds input 2, the keyboard feeds input 3 and the guitar feeds input 1.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--amber:#9a4b12;--sand:#fff2dc;--navy:#162e46;--steel:#d7e1ed;--metal:#adbed1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--amber:#ffc07e;--sand:#412b19;--navy:#1e3e62;--steel:#2c3d54;--metal:#4f6580}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="370" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="studio">
+  <text x="63" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Sources</text>
+  <text x="293" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Inputs</text>
+  <g transform="translate(61 92) rotate(0)">
+  <rect x="-12" y="-25" width="24" height="35" rx="12" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <path d="M-6 -15h12" fill="none" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M-6 -9h12" fill="none" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M-6 -3h12" fill="none" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M-18 -4v4a18 18 0 0 0 36 0v-4M0 18v10M-11 28h22" fill="none" stroke="var(--ink)" stroke-width="2.3"/>
+  </g>
+  <text x="61" y="143" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Mic</text>
+  <path d="M102 92H133" fill="none" stroke="var(--blue)" stroke-width="2.5"/>
+  <rect x="227" y="60" width="102" height="64" rx="8" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="302" y="97" text-anchor="middle" font-size="19" font-weight="600" fill="var(--blue)" class="literal">2</text>
+  <path d="M142 92C170 132 228 132 255 92" fill="none" stroke="var(--blue)" stroke-width="4"/>
+  <circle cx="142" cy="92" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="142" cy="92" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="142" cy="92" r="8" fill="var(--blue)" stroke="var(--ink)" stroke-width="1.8"/>
+  <circle cx="255" cy="92" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="255" cy="92" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="255" cy="92" r="8" fill="var(--blue)" stroke="var(--ink)" stroke-width="1.8"/>
+  <g transform="translate(61 199) rotate(0)">
+  <rect x="-32" y="-21" width="64" height="42" rx="4" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.5"/>
+  <path d="M-22.857142857142858 -21V21" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
+  <rect x="-25.857142857142858" y="-21" width="6" height="25" rx="1" fill="var(--navy)" stroke="var(--ink)" stroke-width="1.5"/>
+  <path d="M-13.714285714285715 -21V21" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
+  <rect x="-16.714285714285715" y="-21" width="6" height="25" rx="1" fill="var(--navy)" stroke="var(--ink)" stroke-width="1.5"/>
+  <path d="M-4.571428571428573 -21V21" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
+  <path d="M4.571428571428569 -21V21" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
+  <rect x="1.5714285714285694" y="-21" width="6" height="25" rx="1" fill="var(--navy)" stroke="var(--ink)" stroke-width="1.5"/>
+  <path d="M13.714285714285708 -21V21" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
+  <rect x="10.714285714285708" y="-21" width="6" height="25" rx="1" fill="var(--navy)" stroke="var(--ink)" stroke-width="1.5"/>
+  <path d="M22.857142857142854 -21V21" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
+  <rect x="19.857142857142854" y="-21" width="6" height="25" rx="1" fill="var(--navy)" stroke="var(--ink)" stroke-width="1.5"/>
+  </g>
+  <text x="61" y="250" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Keys</text>
+  <path d="M102 199H133" fill="none" stroke="var(--teal)" stroke-width="2.5"/>
+  <rect x="227" y="167" width="102" height="64" rx="8" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="302" y="204" text-anchor="middle" font-size="19" font-weight="600" fill="var(--teal)" class="literal">3</text>
+  <path d="M142 199C170 239 228 239 255 199" fill="none" stroke="var(--teal)" stroke-width="4"/>
+  <circle cx="142" cy="199" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="142" cy="199" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="142" cy="199" r="8" fill="var(--teal)" stroke="var(--ink)" stroke-width="1.8"/>
+  <circle cx="255" cy="199" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="255" cy="199" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="255" cy="199" r="8" fill="var(--teal)" stroke="var(--ink)" stroke-width="1.8"/>
+  <g transform="translate(61 306) rotate(0)">
+  <g transform="translate(0 0) rotate(34)">
+  <path d="M-4 -5Q-24 -8 -16 6Q-13 10 -19 16C-31 45 31 45 19 16Q13 10 16 6Q24 -8 4 -5Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="2"/>
+  <circle cx="0" cy="10" r="6" fill="var(--navy)" stroke="none" stroke-width="1.6"/>
+  <rect x="-3" y="-31" width="6" height="34" rx="1" fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5"/>
+  <rect x="-6" y="-44" width="12" height="15" rx="3" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M-8 23H8" fill="none" stroke="var(--amber)" stroke-width="3"/>
+  </g>
+  </g>
+  <text x="61" y="357" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)">Guitar</text>
+  <path d="M102 306H133" fill="none" stroke="var(--amber)" stroke-width="2.5"/>
+  <rect x="227" y="274" width="102" height="64" rx="8" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="302" y="311" text-anchor="middle" font-size="19" font-weight="600" fill="var(--amber)" class="literal">1</text>
+  <path d="M142 306C170 346 228 346 255 306" fill="none" stroke="var(--amber)" stroke-width="4"/>
+  <circle cx="142" cy="306" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="142" cy="306" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="142" cy="306" r="8" fill="var(--amber)" stroke="var(--ink)" stroke-width="1.8"/>
+  <circle cx="255" cy="306" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="255" cy="306" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="255" cy="306" r="8" fill="var(--amber)" stroke="var(--ink)" stroke-width="1.8"/>
+  </g>
+</svg>

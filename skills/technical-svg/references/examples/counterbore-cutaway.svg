@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="355" viewBox="0 0 360 355" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Where does the screw head seat? · Cutaway and plan</title>
+  <desc id="desc">A 10 mm thick block has a centered 6 mm through hole. The upper 4 mm is bored to 12 mm diameter, leaving a flat annular shoulder and 6 mm of material below. Dimensions in mm.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--steel:#d7e1ed;--metal:#adbed1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--steel:#2c3d54;--metal:#4f6580}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="355" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="cutaway">
+  <path d="M40 112L108 55H320L252 112Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M252 112L320 55V137L252 194Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.7"/>
+  <path d="M97 112A49 26 0 0 1 195 112V145H97Z" fill="var(--metal)" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M97 145A49 26 0 0 1 195 145Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M121.5 145A24.5 13 0 0 1 170.5 145V194H121.5Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.7"/>
+  <g transform="translate(146 112) scale(-1 1)">
+  <path d="M49 0H106V82H24.5V33H49Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.7"/>
+  <path d="M24.5 33H49" fill="none" stroke="var(--teal)" stroke-width="3.4"/>
+  </g>
+  <g transform="translate(146 112) scale(1 1)">
+  <path d="M49 0H106V82H24.5V33H49Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.7"/>
+  <path d="M24.5 33H49" fill="none" stroke="var(--teal)" stroke-width="3.4"/>
+  </g>
+  <circle cx="105" cy="270" r="56" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="105" cy="270" r="38" fill="var(--mint)" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="105" cy="270" r="19" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M37 270H173M105 205V334" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M139 253L181 226H200" fill="none" stroke="var(--teal)" stroke-width="1.7"/>
+  <path d="M124 270H200" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <text x="261" y="232" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">Ø12 × 4 deep</text>
+  <text x="261" y="275" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">Ø6 through</text>
+  <text x="256" y="316" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Thickness 10 mm</text>
+  </g>
+</svg>

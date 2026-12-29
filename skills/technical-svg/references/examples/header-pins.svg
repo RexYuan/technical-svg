@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="370" viewBox="0 0 360 370" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Locate pin 7 from either side · Through the board</title>
+  <desc id="desc">A two-row board header has ten pins. Viewed from the component side the odd row runs 1 to 9 from left to right. Flip about a vertical axis to inspect the solder side. Pin 7 is second from the left in that view.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--soft:#f5f8fc;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc;--metal:#adbed1;--gold:#d38b32}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--soft:#151e2c;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19;--metal:#4f6580;--gold:#ffbc62}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="370" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="header">
+  <path d="M29.00 170.00L86.00 110.00L328.00 110.00L271.00 170.00Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M271.00 170.00L328.00 110.00L328.00 126.00L271.00 186.00Z" fill="var(--teal)" stroke="var(--teal)" stroke-width="1.6"/>
+  <rect x="29" y="170" width="242" height="16" rx="0" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <rect x="76" y="120" width="27" height="15" rx="2" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M84.00 73.00L89.00 68.00L97.00 68.00L92.00 73.00Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M92.00 73.00L97.00 68.00L97.00 122.00L92.00 127.00Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.6"/>
+  <rect x="84" y="73" width="8" height="54" rx="0" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <text x="90" y="51" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">1</text>
+  <ellipse cx="133" cy="127" rx="14" ry="7" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M127.00 73.00L132.00 68.00L140.00 68.00L135.00 73.00Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M135.00 73.00L140.00 68.00L140.00 122.00L135.00 127.00Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.6"/>
+  <rect x="127" y="73" width="8" height="54" rx="0" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <text x="133" y="51" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">3</text>
+  <ellipse cx="176" cy="127" rx="14" ry="7" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M170.00 73.00L175.00 68.00L183.00 68.00L178.00 73.00Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M178.00 73.00L183.00 68.00L183.00 122.00L178.00 127.00Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.6"/>
+  <rect x="170" y="73" width="8" height="54" rx="0" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <text x="176" y="51" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">5</text>
+  <ellipse cx="219" cy="127" rx="14" ry="7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M213.00 73.00L218.00 68.00L226.00 68.00L221.00 73.00Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M221.00 73.00L226.00 68.00L226.00 122.00L221.00 127.00Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.6"/>
+  <rect x="213" y="73" width="8" height="54" rx="0" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <text x="219" y="51" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)" class="literal">7</text>
+  <ellipse cx="262" cy="127" rx="14" ry="7" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M256.00 73.00L261.00 68.00L269.00 68.00L264.00 73.00Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M264.00 73.00L269.00 68.00L269.00 122.00L264.00 127.00Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.6"/>
+  <rect x="256" y="73" width="8" height="54" rx="0" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <text x="262" y="51" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">9</text>
+  <ellipse cx="62" cy="157" rx="14" ry="7" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M56.00 103.00L61.00 98.00L69.00 98.00L64.00 103.00Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M64.00 103.00L69.00 98.00L69.00 152.00L64.00 157.00Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.6"/>
+  <rect x="56" y="103" width="8" height="54" rx="0" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <ellipse cx="105" cy="157" rx="14" ry="7" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M99.00 103.00L104.00 98.00L112.00 98.00L107.00 103.00Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M107.00 103.00L112.00 98.00L112.00 152.00L107.00 157.00Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.6"/>
+  <rect x="99" y="103" width="8" height="54" rx="0" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <ellipse cx="148" cy="157" rx="14" ry="7" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M142.00 103.00L147.00 98.00L155.00 98.00L150.00 103.00Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M150.00 103.00L155.00 98.00L155.00 152.00L150.00 157.00Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.6"/>
+  <rect x="142" y="103" width="8" height="54" rx="0" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <ellipse cx="191" cy="157" rx="14" ry="7" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M185.00 103.00L190.00 98.00L198.00 98.00L193.00 103.00Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M193.00 103.00L198.00 98.00L198.00 152.00L193.00 157.00Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.6"/>
+  <rect x="185" y="103" width="8" height="54" rx="0" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <ellipse cx="234" cy="157" rx="14" ry="7" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M228.00 103.00L233.00 98.00L241.00 98.00L236.00 103.00Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M236.00 103.00L241.00 98.00L241.00 152.00L236.00 157.00Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.6"/>
+  <rect x="228" y="103" width="8" height="54" rx="0" fill="var(--gold)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M219 46V69" fill="none" stroke="var(--amber)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="178" y="216" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Odd row · seen from above</text>
+  <rect x="43.0" y="272" width="42" height="32" rx="4" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="64" y="293" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">9</text>
+  <rect x="101.0" y="272" width="42" height="32" rx="4" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <text x="122" y="293" text-anchor="middle" font-size="15" font-weight="600" fill="var(--amber)" class="literal">7</text>
+  <rect x="159.0" y="272" width="42" height="32" rx="4" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="180" y="293" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">5</text>
+  <rect x="217.0" y="272" width="42" height="32" rx="4" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="238" y="293" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">3</text>
+  <rect x="275.0" y="272" width="42" height="32" rx="4" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="296" y="293" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">1</text>
+  <text x="180" y="346" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Odd row · seen from below</text>
+  </g>
+</svg>

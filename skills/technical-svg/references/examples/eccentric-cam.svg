@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="400" viewBox="0 0 360 400" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Eccentric cam · Follower lift over one turn</title>
+  <desc id="desc">A circular cam turns counterclockwise about a fixed shaft 5 mm from its center. The flat follower stays in contact. Starting at minimum height, each quarter turn gives lifts of 0, 5, 10, 5 and 0 mm. The center passes to the right of the shaft on the rise and to the left on the return.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--navy:#162e46;--steel:#d7e1ed;--metal:#adbed1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--navy:#1e3e62;--steel:#2c3d54;--metal:#4f6580}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <g id="follower" stroke="var(--edge)" stroke-width="1.5">
+      <rect x="-3.5" y="-30" width="7" height="24" rx="1" fill="var(--metal)"/>
+      <rect x="-27" y="-7" width="54" height="7" rx="1.5" fill="var(--steel)"/>
+    </g>
+    <circle id="shaft" r="4.4" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.4"/>
+    <circle id="center" r="3.4" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.1"/>
+  </defs>
+  <rect x="0" y="0" width="360" height="400" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="key">
+    <use href="#shaft" x="24" y="27"/>
+    <text x="36" y="32" text-anchor="start" font-size="14" font-weight="600" fill="var(--ink)">Shaft</text>
+    <use href="#center" x="94" y="27"/>
+    <text x="104" y="32" text-anchor="start" font-size="14" font-weight="600" fill="var(--ink)">Cam center</text>
+    <text x="338" y="32" text-anchor="end" class="literal" font-size="14" font-weight="600" fill="var(--blue)">Offset 5 mm</text>
+  </g>
+  <g id="sample-heights">
+    <text x="48" y="66" text-anchor="middle" font-size="14" font-weight="600" class="literal" fill="var(--teal)">0 mm</text>
+    <text x="117" y="66" text-anchor="middle" font-size="14" font-weight="600" class="literal" fill="var(--teal)">5 mm</text>
+    <text x="186" y="66" text-anchor="middle" font-size="14" font-weight="600" class="literal" fill="var(--teal)">10 mm</text>
+    <text x="255" y="66" text-anchor="middle" font-size="14" font-weight="600" class="literal" fill="var(--teal)">5 mm</text>
+    <text x="324" y="66" text-anchor="middle" font-size="14" font-weight="600" class="literal" fill="var(--teal)">0 mm</text>
+  </g>
+  <g id="one-revolution" transform="translate(0 32)">
+  <path d="M18 115H342" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <g id="pose-0" transform="translate(48 115)">
+    <use href="#follower" y="-12.0"/>
+    <circle cx="0.0" cy="9.5" r="21.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+    <path d="M0 0L0.0 9.5" stroke="var(--teal)" stroke-width="2.2"/>
+    <use href="#shaft"/>
+    <use href="#center" x="0.0" y="9.5"/>
+    <path d="M-3.5 -12.0h7" stroke="var(--teal)" stroke-width="3.4"/>
+  </g>
+  <g id="pose-90" transform="translate(117 115)">
+    <use href="#follower" y="-21.5"/>
+    <circle cx="9.5" cy="0.0" r="21.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+    <path d="M0 0L9.5 0.0" stroke="var(--teal)" stroke-width="2.2"/>
+    <use href="#shaft"/>
+    <use href="#center" x="9.5" y="0.0"/>
+    <path d="M6.0 -21.5h7" stroke="var(--teal)" stroke-width="3.4"/>
+  </g>
+  <g id="pose-180" transform="translate(186 115)">
+    <use href="#follower" y="-31.0"/>
+    <circle cx="0.0" cy="-9.5" r="21.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+    <path d="M0 0L0.0 -9.5" stroke="var(--teal)" stroke-width="2.2"/>
+    <use href="#shaft"/>
+    <use href="#center" x="0.0" y="-9.5"/>
+    <path d="M-3.5 -31.0h7" stroke="var(--teal)" stroke-width="3.4"/>
+  </g>
+  <g id="pose-270" transform="translate(255 115)">
+    <use href="#follower" y="-21.5"/>
+    <circle cx="-9.5" cy="-0.0" r="21.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+    <path d="M0 0L-9.5 -0.0" stroke="var(--teal)" stroke-width="2.2"/>
+    <use href="#shaft"/>
+    <use href="#center" x="-9.5" y="-0.0"/>
+    <path d="M-13.0 -21.5h7" stroke="var(--teal)" stroke-width="3.4"/>
+  </g>
+  <g id="pose-360" transform="translate(324 115)">
+    <use href="#follower" y="-12.0"/>
+    <circle cx="-0.0" cy="9.5" r="21.5" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.8"/>
+    <path d="M0 0L-0.0 9.5" stroke="var(--teal)" stroke-width="2.2"/>
+    <use href="#shaft"/>
+    <use href="#center" x="-0.0" y="9.5"/>
+    <path d="M-3.5 -12.0h7" stroke="var(--teal)" stroke-width="3.4"/>
+  </g>
+  <g id="lift">
+    <text x="22" y="184" text-anchor="start" font-size="15" font-weight="600" fill="var(--ink)">Follower lift (mm)</text>
+    <text x="336" y="184" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">One turn</text>
+    <path d="M265 180a7 7 0 1 0 -7 7" fill="none" stroke="var(--edge)" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M254 183l7 4-7 4Z" fill="var(--edge)"/>
+    <path d="M48 207H324M48 258H324M48 309H324M117 207V309M186 207V309M255 207V309M324 207V309" stroke="var(--faint)" stroke-width="1.25" stroke-dasharray="3 4" fill="none"/>
+    <path d="M48 201V309H334" stroke="var(--edge)" stroke-width="1.7" fill="none"/>
+    <text x="25" y="314" text-anchor="middle" class="literal" font-size="14" font-weight="600" fill="var(--edge)">0</text>
+    <text x="25" y="263" text-anchor="middle" class="literal" font-size="14" font-weight="600" fill="var(--edge)">5</text>
+    <text x="25" y="212" text-anchor="middle" class="literal" font-size="14" font-weight="600" fill="var(--edge)">10</text>
+    <path d="M48.00 309.00 L49.53 308.97 L51.07 308.88 L52.60 308.72 L54.13 308.50 L55.67 308.23 L57.20 307.89 L58.73 307.49 L60.27 307.02 L61.80 306.50 L63.33 305.92 L64.87 305.29 L66.40 304.59 L67.93 303.84 L69.47 303.03 L71.00 302.17 L72.53 301.25 L74.07 300.28 L75.60 299.26 L77.13 298.19 L78.67 297.07 L80.20 295.90 L81.73 294.69 L83.27 293.43 L84.80 292.13 L86.33 290.78 L87.87 289.40 L89.40 287.98 L90.93 286.52 L92.47 285.03 L94.00 283.50 L95.53 281.94 L97.07 280.36 L98.60 278.74 L100.13 277.10 L101.67 275.44 L103.20 273.76 L104.73 272.06 L106.27 270.34 L107.80 268.60 L109.33 266.86 L110.87 265.10 L112.40 263.33 L113.93 261.56 L115.47 259.78 L117.00 258.00 L118.53 256.22 L120.07 254.44 L121.60 252.67 L123.13 250.90 L124.67 249.14 L126.20 247.40 L127.73 245.66 L129.27 243.94 L130.80 242.24 L132.33 240.56 L133.87 238.90 L135.40 237.26 L136.93 235.64 L138.47 234.06 L140.00 232.50 L141.53 230.97 L143.07 229.48 L144.60 228.02 L146.13 226.60 L147.67 225.22 L149.20 223.87 L150.73 222.57 L152.27 221.31 L153.80 220.10 L155.33 218.93 L156.87 217.81 L158.40 216.74 L159.93 215.72 L161.47 214.75 L163.00 213.83 L164.53 212.97 L166.07 212.16 L167.60 211.41 L169.13 210.71 L170.67 210.08 L172.20 209.50 L173.73 208.98 L175.27 208.51 L176.80 208.11 L178.33 207.77 L179.87 207.50 L181.40 207.28 L182.93 207.12 L184.47 207.03 L186.00 207.00 L187.53 207.03 L189.07 207.12 L190.60 207.28 L192.13 207.50 L193.67 207.77 L195.20 208.11 L196.73 208.51 L198.27 208.98 L199.80 209.50 L201.33 210.08 L202.87 210.71 L204.40 211.41 L205.93 212.16 L207.47 212.97 L209.00 213.83 L210.53 214.75 L212.07 215.72 L213.60 216.74 L215.13 217.81 L216.67 218.93 L218.20 220.10 L219.73 221.31 L221.27 222.57 L222.80 223.87 L224.33 225.22 L225.87 226.60 L227.40 228.02 L228.93 229.48 L230.47 230.97 L232.00 232.50 L233.53 234.06 L235.07 235.64 L236.60 237.26 L238.13 238.90 L239.67 240.56 L241.20 242.24 L242.73 243.94 L244.27 245.66 L245.80 247.40 L247.33 249.14 L248.87 250.90 L250.40 252.67 L251.93 254.44 L253.47 256.22 L255.00 258.00 L256.53 259.78 L258.07 261.56 L259.60 263.33 L261.13 265.10 L262.67 266.86 L264.20 268.60 L265.73 270.34 L267.27 272.06 L268.80 273.76 L270.33 275.44 L271.87 277.10 L273.40 278.74 L274.93 280.36 L276.47 281.94 L278.00 283.50 L279.53 285.03 L281.07 286.52 L282.60 287.98 L284.13 289.40 L285.67 290.78 L287.20 292.13 L288.73 293.43 L290.27 294.69 L291.80 295.90 L293.33 297.07 L294.87 298.19 L296.40 299.26 L297.93 300.28 L299.47 301.25 L301.00 302.17 L302.53 303.03 L304.07 303.84 L305.60 304.59 L307.13 305.29 L308.67 305.92 L310.20 306.50 L311.73 307.02 L313.27 307.49 L314.80 307.89 L316.33 308.23 L317.87 308.50 L319.40 308.72 L320.93 308.88 L322.47 308.97 L324.00 309.00" fill="none" stroke="var(--blue)" stroke-width="2.6"/>
+    <circle cx="48" cy="309" r="5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.5"/>
+    <text x="48" y="337" text-anchor="middle" class="literal" font-size="14" font-weight="600" fill="var(--ink)">0°</text>
+    <circle cx="117" cy="258" r="5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.5"/>
+    <text x="117" y="337" text-anchor="middle" class="literal" font-size="14" font-weight="600" fill="var(--ink)">90°</text>
+    <circle cx="186" cy="207" r="5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.5"/>
+    <text x="186" y="337" text-anchor="middle" class="literal" font-size="14" font-weight="600" fill="var(--ink)">180°</text>
+    <circle cx="255" cy="258" r="5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.5"/>
+    <text x="255" y="337" text-anchor="middle" class="literal" font-size="14" font-weight="600" fill="var(--ink)">270°</text>
+    <circle cx="324" cy="309" r="5" fill="var(--teal)" stroke="var(--paper)" stroke-width="1.5"/>
+    <text x="324" y="337" text-anchor="middle" class="literal" font-size="14" font-weight="600" fill="var(--ink)">360°</text>
+  </g>
+  </g>
+</svg>

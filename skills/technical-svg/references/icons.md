@@ -10,6 +10,8 @@ In [tools.svg](examples/tools.svg) the three silhouettes use the same stroke and
 
 For delivery, keep each reusable glyph in its own viewBox or use the project's sprite system. If inserting several SVGs inline, namespace IDs and fragment references. For icon-only buttons, put the action name on the control. When an adjacent label already conveys the action, hide the glyph from assistive technology.
 
+Test a [symbol family](examples/camera-icons.svg) on its [actual controls](examples/camera-controls.svg). Reuse the silhouettes on the device and in the key. Check fine details such as the iris blades against the button fill at the smallest size.
+
 ## Preview an inline glyph
 
 The [download glyph](examples/download.svg) uses `currentColor`. Embed its SVG markup inside a button labeled “Download” and keep the glyph hidden from assistive technology. Check the actual button in both themes. An external image has its own color context.
@@ -42,11 +44,15 @@ For rotating parts, lay out the [gear pair face on](examples/gear-reduction.svg)
 - In the [flange plan](examples/flange-plan.svg), generate the holes from one center, pitch radius and angular increment. Use center marks and a distinct construction circle. Carry those centers into the [oblique flange](examples/flange-oblique.svg) before adding depth. Place dimension leaders on the actual feature. A projected ellipse still describes a circular bore.
 - In the [via section](examples/via-section.svg), align the cutting line with the drill and show the walls on both sides of the opening. Hatch only the material being sectioned. The [exploded copper](examples/via-exploded.svg) omits the insulating core to expose the conducting path. Keep the bore open through each pad.
 - For the [in-line slider-crank](examples/slider-crank.svg), measure angle from full extension and travel from full retraction. With crank radius r and rod length L, the pin distance along the axis is `r cos θ + √(L² − (r sin θ)²)`. Subtract `L − r` for travel. Use that distance for each pose and the same calculation for the curve. Verify rod length throughout and compare the quarter turn with half the stroke. Here 16.6 mm differs visibly from 20 mm.
+- In the [counterbore section](examples/counterbore-section.svg), stop the wide cut at the seat. Show the shoulder as one continuous ring in the [cutaway and plan](examples/counterbore-cutaway.svg). Check recess depth plus remaining thickness against the whole part.
+- For a [circular cam with a flat follower](examples/eccentric-cam.svg), fix the shaft and move the disk center around it. Place the follower against the top of the disk. With constant contact and angle measured from minimum lift, lift is `offset × (1 − cos θ)`. Align the poses with the plot and check both quarter turns on either side of maximum lift.
 
 ## Joints and assemblies
 
 - In the [two-link arm](examples/robot-arm.svg), measure the shoulder from the horizontal and the elbow relative to the first link. Add the signed joint angles to find the second link’s absolute heading. Verify the tip coordinates in both poses before placing angle arrows.
 - Compare a [bearing face](examples/bearing-face.svg) with its [exploded assembly](examples/bearing-exploded.svg). Keep one center and generate the cage pockets and balls from the same angles. Project their centers together. The rings appear elliptical while each spherical ball retains a circular silhouette in an orthographic view.
+- For an [open belt](examples/belt-drive.svg), draw external tangents to the pitch circles. Check [rim travel](examples/belt-travel.svg) by multiplying each pitch circumference by its turns over the same interval. With no slip both distances agree.
+- Place airflow arrows inside the [heat sink channels](examples/heat-sink.svg). Check the width in the [end view](examples/fin-spacing.svg) by summing fin thicknesses and internal gaps. Add outer margins only if the base extends beyond the fins.
 
 ## Force, travel and measurement
 
@@ -54,6 +60,8 @@ For rotating parts, lay out the [gear pair face on](examples/gear-reduction.svg)
 - Draw [wheel paths](examples/wheel-paths.svg) about one instantaneous center of rotation. Plot [speed](examples/wheel-speeds.svg) against distance from that center. For rolling without slip, divide each wheel speed by its radius of travel and compare the angular rates.
 - Measure [lever arms](examples/lever-balance.svg) perpendicular to each force from the same pivot. For [moment areas](examples/moment-areas.svg), use one unit of force per row and distance per column. Indicate the sense of rotation separately.
 - In a [vernier](examples/vernier.svg), derive both sets of ticks from the same length unit. The [detail](examples/vernier-detail.svg) expands both pitches equally. Verify the zero offset and coincidence independently.
+- In an [ideal hydraulic lift](examples/hydraulic-lift.svg), compare force divided by area at equal pressure. For [displacement](examples/piston-volume.svg), make each cell stand for equal volume. Convert the stroke to the same length unit used for the piston area.
+- Use the guided plate in [parallel springs](examples/parallel-springs.svg) to show equal extension. On the [force plot](examples/spring-forces.svg), add the two forces at the same extension and compare the sum with the total load.
 
 ## Orientation and indexing
 
@@ -62,3 +70,4 @@ For rotating parts, lay out the [gear pair face on](examples/gear-reduction.svg)
 - In the [robot grid](examples/robot-coordinates.svg), locate the local origin on the chassis. Move along the heading first, then turn to the robot’s left. Verify the resulting location against the world axes.
 - In the [rack and pinion](examples/rack-pinion.svg), keep a witness mark on one tooth. Compare the number of teeth passing the contact with [travel](examples/rack-travel.svg) measured in rack pitches.
 - Keep the supports fixed in the [lead screw](examples/lead-screw.svg). Each revolution in the [unwrapped view](examples/screw-lead.svg) gains one lead. Here one start makes the lead equal to the pitch. Multiply pitch by the number of starts for other screws.
+- For a [board header](examples/header-faces.svg), mark pin 1 and identify the flip axis. Follow an off-center contact through the [pin row](examples/header-pins.svg) and verify the neighboring numbers from both sides.

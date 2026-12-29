@@ -90,4 +90,38 @@ Use the robot’s heading to trace a [local displacement](../../skills/technical
   <img src="../../skills/technical-svg/references/examples/robot-coordinates.svg" width="360" alt="From (4, 2) facing north, two units forward and one left reach (3, 4).">
 </p>
 
+Compare the turns of an [open belt drive](../../skills/technical-svg/references/examples/belt-drive.svg). For one turn of the smaller pulley, measure the [belt travel](../../skills/technical-svg/references/examples/belt-travel.svg) at each rim.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/belt-drive.svg" width="360" alt="Two clockwise turns of the 40 mm pulley drive the 80 mm pulley clockwise once.">
+  <img src="../../skills/technical-svg/references/examples/belt-travel.svg" width="360" alt="One full turn of the small pulley and half a turn of the large one move the belt 40π mm.">
+</p>
+
+Find the seat in a [counterbore section](../../skills/technical-svg/references/examples/counterbore-section.svg) and trace its rim around the [cutaway](../../skills/technical-svg/references/examples/counterbore-cutaway.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/counterbore-section.svg" width="360" alt="The 12 mm bore stops 4 mm below the surface. The 6 mm hole continues through the remaining 6 mm.">
+  <img src="../../skills/technical-svg/references/examples/counterbore-cutaway.svg" width="360" alt="A flat annular shoulder surrounds the through hole in a 10 mm thick block.">
+</p>
+
+Read the [eccentric cam](../../skills/technical-svg/references/examples/eccentric-cam.svg) and its lift curve together. Where does the follower reach the same height twice while moving in opposite directions?
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/eccentric-cam.svg" width="360" alt="A 5 mm offset lifts the follower 0, 5, 10, 5 and 0 mm at successive quarter turns. It rises at 90° and falls at 270°.">
+</p>
+
+Why does the larger piston of a [hydraulic lift](../../skills/technical-svg/references/examples/hydraulic-lift.svg) move less? Compare the [displaced volumes](../../skills/technical-svg/references/examples/piston-volume.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/hydraulic-lift.svg" width="360" alt="At 10 N per square centimeter, the small piston carries 10 N and the large piston carries 40 N.">
+  <img src="../../skills/technical-svg/references/examples/piston-volume.svg" width="360" alt="A 20 mm input stroke produces a 5 mm output stroke. Each piston displaces 2 cubic centimeters.">
+</p>
+
+Stretch two [parallel springs](../../skills/technical-svg/references/examples/parallel-springs.svg) together. Read the [individual forces and total](../../skills/technical-svg/references/examples/spring-forces.svg) at the same extension.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/parallel-springs.svg" width="360" alt="The guided plate stretches both springs by 4 mm under a 20 N load.">
+  <img src="../../skills/technical-svg/references/examples/spring-forces.svg" width="360" alt="At 4 mm, the 2 N/mm spring carries 8 N and the 3 N/mm spring carries 12 N. Together they carry 20 N.">
+</p>
+
 [Back to top](#mechanisms-and-parts) · [← SVG gallery](../../GALLERY.md#mechanisms-and-parts) · [README](../../README.md)

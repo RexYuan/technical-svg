@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="364" viewBox="0 0 360 364" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Every third chunk lands on the same drive · Drive bays</title>
+  <desc id="desc">A zero-based stripe distributes equal chunks in order over three disks without parity. Chunk 7 lands on disk 1 in stripe 2. The disk is the remainder of division by three, the stripe the integer quotient.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--steel:#d7e1ed;--metal:#adbed1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--steel:#2c3d54;--metal:#4f6580}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="364" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="stripes">
+  <text x="69" y="31" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Disk 0</text>
+  <g transform="translate(69 91) rotate(0)">
+  <rect x="-43" y="-37" width="86" height="74" rx="7" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="-43" y="-41" width="86" height="73" rx="7" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="-35" cy="-32" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="-35" cy="24" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="35" cy="-32" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="35" cy="24" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="-5" cy="-5" r="29" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="-5" cy="-5" r="22" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="-5" cy="-5" r="8" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M24 17L5 -11L31 11Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.4"/>
+  <circle cx="28" cy="15" r="6" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <rect x="30.0" y="155" width="78" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="69" y="176" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="30.0" y="204" width="78" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="69" y="225" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <rect x="30.0" y="253" width="78" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="69" y="274" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">6</text>
+  <text x="180" y="31" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Disk 1</text>
+  <g transform="translate(180 91) rotate(0)">
+  <rect x="-43" y="-37" width="86" height="74" rx="7" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="-43" y="-41" width="86" height="73" rx="7" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="-35" cy="-32" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="-35" cy="24" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="35" cy="-32" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="35" cy="24" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="-5" cy="-5" r="29" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="-5" cy="-5" r="22" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="-5" cy="-5" r="8" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M24 17L5 -11L31 11Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.4"/>
+  <circle cx="28" cy="15" r="6" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <rect x="141.0" y="155" width="78" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="180" y="176" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <rect x="141.0" y="204" width="78" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="180" y="225" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <rect x="141.0" y="253" width="78" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="180" y="274" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">7</text>
+  <text x="291" y="31" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Disk 2</text>
+  <g transform="translate(291 91) rotate(0)">
+  <rect x="-43" y="-37" width="86" height="74" rx="7" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="-43" y="-41" width="86" height="73" rx="7" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="-35" cy="-32" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="-35" cy="24" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="35" cy="-32" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="35" cy="24" r="2" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="-5" cy="-5" r="29" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="-5" cy="-5" r="22" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <circle cx="-5" cy="-5" r="8" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M24 17L5 -11L31 11Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.4"/>
+  <circle cx="28" cy="15" r="6" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <rect x="252.0" y="155" width="78" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="291" y="176" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <rect x="252.0" y="204" width="78" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="291" y="225" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <rect x="252.0" y="253" width="78" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="291" y="274" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">8</text>
+  <rect x="21" y="248" width="318" height="42" rx="6" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <text x="180" y="334" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">Stripe 2  ·  disk 1  →  chunk 7</text>
+  </g>
+</svg>

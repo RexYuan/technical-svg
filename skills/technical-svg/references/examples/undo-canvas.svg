@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="367" viewBox="0 0 360 367" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Undo a stroke, then bring it back · Canvas snapshots</title>
+  <desc id="desc">A drawing contains a square, then a circle, then a line. Undo removes the line and makes it available to redo. Redo restores the same line. No edit occurs in between.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--violet:#625c99;--lilac:#efedfa}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--violet:#c2bcff;--lilac:#282442}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="367" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="history">
+  <rect x="44" y="23" width="131" height="86" rx="7" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(109 66) scale(1.35)">
+  <rect x="-29" y="-22" width="32" height="32" rx="3" fill="var(--ice)" stroke="var(--blue)" stroke-width="2.5"/>
+  <circle cx="12" cy="6" r="17" fill="var(--lilac)" stroke="var(--violet)" stroke-width="2.6"/>
+  <path d="M-26 22L29 -23" fill="none" stroke="var(--teal)" stroke-width="4"/>
+  </g>
+  <text x="250" y="62" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Three strokes</text>
+  <text x="250" y="85" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">Line on top</text>
+  <path d="M109 109v28" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <rect x="44" y="138" width="131" height="86" rx="7" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(109 181) scale(1.35)">
+  <rect x="-29" y="-22" width="32" height="32" rx="3" fill="var(--ice)" stroke="var(--blue)" stroke-width="2.5"/>
+  <circle cx="12" cy="6" r="17" fill="var(--lilac)" stroke="var(--violet)" stroke-width="2.6"/>
+  </g>
+  <text x="250" y="177" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">After undo</text>
+  <text x="250" y="200" text-anchor="middle" font-size="14" font-weight="500" fill="var(--ink)">Line removed</text>
+  <path d="M109 224v28" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <rect x="44" y="253" width="131" height="86" rx="7" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(109 296) scale(1.35)">
+  <rect x="-29" y="-22" width="32" height="32" rx="3" fill="var(--ice)" stroke="var(--blue)" stroke-width="2.5"/>
+  <circle cx="12" cy="6" r="17" fill="var(--lilac)" stroke="var(--violet)" stroke-width="2.6"/>
+  <path d="M-26 22L29 -23" fill="none" stroke="var(--teal)" stroke-width="4"/>
+  </g>
+  <text x="250" y="292" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">After redo</text>
+  <text x="250" y="315" text-anchor="middle" font-size="14" font-weight="500" fill="var(--teal)">Line restored</text>
+  </g>
+</svg>

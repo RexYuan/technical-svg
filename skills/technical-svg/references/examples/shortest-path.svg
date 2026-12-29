@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="350" viewBox="0 0 360 350" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">A longer route in hops costs less · Weighted graph</title>
+  <desc id="desc">Undirected edges S–A, S–B, A–B, A–T and B–T cost 5, 2, 1, 2 and 6. Dijkstra settles S, B, A and T. Route S–B–A–T costs 5.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="350" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="weights">
+  <path d="M43 157L180 55" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <rect x="100.0" y="95" width="22" height="20" rx="2" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="111" y="110" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">5</text>
+  <path d="M43 157L180 254" fill="none" stroke="var(--teal)" stroke-width="3.3"/>
+  <rect x="101.0" y="196" width="22" height="20" rx="2" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="112" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">2</text>
+  <path d="M180 55L180 254" fill="none" stroke="var(--teal)" stroke-width="3.3"/>
+  <rect x="169.0" y="147" width="22" height="20" rx="2" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="180" y="162" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <path d="M180 55L317 157" fill="none" stroke="var(--teal)" stroke-width="3.3"/>
+  <rect x="238.0" y="95" width="22" height="20" rx="2" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="249" y="110" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">2</text>
+  <path d="M180 254L317 157" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <rect x="237.0" y="196" width="22" height="20" rx="2" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="248" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">6</text>
+  <circle cx="43" cy="157" r="22" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.9"/>
+  <text x="43" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="var(--white)" class="literal">S</text>
+  <circle cx="180" cy="55" r="22" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.9"/>
+  <text x="180" y="60" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">A</text>
+  <circle cx="180" cy="254" r="22" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.9"/>
+  <text x="180" y="259" text-anchor="middle" font-size="16" font-weight="600" fill="var(--ink)" class="literal">B</text>
+  <circle cx="317" cy="157" r="22" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.9"/>
+  <text x="317" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="var(--white)" class="literal">T</text>
+  <rect x="60.0" y="297.0" width="240" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="180" y="317" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">S → B → A → T   ·   5</text>
+  </g>
+</svg>

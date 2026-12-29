@@ -49,6 +49,8 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 - Use the [arrival stream](examples/arrival-stream.svg) when independent consumers see the same event. The platform board and phone alert each connect directly to the stream. Neither waits for the other.
 - In [distinct rows](examples/distinct-rows.svg), align the columns above and below the funnel so readers can spot the missing duplicate. Placing Store beneath Input on the left keeps the rows together. Use a white label on the dark funnel in both themes.
 - In the [packet stack](examples/packet-headers.svg), keep the payload in place and prepend each header. The widths illustrate nesting and order. Use measured widths and include trailers for a byte layout.
+- In [switch failover](examples/switch-failover.svg), repeat the same triangle of ports. Give a blocked link and a broken link different marks. Trace the working path after convergence.
+- For a [patch panel](examples/patch-panel.svg), keep both rows in physical order and break the lower cable at each crossing. In the [source list](examples/patch-sources.svg), reorder the destination labels so each connection can be checked independently.
 
 ## Decisions and handoffs
 
@@ -73,17 +75,24 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 - In the [audio loop](examples/loop-selection.svg), keep the full recording visible and align the first playback beat with the start of the selection. Define the excerpt once and reuse its waveform and beat labels at the same scale for each pass. Here three copies of beats 3 and 4 occupy exactly six beats.
 - In the [parallel delay](examples/parallel-delay.svg), trace the direct path and the send into the summing point. The delay is fully wet, so the original pulse appears only once in the mix. Read down each time guide to check that the three fading echoes keep their timing and amplitude. The spacing is illustrative.
 - In the [thermostat trace](examples/thermostat.svg), the heater starts off. It switches on at 19 °C at minutes 2 and 10 and off at 21 °C at minute 6. Follow the trace through 20 °C in both directions. The heater stays on while warming and off while cooling. Use the system’s actual thresholds and initial state when drawing a different controller.
+- Trace both legs of a [range measurement](examples/range-sensor.svg). On the [time plot](examples/range-time.svg), distance from the sensor falls on the return even as total distance traveled increases. Divide round-trip travel by two for this stationary target.
+- When a short [stereo baseline](examples/stereo-depth.svg) is exaggerated, dimension it explicitly. Measure [disparity](examples/stereo-disparity.svg) on matching pixel scales. With fixed cameras and rectified images, check that doubling depth halves the disparity.
 
 ## Circuits and logic
 
 - Trace each electrical node before placing symbols. Put a dot at a connected branch and leave a clear gap at a crossing without a connection. In the [divider](examples/voltage-divider.svg), 5 V across 3 kΩ and 2 kΩ gives 1 mA with no load. In the [meter view](examples/divider-probes.svg), V touches the tap and COM touches the return. The ideal meter reads 2 V. Recheck the reading if the load or reference changes.
 - Place a cursor at a value the reader can reproduce. The [charging circuit](examples/rc-charging.svg) uses an initially discharged capacitor and an ideal step. The [tangent](examples/rc-tangent.svg) reaches the final level at one time constant. The actual voltage there is only 63.2% of the step. Distinguish the construction line from the physical response by stroke pattern and label.
 - In a [selector](examples/mux-selector.svg), use unlike input values so a swapped input is detectable. Keep the same input order and selection table in the [gate implementation](examples/mux-gates.svg). Follow both values of the select bit through the inverter, AND gates and OR gate.
+- On a [priority encoder](examples/priority-encoder.svg), assert two inputs at once. Label the priority direction and check the valid bit separately from the winning index.
+- For a [binary counter](examples/counter-timing.svg), put the initial value before the first edge. Read the bits in the order printed on the [state wheel](examples/counter-states.svg). Follow the last edge back to zero.
+- For a [current divider](examples/current-divider.svg), check the common voltage across both loads. In the [flow view](examples/current-flow.svg), make widths proportional to current. Both branch widths together must match the incoming and returning widths.
 
 ## Processors and caches
 
 - Decide what should remain stationary. Keep one [instruction](examples/pipeline-instructions.svg) on a row to inspect latency. Keep one [stage](examples/pipeline-stages.svg) on a row to inspect occupancy. Here three independent instructions take six cycles without stalls. A real stall would change the occupied cells. Leave unused slots visible.
 - For a [direct-mapped cache](examples/cache-replacement.svg), derive the block number by integer division by the line size. The remainder after dividing that block number by the number of lines selects the line. The quotient is the tag. Here the reads at 0x24 and 0x34 both use line 1. Label the cells as byte addresses so readers can distinguish addresses from stored values.
+- In [interleaved memory](examples/memory-banks.svg), give each bank a column. Outline two request groups of equal size and count distinct banks. State how many words each bank can serve per cycle before inferring latency.
+- Label both coordinates in a [striped array](examples/disk-striping.svg). For the [lookup](examples/stripe-lookup.svg), check that stripe index times disk count plus disk index recovers the chunk number. This example uses zero-based indexing and no parity.
 
 ## Sampling and direction
 
@@ -103,6 +112,9 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 - For [coalesced requests](examples/request-coalescing.svg), count each caller once and draw only one backend fetch. Line up the [waiting intervals](examples/shared-fetch.svg) at the shared reply. For [hard links](examples/hard-links.svg), keep the inode fixed as [one name disappears](examples/unlink.svg). Count references separately from objects.
 - Pair a [split tree](examples/buddy-tree.svg) with an [address strip](examples/buddy-blocks.svg) when size and adjacency both matter. Account for the entire pool. Distinguish unused space inside an allocation from free space.
 - Draw the [ready queue](examples/ready-queue.svg) immediately before each dispatch. Mark the front. Compare each run with the [timeline](examples/round-robin.svg). For a [lost frame](examples/retransmission.svg), show the [buffer](examples/receive-buffer.svg) after each arrival. A missing frame leaves a hole until the retry releases the waiting data.
+- In a [weighted graph](examples/shortest-path.svg), leave room for the weight on every edge, including the link between the two intermediate nodes. Add costs along each route. Here three hops cost 5 while the two-hop routes cost 7 and 8.
+- In a [tree rotation](examples/tree-rotation.svg), fix columns by sorted order and draw arrows from parent to child. Trace the subtree that changes sides. In [union by size](examples/union-by-size.svg), arrows point toward the root. Attach only the smaller root and check its descendants retain their parents.
+- Carry the same stroke from the [canvas](examples/undo-canvas.svg) into the [history stacks](examples/undo-stacks.svg). Mark the top of each stack. Keep the vacated slot visible so the reverse action has a clear destination.
 
 ## Circuits and measured results
 

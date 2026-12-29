@@ -97,4 +97,24 @@ Count the [transformer windings](../../skills/technical-svg/references/examples/
   <img src="../../skills/technical-svg/references/examples/transformer-power.svg" width="360" alt="Both rectangles cover 12 W as current doubles from 1 A to 2 A.">
 </p>
 
+Two inputs are high. Read the winning index at the [priority encoder](../../skills/technical-svg/references/examples/priority-encoder.svg) output.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/priority-encoder.svg" width="360" alt="D2 outranks D1. The encoder outputs binary 10 and raises Valid.">
+</p>
+
+Match the eighth rising edge in the [counter timing diagram](../../skills/technical-svg/references/examples/counter-timing.svg) to the wraparound on the [state wheel](../../skills/technical-svg/references/examples/counter-states.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/counter-timing.svg" width="360" alt="The three bits start at zero, reach seven after seven rising edges and return to zero on the eighth.">
+  <img src="../../skills/technical-svg/references/examples/counter-states.svg" width="360" alt="The counter advances through all eight states from 000 to 111 and back to 000.">
+</p>
+
+Trace the branches of a [current divider](../../skills/technical-svg/references/examples/current-divider.svg). Compare the [flow widths](../../skills/technical-svg/references/examples/current-flow.svg) before and after the split.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/current-divider.svg" width="360" alt="Across 6 V, the 2 kΩ branch draws 3 mA and the 3 kΩ branch draws 2 mA.">
+  <img src="../../skills/technical-svg/references/examples/current-flow.svg" width="360" alt="A 5 mA flow splits in a 3 to 2 ratio and rejoins at 5 mA.">
+</p>
+
 [Back to top](#circuits-and-logic) · [← SVG gallery](../../GALLERY.md#circuits-and-logic) · [README](../../README.md)

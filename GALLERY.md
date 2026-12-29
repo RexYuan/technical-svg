@@ -2,7 +2,7 @@
 
 [← Back to technical-svg](README.md) · [Installation](README.md#install-in-codex) · [Design guide](skills/technical-svg/DESIGN.md)
 
-Explore **138 illustrations across 90 scenarios**. Each example name opens the editable SVG. Start with [the original drawings](#the-uwu-display-originals) or jump to [general-purpose examples](#general-purpose-examples).
+Explore **173 illustrations across 111 scenarios**. Each example name opens the editable SVG. Start with [the original drawings](#the-uwu-display-originals) or jump to [general-purpose examples](#general-purpose-examples).
 
 ## The uwu-display originals
 
@@ -40,7 +40,7 @@ Follow the blue numbers in the [verification walk](skills/technical-svg/referenc
 
 ### Systems and routing
 
-Trace requests, routes, cache hits and retries. **[Browse all 14 illustrations →](docs/gallery/systems-and-routing.md)**
+Trace requests, routes, cache hits and retries. **[Browse all 17 illustrations →](docs/gallery/systems-and-routing.md)**
 
 <p align="center">
   <a href="docs/gallery/systems-and-routing.md"><img src="skills/technical-svg/references/examples/request-coalescing.svg" width="360" alt="Three requests for K share one fetch and receive V."></a>
@@ -48,7 +48,7 @@ Trace requests, routes, cache hits and retries. **[Browse all 14 illustrations �
 
 ### States and workflows
 
-Compare states, handoffs, branches and message order. **[Browse all 11 illustrations →](docs/gallery/states-and-workflows.md)**
+Compare states, handoffs, branches and message order. **[Browse all 13 illustrations →](docs/gallery/states-and-workflows.md)**
 
 <p align="center">
   <a href="docs/gallery/states-and-workflows.md"><img src="skills/technical-svg/references/examples/reservation.svg" width="360" alt="Seat B12 can be held, renewed, released or sold. Payment ends the reservation process."></a>
@@ -56,7 +56,7 @@ Compare states, handoffs, branches and message order. **[Browse all 11 illustrat
 
 ### Data and memory
 
-Follow records through trees, buffers and lookups. **[Browse all 16 illustrations →](docs/gallery/data-and-memory.md)**
+Follow records through trees, buffers and lookups. **[Browse all 19 illustrations →](docs/gallery/data-and-memory.md)**
 
 <p align="center">
   <a href="docs/gallery/data-and-memory.md"><img src="skills/technical-svg/references/examples/heap-tree.svg" width="360" alt="The new value 2 rises from the last leaf past 5 and 3 to the root."></a>
@@ -64,7 +64,7 @@ Follow records through trees, buffers and lookups. **[Browse all 16 illustration
 
 ### Processors
 
-Inspect pipelines, byte layouts, scheduling and allocation. **[Browse all 14 illustrations →](docs/gallery/processors.md)**
+Inspect pipelines, byte layouts, scheduling and storage. **[Browse all 17 illustrations →](docs/gallery/processors.md)**
 
 <p align="center">
   <a href="docs/gallery/processors.md"><img src="skills/technical-svg/references/examples/byte-routes.svg" width="360" alt="At ascending addresses the hex bytes 12, 34, 56, 78 become 78, 56, 34, 12."></a>
@@ -72,7 +72,7 @@ Inspect pipelines, byte layouts, scheduling and allocation. **[Browse all 14 ill
 
 ### Circuits and logic
 
-Trace current, voltage and logic through real symbols. **[Browse all 25 illustrations →](docs/gallery/circuits-and-logic.md)**
+Trace current, voltage and logic through real symbols. **[Browse all 30 illustrations →](docs/gallery/circuits-and-logic.md)**
 
 <p align="center">
   <a href="docs/gallery/circuits-and-logic.md"><img src="skills/technical-svg/references/examples/h-bridge.svg" width="360" alt="Q1 and Q4 drive from A to B. Q2 and Q3 reverse the current."></a>
@@ -80,7 +80,7 @@ Trace current, voltage and logic through real symbols. **[Browse all 25 illustra
 
 ### Signals and timing
 
-Read waveforms, audio loops, sampling events, thresholds and averages. **[Browse all 22 illustrations →](docs/gallery/signals-and-timing.md)**
+Read waveforms, audio loops, sampling events, thresholds and sensor readings. **[Browse all 26 illustrations →](docs/gallery/signals-and-timing.md)**
 
 <p align="center">
   <a href="docs/gallery/signals-and-timing.md"><img src="skills/technical-svg/references/examples/uart-frame.svg" width="360" alt="Between a low start and high stop, 11001010 in transmission order encodes 0x53 least significant bit first."></a>
@@ -88,7 +88,7 @@ Read waveforms, audio loops, sampling events, thresholds and averages. **[Browse
 
 ### Mechanisms and parts
 
-Inspect motion, dimensions, load paths and assemblies. **[Browse all 23 illustrations →](docs/gallery/mechanisms-and-parts.md)**
+Inspect motion, dimensions, load paths and assemblies. **[Browse all 32 illustrations →](docs/gallery/mechanisms-and-parts.md)**
 
 <p align="center">
   <a href="docs/gallery/mechanisms-and-parts.md"><img src="skills/technical-svg/references/examples/bearing-exploded.svg" width="360" alt="The outer ring, cage, eight balls and inner ring separate along their common axis."></a>
@@ -96,7 +96,7 @@ Inspect motion, dimensions, load paths and assemblies. **[Browse all 23 illustra
 
 ### Hardware and icons
 
-Explore board layers, LED matrices, controls and small interface symbols. **[Browse all 9 illustrations →](docs/gallery/hardware-and-icons.md)**
+Explore board layers, LED matrices, controls and small interface symbols. **[Browse all 15 illustrations →](docs/gallery/hardware-and-icons.md)**
 
 <p align="center">
   <a href="docs/gallery/hardware-and-icons.md"><img src="skills/technical-svg/references/examples/via-section.svg" width="360" alt="Section A–A shows plating on the wall of a drilled opening between two copper layers."></a>

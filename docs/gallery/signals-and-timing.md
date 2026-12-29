@@ -89,4 +89,18 @@ Slide the [convolution window](../../skills/technical-svg/references/examples/co
   <img src="../../skills/technical-svg/references/examples/convolution-overlap.svg" width="360" alt="A window of three ones crossing 1, 2, 1 yields 1, 3, 4, 3, 1.">
 </p>
 
+Follow a pulse from the [range sensor](../../skills/technical-svg/references/examples/range-sensor.svg) to its target and back. Read the turnaround time on the [distance plot](../../skills/technical-svg/references/examples/range-time.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/range-sensor.svg" width="360" alt="Light travels 3 m to the target and another 3 m back to the sensor.">
+  <img src="../../skills/technical-svg/references/examples/range-time.svg" width="360" alt="The pulse reaches 3 m at 10 ns and returns to the sensor at 20 ns.">
+</p>
+
+Compare two targets in a [stereo camera pair](../../skills/technical-svg/references/examples/stereo-depth.svg). Measure how far the [image points](../../skills/technical-svg/references/examples/stereo-disparity.svg) shift as depth doubles.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/stereo-depth.svg" width="360" alt="With a 0.10 m baseline, disparity falls from 20 pixels at 1 m to 10 pixels at 2 m.">
+  <img src="../../skills/technical-svg/references/examples/stereo-disparity.svg" width="360" alt="The near pair spans four 5-pixel ticks and the far pair spans two.">
+</p>
+
 [Back to top](#signals-and-timing) · [← SVG gallery](../../GALLERY.md#signals-and-timing) · [README](../../README.md)

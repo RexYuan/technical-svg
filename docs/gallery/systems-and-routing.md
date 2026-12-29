@@ -51,4 +51,17 @@ Send a burst through the [token bucket](../../skills/technical-svg/references/ex
   <img src="../../skills/technical-svg/references/examples/token-balance.svg" width="360" alt="Packet 4 leaves the bucket at zero. One new token arrives before packet 5.">
 </p>
 
+Trace the surviving route from A to C after a [switch link fails](../../skills/technical-svg/references/examples/switch-failover.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/switch-failover.svg" width="360" alt="The blocked B–C link begins forwarding after A–C fails. Traffic from A reaches C through B.">
+</p>
+
+Trace the cables across a [patch panel](../../skills/technical-svg/references/examples/patch-panel.svg) and check each destination against the [source list](../../skills/technical-svg/references/examples/patch-sources.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/patch-panel.svg" width="360" alt="The microphone reaches input 2, the keyboard input 3 and the guitar input 1. Cables cross without joining.">
+  <img src="../../skills/technical-svg/references/examples/patch-sources.svg" width="360" alt="Input 1 receives guitar, input 2 receives the microphone and input 3 receives the keyboard.">
+</p>
+
 [Back to top](#systems-and-routing) · [← SVG gallery](../../GALLERY.md#systems-and-routing) · [README](../../README.md)

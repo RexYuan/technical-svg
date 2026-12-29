@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="358" viewBox="0 0 360 358" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Six fins leave five internal passages · Fin spacing</title>
+  <desc id="desc">Six parallel fins are 2 mm thick with 4 mm clear gaps. With no margins the fin pack spans 32 mm. Air can travel along five internal channels.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--steel:#d7e1ed;--metal:#adbed1}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--steel:#2c3d54;--metal:#4f6580}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="358" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="fin-pack">
+  <rect x="36" y="222" width="288" height="36" rx="0" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="36" y="109" width="18" height="113" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M72 153v39" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="72" cy="173" r="9" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.8"/>
+  <circle cx="72" cy="173" r="3" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <rect x="90" y="109" width="18" height="113" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M126 153v39" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="126" cy="173" r="9" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.8"/>
+  <circle cx="126" cy="173" r="3" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <rect x="144" y="109" width="18" height="113" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M180 153v39" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="180" cy="173" r="9" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.8"/>
+  <circle cx="180" cy="173" r="3" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <rect x="198" y="109" width="18" height="113" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M234 153v39" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="234" cy="173" r="9" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.8"/>
+  <circle cx="234" cy="173" r="3" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <rect x="252" y="109" width="18" height="113" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M288 153v39" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="288" cy="173" r="9" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.8"/>
+  <circle cx="288" cy="173" r="3" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <rect x="306" y="109" width="18" height="113" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <g transform="translate(36 74) rotate(0.0)">
+  <path d="M0 -5V5M0 0H18.0M18.0 -5V5" fill="none" stroke="var(--blue)" stroke-width="1.4"/>
+  </g>
+  <path d="M36 83V108M54 83V108M90 82V108" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="45" y="56" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">2</text>
+  <g transform="translate(54 74) rotate(0.0)">
+  <path d="M0 -5V5M0 0H36.0M36.0 -5V5" fill="none" stroke="var(--teal)" stroke-width="1.4"/>
+  <path d="M0 0l7 -3v6Z" fill="var(--teal)" stroke="none" stroke-width="0"/>
+  <path d="M36.0 0l-7 -3v6Z" fill="var(--teal)" stroke="none" stroke-width="0"/>
+  </g>
+  <text x="79" y="56" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">4</text>
+  <text x="229" y="77" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">End view · mm</text>
+  <g transform="translate(36 282) rotate(0.0)">
+  <path d="M0 -5V5M0 0H288.0M288.0 -5V5" fill="none" stroke="var(--blue)" stroke-width="1.4"/>
+  <path d="M0 0l7 -3v6Z" fill="var(--blue)" stroke="none" stroke-width="0"/>
+  <path d="M288.0 0l-7 -3v6Z" fill="var(--blue)" stroke="none" stroke-width="0"/>
+  </g>
+  <text x="180" y="323" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">6 × 2 + 5 × 4 = 32 mm</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="351" viewBox="0 0 360 351" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two paths share the same voltage · Circuit paths</title>
+  <desc id="desc">An ideal 6 V supply drives parallel resistors of 2 kΩ and 3 kΩ. They draw 3 mA and 2 mA respectively. The current entering and leaving the pair is 5 mA.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--paper:#ffffff;--blue:#2655bf;--teal:#08786c}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-ink" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--ink)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="351" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="parallel">
+  <path d="M50 151V65H283V124M283 190V272H50V177M174 65V124M174 190V272" fill="none" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M30 151H70M40 163H60M50 163V177" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
+  <text x="81" y="138" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)" class="literal">+</text>
+  <text x="81" y="180" text-anchor="middle" font-size="17" font-weight="600" fill="var(--ink)" class="literal">−</text>
+  <text x="82" y="212" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">6 V</text>
+  <g transform="translate(174 157) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <path d="M174 78V116" fill="none" stroke="var(--blue)" stroke-width="2.4" marker-end="url(#tip-blue)"/>
+  <text x="206" y="101" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">3 mA</text>
+  <text x="139" y="218" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">2 kΩ</text>
+  <g transform="translate(283 157) rotate(90)">
+  <path d="M-33 0h6l4.5-10 9 20 9-20 9 20 9-20 9 20 4.5-10h6" fill="none" stroke="var(--ink)" stroke-width="2.1"/>
+  </g>
+  <path d="M283 78V116" fill="none" stroke="var(--teal)" stroke-width="2.4" marker-end="url(#tip-teal)"/>
+  <text x="315" y="101" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">2 mA</text>
+  <text x="248" y="218" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">3 kΩ</text>
+  <circle cx="174" cy="65" r="4" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="174" cy="272" r="4" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <path d="M78 65H139" fill="none" stroke="var(--ink)" stroke-width="1.7" marker-end="url(#tip-ink)"/>
+  <path d="M139 272H78" fill="none" stroke="var(--ink)" stroke-width="1.7" marker-end="url(#tip-ink)"/>
+  <text x="108" y="45" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">5 mA</text>
+  <text x="178" y="319" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)" class="literal">3 mA + 2 mA = 5 mA</text>
+  </g>
+</svg>

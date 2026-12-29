@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="364" viewBox="0 0 360 364" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Every third chunk lands on the same drive · Chunk lookup</title>
+  <desc id="desc">A zero-based stripe distributes equal chunks in order over three disks without parity. Chunk 7 lands on disk 1 in stripe 2. The disk is the remainder of division by three, the stripe the integer quotient.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-edge" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--edge)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="364" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="chunk">
+  <text x="180" y="33" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Logical chunk number</text>
+  <rect x="19.5" y="55.0" width="33" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="36" y="77" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="55.5" y="55.0" width="33" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="72" y="77" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <rect x="91.5" y="55.0" width="33" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="108" y="77" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <rect x="127.5" y="55.0" width="33" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="144" y="77" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <rect x="163.5" y="55.0" width="33" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="180" y="77" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <rect x="199.5" y="55.0" width="33" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="216" y="77" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <rect x="235.5" y="55.0" width="33" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="252" y="77" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <rect x="271.5" y="55.0" width="33" height="34" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.3"/>
+  <text x="288" y="77" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">7</text>
+  <rect x="307.5" y="55.0" width="33" height="34" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.3"/>
+  <text x="324" y="77" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <path d="M20 101v6H124v-6" fill="none" stroke="var(--edge)" stroke-width="1.45"/>
+  <text x="72.0" y="126" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Stripe 0</text>
+  <path d="M128 101v6H232v-6" fill="none" stroke="var(--edge)" stroke-width="1.45"/>
+  <text x="180.0" y="126" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Stripe 1</text>
+  <path d="M236 101v6H340v-6" fill="none" stroke="var(--edge)" stroke-width="1.45"/>
+  <text x="288.0" y="126" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Stripe 2</text>
+  <path d="M288 139V159H180V181" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <rect x="122.0" y="182.0" width="116" height="46" rx="6" fill="var(--navy)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="180" y="210" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)">7 ÷ 3</text>
+  <path d="M148 228V246H89V297" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="41.0" y="258" width="96" height="20" rx="2" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="89" y="273" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">Quotient</text>
+  <rect x="28.5" y="300.0" width="121" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="89" y="320" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">Stripe 2</text>
+  <path d="M212 228V246H271V297" fill="none" stroke="var(--edge)" stroke-width="1.7" marker-end="url(#tip-edge)"/>
+  <rect x="223.0" y="258" width="96" height="20" rx="2" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="271" y="273" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">Remainder</text>
+  <rect x="210.5" y="300.0" width="121" height="30" rx="5" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <text x="271" y="320" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">Disk 1</text>
+  </g>
+</svg>

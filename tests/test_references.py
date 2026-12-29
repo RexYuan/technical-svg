@@ -63,6 +63,76 @@ class ReferenceTests(unittest.TestCase):
         self.assertCountEqual(shown, [ROOT / "docs/download-preview.png" if p.name == "download.svg"
                                       else p for p in sources])
 
+    def test_scenario_coverage(self):
+        plan = (ROOT / "docs/gallery-plan.md").read_text(encoding="utf-8")
+        baseline, accepted = plan.split("## Accepted work")
+        starting = {name: (int(count), int(minimum)) for name, count, minimum in
+                    re.findall(r"^\| ([^|]+) \| (\d+) \| (\d+) \|", baseline, re.M)}
+        disciplines = re.findall(r"^\| ([^|]+) \| (.+?) \| (\d+) \| (\d+) \| (\d+) \|$",
+                                 accepted.split("### Reusable")[0], re.M)
+        self.assertCountEqual([row[0] for row in disciplines], starting)
+        seen = set()
+        total = 0
+        for name, picks, count, minimum, gap in disciplines:
+            initial, target = starting[name]
+            groups = picks.split(", ") if picks != "—" else []
+            for group in groups:
+                # Letters distinguish views. Standalone examples use their file stems.
+                keys = {re.sub(r"^(\d+)[A-Z]$", r"\1", view) for view in group.split(" + ")}
+                self.assertEqual(len(keys), 1, group)
+                self.assertTrue(seen.isdisjoint(keys), group)
+                seen.update(keys)
+            covered = initial + len(groups)
+            self.assertEqual((int(count), int(minimum), int(gap)),
+                             (covered, target, max(0, target - covered)), name)
+            total += covered
+        self.assertIn(f"across {total} scenarios", (ROOT / "GALLERY.md").read_text())
+
+    def test_tree_rotation(self):
+        tree = ET.parse(REFS / "examples/tree-rotation.svg").find("{*}g[@id='fixed-key-columns']")
+        keys = [t for t in tree.findall("{*}text") if t.text.isdigit()]
+        self.assertEqual([int(t.text) for t in keys], [10, 20, 25, 30, 40] * 2)
+        columns = [float(t.get("x")) for t in keys]
+        self.assertEqual(columns[:5], sorted(set(columns)))
+        self.assertEqual(columns[:5], columns[5:])
+
+        # Read parent and child from the circles touched by each straight arrow.
+        circles = tree.findall("{*}circle")
+        centers = [(float(c.get("cx")), float(c.get("cy"))) for c in circles]
+        self.assertEqual([x for x, _ in centers], columns)
+
+        def endpoint(point):
+            i = min(range(len(centers)), key=lambda j: math.dist(point, centers[j]))
+            self.assertAlmostEqual(math.dist(point, centers[i]), float(circles[i].get("r")), delta=.1)
+            return i // 5, int(keys[i].text)
+
+        edges = []
+        for path in tree.findall("{*}path[@marker-end]"):
+            if "L" in path.get("d"):
+                tail, tip = path.get("d")[1:].split("L")
+                edges.append(tuple(endpoint(tuple(map(float, p.split()))) for p in (tail, tip)))
+        before = [(30, 20), (30, 40), (20, 10), (20, 25)]
+        after = [(20, 10), (20, 30), (30, 25), (30, 40)]
+        self.assertCountEqual(edges, [((i, a), (i, b)) for i, links in enumerate((before, after))
+                                      for a, b in links])
+
+    def test_cam_lift(self):
+        root = ET.parse(REFS / "examples/eccentric-cam.svg")
+        samples = root.findall(".//{*}g[@id='lift']/{*}circle")
+        self.assertEqual(len(samples), 5)
+        for degrees, point in zip(range(0, 361, 90), samples):
+            pose = root.find(f".//{{*}}g[@id='pose-{degrees}']")
+            column = float(pose.get("transform").split("(")[1].split()[0])
+            disk = pose.find("{*}circle")
+            follower = pose.find("{*}use[@href='#follower']")
+            angle = math.radians(degrees)
+            # The offset is 5 mm at 1.9 units/mm. The graph uses 10.2 units/mm.
+            self.assertAlmostEqual(float(disk.get("cx")), 9.5 * math.sin(angle))
+            self.assertAlmostEqual(float(disk.get("cy")), 9.5 * math.cos(angle))
+            self.assertAlmostEqual(float(follower.get("y")), float(disk.get("cy")) - float(disk.get("r")))
+            self.assertEqual(float(point.get("cx")), column)
+            self.assertAlmostEqual((309 - float(point.get("cy"))) / 10.2, 5 * (1 - math.cos(angle)))
+
     def test_karnaugh_permutation(self):
         for name in ("karnaugh-corners", "karnaugh-row"):
             with self.subTest(name=name):

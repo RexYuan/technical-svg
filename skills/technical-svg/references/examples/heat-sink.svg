@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="358" viewBox="0 0 360 358" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Six fins leave five internal passages · Air channels</title>
+  <desc id="desc">Six parallel fins are 2 mm thick with 4 mm clear gaps. With no margins the fin pack spans 32 mm. Air can travel along five internal channels.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--soft:#f5f8fc;--teal:#08786c;--steel:#d7e1ed;--metal:#adbed1}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--soft:#151e2c;--teal:#55d3bc;--steel:#2c3d54;--metal:#4f6580}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="358" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="extrusion">
+  <path d="M36.00 229.00L71.00 137.00L311.00 137.00L276.00 229.00Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M276.00 229.00L311.00 137.00L311.00 165.00L276.00 257.00Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <rect x="36" y="229" width="240" height="28" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M261.00 120.00L296.00 28.00L311.00 28.00L276.00 120.00Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M276.00 120.00L311.00 28.00L311.00 137.00L276.00 229.00Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <rect x="261" y="120" width="15" height="109" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M216.00 120.00L251.00 28.00L266.00 28.00L231.00 120.00Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M231.00 120.00L266.00 28.00L266.00 137.00L231.00 229.00Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <rect x="216" y="120" width="15" height="109" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M241 218l17 -44" fill="none" stroke="var(--teal)" stroke-width="2.6" marker-end="url(#tip-teal)"/>
+  <text x="246" y="283" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">5</text>
+  <path d="M171.00 120.00L206.00 28.00L221.00 28.00L186.00 120.00Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M186.00 120.00L221.00 28.00L221.00 137.00L186.00 229.00Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <rect x="171" y="120" width="15" height="109" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M196 218l17 -44" fill="none" stroke="var(--teal)" stroke-width="2.6" marker-end="url(#tip-teal)"/>
+  <text x="201" y="283" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">4</text>
+  <path d="M126.00 120.00L161.00 28.00L176.00 28.00L141.00 120.00Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M141.00 120.00L176.00 28.00L176.00 137.00L141.00 229.00Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <rect x="126" y="120" width="15" height="109" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M151 218l17 -44" fill="none" stroke="var(--teal)" stroke-width="2.6" marker-end="url(#tip-teal)"/>
+  <text x="156" y="283" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">3</text>
+  <path d="M81.00 120.00L116.00 28.00L131.00 28.00L96.00 120.00Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M96.00 120.00L131.00 28.00L131.00 137.00L96.00 229.00Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <rect x="81" y="120" width="15" height="109" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M106 218l17 -44" fill="none" stroke="var(--teal)" stroke-width="2.6" marker-end="url(#tip-teal)"/>
+  <text x="111" y="283" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">2</text>
+  <path d="M36.00 120.00L71.00 28.00L86.00 28.00L51.00 120.00Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M51.00 120.00L86.00 28.00L86.00 137.00L51.00 229.00Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <rect x="36" y="120" width="15" height="109" rx="0" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M61 218l17 -44" fill="none" stroke="var(--teal)" stroke-width="2.6" marker-end="url(#tip-teal)"/>
+  <text x="66" y="283" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <path d="M52 293v6H261v-6" fill="none" stroke="var(--teal)" stroke-width="1.45"/>
+  <text x="156.5" y="318" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">5 channels</text>
+  </g>
+</svg>

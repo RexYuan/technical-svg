@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="373" viewBox="0 0 360 373" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Four times the force, one quarter the stroke · Connected pistons</title>
+  <desc id="desc">Two pistons enclose an ideal incompressible fluid. With areas 1 and 4 cm², a 10 N input balances 40 N at the output. An input stroke of 20 mm pushes the output up 5 mm. Losses, weight and elevation effects are ignored.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--navy:#162e46;--steel:#d7e1ed;--metal:#adbed1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--navy:#1e3e62;--steel:#2c3d54;--metal:#4f6580}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="373" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="jack">
+  <path d="M42 148H96V251H216V175H320V297H42Z" fill="var(--ice)" stroke="none" stroke-width="0"/>
+  <path d="M42 101V297H320V112M96 101V251H216V112" fill="none" stroke="var(--ink)" stroke-width="4"/>
+  <rect x="42.0" y="131" width="54" height="17" rx="3" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="59" y="93" width="20" height="38" rx="1" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="45.239999999999995" y="86" width="47.52" height="9" rx="2" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M42.0 139h54" fill="none" stroke="var(--ink)" stroke-width="2"/>
+  <rect x="216.0" y="158" width="104" height="17" rx="3" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="258" y="120" width="20" height="38" rx="1" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="222.24" y="113" width="91.52" height="9" rx="2" fill="var(--navy)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M216.0 166h104" fill="none" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M69 46V85" fill="none" stroke="var(--blue)" stroke-width="2.7" marker-end="url(#tip-blue)"/>
+  <text x="69" y="32" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">10 N</text>
+  <path d="M268 111V48" fill="none" stroke="var(--teal)" stroke-width="2.7" marker-end="url(#tip-teal)"/>
+  <text x="268" y="32" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">40 N</text>
+  <text x="69" y="184" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1 cm²</text>
+  <text x="268" y="212" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">4 cm²</text>
+  <path d="M69 206V273H267V230" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  <text x="180" y="339" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Equal pressure · 10 N/cm²</text>
+  </g>
+</svg>

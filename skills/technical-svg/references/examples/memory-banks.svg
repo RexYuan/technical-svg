@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="350" viewBox="0 0 360 350" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Four words in parallel or four turns? · Bank address map</title>
+  <desc id="desc">Word address modulo four selects the bank. Each bank serves one word per cycle. Requests 0, 1, 2, 3 take one cycle. Requests 0, 4, 8, 12 all use bank 0 and take four cycles.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="350" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="banks">
+  <text x="180" y="31" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Bank number</text>
+  <text x="72" y="62" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <rect x="45.0" y="80" width="54" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="72" y="101" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <rect x="45.0" y="132" width="54" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="72" y="153" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">4</text>
+  <rect x="45.0" y="184" width="54" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="72" y="205" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">8</text>
+  <rect x="45.0" y="236" width="54" height="32" rx="4" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <text x="72" y="257" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">12</text>
+  <text x="144" y="62" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <rect x="117.0" y="80" width="54" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="144" y="101" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <rect x="117.0" y="132" width="54" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="144" y="153" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">5</text>
+  <rect x="117.0" y="184" width="54" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="144" y="205" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">9</text>
+  <rect x="117.0" y="236" width="54" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="144" y="257" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">13</text>
+  <text x="216" y="62" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <rect x="189.0" y="80" width="54" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="216" y="101" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">2</text>
+  <rect x="189.0" y="132" width="54" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="216" y="153" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">6</text>
+  <rect x="189.0" y="184" width="54" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="216" y="205" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">10</text>
+  <rect x="189.0" y="236" width="54" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="216" y="257" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">14</text>
+  <text x="288" y="62" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <rect x="261.0" y="80" width="54" height="32" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <text x="288" y="101" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="literal">3</text>
+  <rect x="261.0" y="132" width="54" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="288" y="153" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">7</text>
+  <rect x="261.0" y="184" width="54" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="288" y="205" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">11</text>
+  <rect x="261.0" y="236" width="54" height="32" rx="4" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <text x="288" y="257" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">15</text>
+  <rect x="37" y="73" width="286" height="46" rx="8" fill="none" stroke="var(--blue)" stroke-width="2.3"/>
+  <rect x="41" y="76" width="62" height="197" rx="8" fill="none" stroke="var(--teal)" stroke-width="2.3"/>
+  <text x="180" y="302" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Row 0  ·  four banks</text>
+  <text x="180" y="328" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Column 0  ·  one bank</text>
+  </g>
+</svg>

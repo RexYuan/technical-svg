@@ -48,4 +48,11 @@ Walk the [deadlock cycle](../../skills/technical-svg/references/examples/lock-cy
   <img src="../../skills/technical-svg/references/examples/lock-order.svg" width="360" alt="Both threads acquire one lock before either asks for the other.">
 </p>
 
+Watch the last stroke disappear from the [canvas](../../skills/technical-svg/references/examples/undo-canvas.svg) and find it in the [undo and redo stacks](../../skills/technical-svg/references/examples/undo-stacks.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/undo-canvas.svg" width="360" alt="Undo removes the line and leaves the square and circle. Redo restores the line.">
+  <img src="../../skills/technical-svg/references/examples/undo-stacks.svg" width="360" alt="The line moves from the top of the undo stack to the redo stack and back.">
+</p>
+
 [Back to top](#states-and-workflows) · [← SVG gallery](../../GALLERY.md#states-and-workflows) · [README](../../README.md)

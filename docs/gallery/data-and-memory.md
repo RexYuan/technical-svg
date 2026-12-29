@@ -58,4 +58,22 @@ Follow equal keys through a [stable merge](../../skills/technical-svg/references
   <img src="../../skills/technical-svg/references/examples/merge-cursors.svg" width="360" alt="When both keys are 4, the merge takes 4a from the left run first.">
 </p>
 
+Follow key 25 through a [right rotation](../../skills/technical-svg/references/examples/tree-rotation.svg). How does its parent change while the sorted order stays the same?
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/tree-rotation.svg" width="360" alt="Key 25 changes from the right child of 20 to the left child of 30 as 20 becomes the root.">
+</p>
+
+Which [route from S to T](../../skills/technical-svg/references/examples/shortest-path.svg) costs less than either two-hop path?
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/shortest-path.svg" width="360" alt="S to B to A to T costs 2 + 1 + 2 = 5. The two-hop routes cost 7 and 8.">
+</p>
+
+Find the one parent link that changes in a [union by size](../../skills/technical-svg/references/examples/union-by-size.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/union-by-size.svg" width="360" alt="D joins the larger tree under A. E still points to D. The new set has five members.">
+</p>
+
 [Back to top](#data-and-memory) · [← SVG gallery](../../GALLERY.md#data-and-memory) · [README](../../README.md)

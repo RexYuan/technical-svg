@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="370" viewBox="0 0 360 370" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Trace three cables through a crossover · Patch cords</title>
+  <desc id="desc">Three sources feed three inputs. The microphone goes to input 2, the keyboard to 3, and the guitar to 1. The blue and teal leads stay separate from the amber lead at the crossings.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--amber:#9a4b12;--steel:#d7e1ed;--metal:#adbed1}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--amber:#ffc07e;--steel:#2c3d54;--metal:#4f6580}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="370" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="patch">
+  <rect x="19" y="37" width="322" height="84" rx="8" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="30" cy="51" r="3" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="30" cy="107" r="3" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="330" cy="51" r="3" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="330" cy="107" r="3" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <text x="78" y="64" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Mic</text>
+  <text x="180" y="64" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Keys</text>
+  <text x="282" y="64" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Guitar</text>
+  <rect x="19" y="241" width="322" height="84" rx="8" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="30" cy="255" r="3" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="30" cy="311" r="3" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="330" cy="255" r="3" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <circle cx="330" cy="311" r="3" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <text x="78" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">1</text>
+  <text x="180" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">2</text>
+  <text x="282" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">3</text>
+  <path d="M78 91C78 196 180 169 180 270" fill="none" stroke="var(--paper)" stroke-width="14"/>
+  <path d="M78 91C78 196 180 169 180 270" fill="none" stroke="var(--blue)" stroke-width="7"/>
+  <circle cx="78" cy="91" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="78" cy="91" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="78" cy="91" r="8" fill="var(--blue)" stroke="var(--ink)" stroke-width="1.8"/>
+  <circle cx="180" cy="270" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="180" cy="270" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="180" cy="270" r="8" fill="var(--blue)" stroke="var(--ink)" stroke-width="1.8"/>
+  <path d="M180 91C180 196 282 169 282 270" fill="none" stroke="var(--paper)" stroke-width="14"/>
+  <path d="M180 91C180 196 282 169 282 270" fill="none" stroke="var(--teal)" stroke-width="7"/>
+  <circle cx="180" cy="91" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="180" cy="91" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="180" cy="91" r="8" fill="var(--teal)" stroke="var(--ink)" stroke-width="1.8"/>
+  <circle cx="282" cy="270" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="282" cy="270" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="282" cy="270" r="8" fill="var(--teal)" stroke="var(--ink)" stroke-width="1.8"/>
+  <path d="M282 91C282 196 78 169 78 270" fill="none" stroke="var(--paper)" stroke-width="14"/>
+  <path d="M282 91C282 196 78 169 78 270" fill="none" stroke="var(--amber)" stroke-width="7"/>
+  <circle cx="282" cy="91" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="282" cy="91" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="282" cy="91" r="8" fill="var(--amber)" stroke="var(--ink)" stroke-width="1.8"/>
+  <circle cx="78" cy="270" r="16" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="78" cy="270" r="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1.7"/>
+  <circle cx="78" cy="270" r="8" fill="var(--amber)" stroke="var(--ink)" stroke-width="1.8"/>
+  <text x="180" y="352" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Inputs · crossings stay separate</text>
+  </g>
+</svg>

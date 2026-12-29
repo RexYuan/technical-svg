@@ -46,4 +46,25 @@ Keep both keys upright when comparing the [connector faces](../../skills/technic
   <img src="../../skills/technical-svg/references/examples/connector-faces.svg" width="360" alt="Looking into the plug and socket reverses pins 1 and 2. Pin 3 stays centered.">
 </p>
 
+Find each [camera symbol](../../skills/technical-svg/references/examples/camera-icons.svg) on the [rear controls](../../skills/technical-svg/references/examples/camera-controls.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/camera-icons.svg" width="360" alt="A framed dot, split circle and segmented aperture distinguish focus, exposure and iris.">
+  <img src="../../skills/technical-svg/references/examples/camera-controls.svg" width="360" alt="Three rear buttons carry the same focus, exposure and iris symbols.">
+</p>
+
+Count the passages between the [heat sink fins](../../skills/technical-svg/references/examples/heat-sink.svg). Use the [end view](../../skills/technical-svg/references/examples/fin-spacing.svg) to check the overall width.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/heat-sink.svg" width="360" alt="Six fins form five internal air channels.">
+  <img src="../../skills/technical-svg/references/examples/fin-spacing.svg" width="360" alt="Six 2 mm fins and five 4 mm gaps span 32 mm.">
+</p>
+
+Find pin 7 on both [faces of a board header](../../skills/technical-svg/references/examples/header-faces.svg). Check its neighbors in the [odd row](../../skills/technical-svg/references/examples/header-pins.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/header-faces.svg" width="360" alt="Pin 7 moves from fourth from the left to second from the left when the board flips about its vertical axis.">
+  <img src="../../skills/technical-svg/references/examples/header-pins.svg" width="360" alt="The odd pins read 1, 3, 5, 7, 9 from above and 9, 7, 5, 3, 1 from below.">
+</p>
+
 [Back to top](#hardware-and-icons) · [← SVG gallery](../../GALLERY.md#hardware-and-icons) · [README](../../README.md)

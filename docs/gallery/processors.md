@@ -56,4 +56,17 @@ Find where a [four-byte load](../../skills/technical-svg/references/examples/cac
   <img src="../../skills/technical-svg/references/examples/cache-offsets.svg" width="360" alt="The offsets wrap from 7 to 0 when the line number advances.">
 </p>
 
+Compare a row and a column of [interleaved memory](../../skills/technical-svg/references/examples/memory-banks.svg). How many banks can serve each request group?
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/memory-banks.svg" width="360" alt="Words 0, 1, 2 and 3 use four banks. Words 0, 4, 8 and 12 all use bank 0.">
+</p>
+
+Locate chunk 7 in a [striped array](../../skills/technical-svg/references/examples/disk-striping.svg) and check the [quotient and remainder](../../skills/technical-svg/references/examples/stripe-lookup.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/disk-striping.svg" width="360" alt="The third stripe holds chunks 6, 7 and 8 on disks 0, 1 and 2 respectively.">
+  <img src="../../skills/technical-svg/references/examples/stripe-lookup.svg" width="360" alt="Dividing 7 by 3 gives stripe 2 with remainder 1, selecting disk 1.">
+</p>
+
 [Back to top](#processors) · [← SVG gallery](../../GALLERY.md#processors) · [README](../../README.md)

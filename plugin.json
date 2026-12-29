@@ -16,7 +16,7 @@
       "interface": {
         "displayName": "Technical SVG",
         "shortDescription": "Draw editable SVG diagrams",
-        "longDescription": "Turn a code path, state table or sketch into a diagram for a README, manual or interface. Follow a request across services, compare two layouts or check whether a numbered walkthrough matches the spec. Technical SVG includes 138 illustrated examples, from processor pipelines to circuits and moving mechanisms. It keeps labels editable and adapts drawings to light and dark backgrounds. The bundled structural checker uses Python 3. Side-by-side previews use Chrome or Chromium where available. Saving a new library reference requires a separate writable Git checkout.",
+        "longDescription": "Turn a code path, state table or sketch into a diagram for a README, manual or interface. Follow a request across services, compare two layouts or check whether a numbered walkthrough matches the spec. Technical SVG includes 173 illustrated examples, from processor pipelines to circuits and moving mechanisms. It keeps labels editable and adapts drawings to light and dark backgrounds. The bundled structural checker uses Python 3. Side-by-side previews use Chrome or Chromium where available. Saving a new library reference requires a separate writable Git checkout.",
         "developerName": "Rex Yuan",
         "category": "Developer Tools",
         "capabilities": ["Read", "Write"],

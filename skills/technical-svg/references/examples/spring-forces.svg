@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="370" viewBox="0 0 360 370" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two springs move together · Force versus extension</title>
+  <desc id="desc">A guided plate stretches two parallel linear springs by 4 mm each. At stiffnesses of 2 and 3 N/mm the springs carry 8 and 12 N, sharing the 20 N load. Both begin unstretched.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="370" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="force">
+  <text x="100" y="34" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Force (N)</text>
+  <path d="M52 55V296" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="52" y="317" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M112 55V296" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="112" y="317" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">1</text>
+  <path d="M172 55V296" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="172" y="317" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">2</text>
+  <path d="M232 55V296" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="232" y="317" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">3</text>
+  <path d="M292 55V296" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="292" y="317" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">4</text>
+  <path d="M52 296H292" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="31" y="301" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M52 200H292" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="31" y="205" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">8</text>
+  <path d="M52 152H292" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="31" y="157" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">12</text>
+  <path d="M52 56H292" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <text x="31" y="61" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">20</text>
+  <path d="M52 46V296H297" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <path d="M52 296L292 56" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
+  <circle cx="292" cy="56" r="4" fill="var(--ink)" stroke="none" stroke-width="1.6"/>
+  <text x="321" y="61" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">20 N</text>
+  <rect x="143.5" y="162.0" width="65" height="20" rx="2" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="176" y="177.0" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)" class="literal">Total</text>
+  <path d="M52 296L292 152" fill="none" stroke="var(--teal)" stroke-width="2.5"/>
+  <circle cx="292" cy="152" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="321" y="157" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">12 N</text>
+  <rect x="143.5" y="211.6" width="65" height="20" rx="2" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="176" y="226.6" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">3 N/mm</text>
+  <path d="M52 296L292 200" fill="none" stroke="var(--blue)" stroke-width="2.5"/>
+  <circle cx="292" cy="200" r="4" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="321" y="205" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">8 N</text>
+  <rect x="143.5" y="236.4" width="65" height="20" rx="2" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <text x="176" y="251.4" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">2 N/mm</text>
+  <text x="177" y="347" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Extension (mm)</text>
+  </g>
+</svg>

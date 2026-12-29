@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="367" viewBox="0 0 360 367" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Undo a stroke, then bring it back · Command stacks</title>
+  <desc id="desc">A drawing contains a square, then a circle, then a line. Undo removes the line and makes it available to redo. Redo restores the same line. No edit occurs in between.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--violet:#625c99;--lilac:#efedfa}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--violet:#c2bcff;--lilac:#282442}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="367" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="redo-stack">
+  <text x="100" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Undo stack</text>
+  <text x="274" y="33" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Redo stack</text>
+  <rect x="25" y="62" width="46" height="48" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(48 86) scale(0.82)">
+  <rect x="-16" y="-16" width="32" height="32" rx="3" fill="var(--ice)" stroke="var(--blue)" stroke-width="2.5"/>
+  </g>
+  <rect x="78" y="62" width="46" height="48" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(101 86) scale(0.82)">
+  <circle cx="0" cy="0" r="17" fill="var(--lilac)" stroke="var(--violet)" stroke-width="2.6"/>
+  </g>
+  <rect x="131" y="62" width="46" height="48" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(154 86) scale(0.61)">
+  <path d="M-26 22L29 -23" fill="none" stroke="var(--teal)" stroke-width="4"/>
+  </g>
+  <path d="M250 62h46v48h-46Z" fill="none" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M154 110Q154 140 185 140H243Q273 140 273 170" fill="none" stroke="var(--teal)" stroke-width="2.4" marker-end="url(#tip-teal)"/>
+  <text x="87" y="145" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Undo</text>
+  <rect x="25" y="170" width="46" height="48" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(48 194) scale(0.82)">
+  <rect x="-16" y="-16" width="32" height="32" rx="3" fill="var(--ice)" stroke="var(--blue)" stroke-width="2.5"/>
+  </g>
+  <rect x="78" y="170" width="46" height="48" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(101 194) scale(0.82)">
+  <circle cx="0" cy="0" r="17" fill="var(--lilac)" stroke="var(--violet)" stroke-width="2.6"/>
+  </g>
+  <path d="M131 170h46v48h-46Z" fill="none" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <rect x="250" y="170" width="46" height="48" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(273 194) scale(0.61)">
+  <path d="M-26 22L29 -23" fill="none" stroke="var(--teal)" stroke-width="4"/>
+  </g>
+  <path d="M273 218Q273 248 243 248H184Q154 248 154 278" fill="none" stroke="var(--teal)" stroke-width="2.4" marker-end="url(#tip-teal)"/>
+  <text x="87" y="253" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Redo</text>
+  <rect x="25" y="278" width="46" height="48" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(48 302) scale(0.82)">
+  <rect x="-16" y="-16" width="32" height="32" rx="3" fill="var(--ice)" stroke="var(--blue)" stroke-width="2.5"/>
+  </g>
+  <rect x="78" y="278" width="46" height="48" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(101 302) scale(0.82)">
+  <circle cx="0" cy="0" r="17" fill="var(--lilac)" stroke="var(--violet)" stroke-width="2.6"/>
+  </g>
+  <rect x="131" y="278" width="46" height="48" rx="4" fill="var(--soft)" stroke="var(--faint)" stroke-width="1.5"/>
+  <g transform="translate(154 302) scale(0.61)">
+  <path d="M-26 22L29 -23" fill="none" stroke="var(--teal)" stroke-width="4"/>
+  </g>
+  <path d="M250 278h46v48h-46Z" fill="none" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="180" y="351" text-anchor="middle" font-size="14" font-weight="500" fill="var(--edge)">Top of each stack at right</text>
+  </g>
+</svg>

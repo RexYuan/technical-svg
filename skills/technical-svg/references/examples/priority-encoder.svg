@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="340" viewBox="0 0 360 340" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two requests, one winning index · Input priority</title>
+  <desc id="desc">A four-input priority encoder selects the highest numbered active input. D3 through D0 read 0110. D2 wins over D1, so the two-bit output is 10 and valid is high.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--navy:#162e46;--white:#ffffff}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--navy:#1e3e62;--white:#ffffff}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-faint" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--faint)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="340" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="encoder">
+  <path d="M135 52L232 85V247L135 280Z" fill="var(--navy)" stroke="var(--blue)" stroke-width="2"/>
+  <text x="36" y="93" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">D3</text>
+  <circle cx="78" cy="88" r="15" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.9"/>
+  <text x="78" y="93" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M93 88H135" fill="none" stroke="var(--faint)" stroke-width="1.7" marker-end="url(#tip-faint)"/>
+  <text x="36" y="145" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">D2</text>
+  <circle cx="78" cy="140" r="15" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.9"/>
+  <text x="78" y="145" text-anchor="middle" font-size="16" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <path d="M93 140H135" fill="none" stroke="var(--teal)" stroke-width="3" marker-end="url(#tip-teal)"/>
+  <text x="36" y="197" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">D1</text>
+  <circle cx="78" cy="192" r="15" fill="var(--soft)" stroke="var(--blue)" stroke-width="1.9"/>
+  <text x="78" y="197" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)" class="literal">1</text>
+  <path d="M93 192H135" fill="none" stroke="var(--blue)" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+  <text x="36" y="249" text-anchor="middle" font-size="15" font-weight="600" fill="var(--edge)" class="literal">D0</text>
+  <circle cx="78" cy="244" r="15" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.9"/>
+  <text x="78" y="249" text-anchor="middle" font-size="16" font-weight="600" fill="var(--edge)" class="literal">0</text>
+  <path d="M93 244H135" fill="none" stroke="var(--faint)" stroke-width="1.7" marker-end="url(#tip-faint)"/>
+  <path d="M232 115H271" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <text x="295" y="120" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Y1</text>
+  <text x="329" y="120" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <path d="M232 167H271" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <text x="295" y="172" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Y0</text>
+  <text x="329" y="172" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">0</text>
+  <path d="M232 219H271" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <text x="295" y="224" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">Valid</text>
+  <text x="329" y="224" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)" class="literal">1</text>
+  <text x="182" y="146" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)" class="literal">4 → 2</text>
+  <text x="182" y="179" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)">Priority</text>
+  <text x="182" y="201" text-anchor="middle" font-size="15" font-weight="600" fill="var(--white)">encoder</text>
+  <text x="180" y="316" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">D3 has highest priority · D2 wins</text>
+  </g>
+</svg>
