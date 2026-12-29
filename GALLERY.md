@@ -2,13 +2,13 @@
 
 [← Back to technical-svg](README.md) · [Installation](README.md#install-in-codex) · [Design guide](skills/technical-svg/DESIGN.md)
 
-Each example name opens the editable SVG. Paired drawings show different ways to explain related ideas.
+Each example name opens the editable SVG. Start with [the original drawings](#the-uwu-display-originals) or jump to [general-purpose examples](#general-purpose-examples).
 
-[Display controls](#display-controls) · [Systems and routing](#systems-and-routing) · [States and workflows](#states-and-workflows) · [Data and memory](#data-and-memory) · [Signals and timing](#signals-and-timing) · [Hardware and icons](#hardware-and-icons)
+## The uwu-display originals
 
-## Display controls
+These four drawings come from [uwu-display](https://github.com/RexYuan/uwu-display), the project that inspired Technical SVG. A Mac and a Windows PC share one monitor. Two keys on a USB keypad select the computer, and the middle key puts the display to sleep or wakes it. The drawings trace a keypress from the keypad to the screen and show how to test every transition.
 
-These four drawings come from [uwu-display](https://github.com/RexYuan/uwu-display). The [text guide](skills/technical-svg/references/compact.md) covers the signal paths and every verification step on narrow screens.
+The [text guide](skills/technical-svg/references/compact.md) covers the signal paths and every verification step on narrow screens.
 
 Follow the [shared monitor architecture](skills/technical-svg/references/examples/architecture.svg) from either command source to the monitor. Each video cable ends at its own port.
 
@@ -34,7 +34,11 @@ Follow the blue numbers in the [verification walk](skills/technical-svg/referenc
   <img src="skills/technical-svg/references/examples/verify.svg" width="768" alt="Sixteen numbered transitions between four states start and end at mac:on. The outer arcs sleep the display and the inner arcs wake it.">
 </p>
 
-## Systems and routing
+## General-purpose examples
+
+[Systems and routing](#systems-and-routing) · [States and workflows](#states-and-workflows) · [Data and memory](#data-and-memory) · [Signals and timing](#signals-and-timing) · [Hardware and icons](#hardware-and-icons)
+
+### Systems and routing
 
 The [studio network](skills/technical-svg/references/examples/studio-network.svg) distinguishes wired and wireless links. In the [arrival stream](skills/technical-svg/references/examples/arrival-stream.svg), two subscribers receive the same event independently.
 
@@ -57,7 +61,7 @@ A hit in the [map tile cache](skills/technical-svg/references/examples/tile-cach
   <img src="skills/technical-svg/references/examples/release-gate.svg" width="360" alt="A successful test publishes the build. A failure leads to a fix and another push.">
 </p>
 
-## States and workflows
+### States and workflows
 
 Compare the return paths in [playback controls](skills/technical-svg/references/examples/playback-states.svg) and [seat reservations](skills/technical-svg/references/examples/reservation.svg). The ticket keeps its seat number as its status changes.
 
@@ -98,7 +102,7 @@ The [full export sequence](skills/technical-svg/references/examples/export.svg) 
   <img src="skills/technical-svg/references/examples/export.svg" width="640" alt="The client receives 202 Accepted before the worker requests a retry and acknowledges the second delivery.">
 </p>
 
-## Data and memory
+### Data and memory
 
 The [vector editor hierarchy](skills/technical-svg/references/examples/vector-types.svg) illustrates the differences between subclasses. The [library schema](skills/technical-svg/references/examples/library-schema.svg) connects matching keys directly.
 
@@ -128,7 +132,7 @@ The [address lookup](skills/technical-svg/references/examples/address-translatio
   <img src="skills/technical-svg/references/examples/memory-maps.svg" width="360" alt="Address 0x2A5 maps to 0x5A5 at the same depth within a 256-byte block.">
 </p>
 
-## Signals and timing
+### Signals and timing
 
 Read a bit on each rising edge in the [serial trace](skills/technical-svg/references/examples/serial-timing.svg). In the [request waterfall](skills/technical-svg/references/examples/request-waterfall.svg), use the shared time axis to see which operations overlap.
 
@@ -144,7 +148,7 @@ The [audio delay](skills/technical-svg/references/examples/parallel-delay.svg) l
   <img src="skills/technical-svg/references/examples/thermostat.svg" width="360" alt="The heater switches on at 19 °C and off at 21 °C. Between thresholds it keeps its prior state.">
 </p>
 
-## Hardware and icons
+### Hardware and icons
 
 Compare the [gear teeth](skills/technical-svg/references/examples/gear-reduction.svg) face on, then use the [angled shafts](skills/technical-svg/references/examples/gear-shafts.svg) to compare turns per second.
 
