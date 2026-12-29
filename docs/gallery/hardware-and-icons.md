@@ -15,6 +15,12 @@ The [transport controller](../../skills/technical-svg/references/examples/transp
   <img src="../../skills/technical-svg/references/examples/transport-controller.svg" width="360" alt="A USB-C port sits above the play, pause and stop keys.">
 </p>
 
+Follow the two highlighted bands on the [4 × 4 LED matrix](../../skills/technical-svg/references/examples/led-matrix.svg) to find the one active pixel.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/led-matrix.svg" width="360" alt="Only the LED at row R2 and column C3 is on. The other 15 are off.">
+</p>
+
 The [editor tools](../../skills/technical-svg/references/examples/tools.svg) share a stroke weight across three different silhouettes.
 
 <p align="center">

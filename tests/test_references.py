@@ -63,6 +63,38 @@ class ReferenceTests(unittest.TestCase):
         self.assertCountEqual(shown, [ROOT / "docs/download-preview.png" if p.name == "download.svg"
                                       else p for p in sources])
 
+    def test_led_matrix_selection(self):
+        matrix = ET.parse(REFS / "examples/led-matrix.svg")
+        columns = matrix.findall("{*}g[@id='columns']/{*}text")
+        self.assertEqual([c.text for c in columns], ["C1", "C2", "C3", "C4"])
+        self.assertEqual([c.text for c in columns if "selected" in c.get("class")], ["C3"])
+        positions = [c.get("x") for c in columns]
+        for i in range(1, 5):
+            row = matrix.find(f"{{*}}g[@id='R{i}']")
+            self.assertEqual("selected" in row.find("{*}text").get("class"), i == 2)
+            off = [lamp.get("x") for lamp in row.findall("{*}use[@href='#unlit']")]
+            self.assertCountEqual(off, [x for x in positions if i != 2 or x != positions[2]])
+        lit = matrix.find("{*}g[@id='R2']/{*}g[@id='R2-C3']")
+        self.assertEqual(lit.get("transform"), f"translate({positions[2]} 0)")
+        self.assertEqual(len(matrix.findall(".//{*}circle[@class='lit']")), 1)
+        self.assertIsNotNone(lit.find("{*}circle[@class='lit']"))
+
+    def test_audio_loop_selection(self):
+        loop = ET.parse(REFS / "examples/loop-selection.svg")
+        track = loop.find("{*}g[@id='recording']/{*}rect[@class='track']")
+        beat = int(track.get("width")) // 8
+        start = int(track.get("x")) + 2 * beat
+        excerpt = loop.find("{*}defs/{*}g[@id='beats-3-4']/{*}rect")
+        self.assertEqual(int(excerpt.get("width")), 2 * beat)
+        labels = loop.findall("{*}defs/{*}g[@id='numbers']/{*}text")
+        self.assertEqual([t.text for t in labels], ["3", "4"])
+        for name, copies in [("recording", 1), ("playback", 3)]:
+            group = loop.find(f"{{*}}g[@id='{name}']")
+            for ref in ("beats-3-4", "numbers"):
+                uses = group.findall(f".//{{*}}use[@href='#{ref}']")
+                self.assertEqual([int(u.get("x")) for u in uses],
+                                 [start + 2 * beat * i for i in range(copies)])
+
     def test_round_robin(self):
         queue = ET.parse(REFS / "examples/ready-queue.svg")
         timeline = ET.parse(REFS / "examples/round-robin.svg")

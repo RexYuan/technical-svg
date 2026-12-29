@@ -16,6 +16,12 @@ The [audio delay](../../skills/technical-svg/references/examples/parallel-delay.
   <img src="../../skills/technical-svg/references/examples/thermostat.svg" width="360" alt="The heater switches on at 19 °C and off at 21 °C. Between thresholds it keeps its prior state.">
 </p>
 
+Find beats 3 and 4 in the original recording, then follow the [audio loop selection](../../skills/technical-svg/references/examples/loop-selection.svg) into playback. The same two waveform peaks recur in each pass.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/loop-selection.svg" width="360" alt="The eight-beat recording stays intact while playback repeats beats 3 and 4 three times in order.">
+</p>
+
 Read the [encoder channels](../../skills/technical-svg/references/examples/encoder-phases.svg) in time order, then walk the [state ring](../../skills/technical-svg/references/examples/encoder-states.svg) forward and backward.
 
 <p align="center">

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="388" viewBox="0 0 360 388"
+     role="img" aria-labelledby="matrix-title" aria-describedby="matrix-description">
+  <title id="matrix-title">Selecting one pixel on a 4 × 4 LED matrix</title>
+  <desc id="matrix-description">Rows R1 to R4 run from top to bottom. Columns C1 to C4 run from left to right. The second row and third column are selected. Only the LED at their intersection is on. The other 15 are off.</desc>
+  <defs>
+    <style>
+      text { text-anchor: middle; fill: #18293c; font: 500 15px 'Helvetica Neue', Arial, sans-serif }
+      .axis { font: 600 16px ui-monospace, Menlo, Consolas, monospace; letter-spacing: -.2px }
+      .paper { fill: #fff }
+      .rim { fill: #90a2b8 }
+      .face { fill: #f7f9fc; stroke: #90a2b8; stroke-width: 1.5 }
+      .band { fill: #e2ecff; stroke: #2655bf; stroke-width: 1.5 }
+      .pointer { fill: #2655bf }
+      .selected { fill: #fff }
+      .off { fill: #fff; stroke: #708097; stroke-width: 1.75 }
+      .lit { fill: #08786c }
+      .rays { fill: none; stroke: #08786c; stroke-width: 2.5; stroke-linecap: round }
+      .status { fill: #fff; font-size: 13px; font-weight: 700 }
+      @media (prefers-color-scheme: dark) {
+        text { fill: #edf3fa }
+        .paper { fill: #0d1117 }
+        .rim { fill: #52617a }
+        .face { fill: #151e2c; stroke: #7088a4 }
+        .band { fill: #1a355d; stroke: #9abaff }
+        .pointer { fill: #9abaff }
+        .selected { fill: #0b2046 }
+        .off { fill: #0d1117; stroke: #9eb1c9 }
+        .lit { fill: #55d3bc }
+        .rays { stroke: #55d3bc }
+        .status { fill: #103430 }
+      }
+    </style>
+    <circle id="unlit" class="off" r="16"/>
+    <path id="tab" class="pointer" d="M-15 -16H15Q20 -16 20 -11V11Q20 16 15 16H6L0 23L-6 16H-15Q-20 16 -20 11V-11Q-20 -16 -15 -16Z"/>
+  </defs>
+  <rect class="paper" width="360" height="388"/>
+  <g id="module">
+    <rect class="rim" x="60" y="64" width="280" height="280" rx="16"/>
+    <rect class="face" x="60" y="60" width="280" height="280" rx="16"/>
+  </g>
+  <g id="selection">
+    <!-- A single outline leaves the common cell open. -->
+    <path class="band" d="M216 72H248Q256 72 256 80V144H320Q328 144 328 152V184Q328 192 320 192H256V320Q256 328 248 328H216Q208 328 208 320V192H80Q72 192 72 184V152Q72 144 80 144H208V80Q208 72 216 72Z"/>
+    <use href="#tab" x="232" y="28"/>
+    <use href="#tab" transform="translate(28 168) rotate(-90)"/>
+  </g>
+  <g id="columns">
+    <text class="axis" x="104" y="34">C1</text>
+    <text class="axis" x="168" y="34">C2</text>
+    <text class="axis selected" x="232" y="34">C3</text>
+    <text class="axis" x="296" y="34">C4</text>
+  </g>
+  <g id="R1" transform="translate(0 104)">
+    <text class="axis" x="28" y="6">R1</text>
+    <use href="#unlit" x="104"/>
+    <use href="#unlit" x="168"/>
+    <use href="#unlit" x="232"/>
+    <use href="#unlit" x="296"/>
+  </g>
+  <g id="R2" transform="translate(0 168)">
+    <text class="axis selected" x="28" y="6">R2</text>
+    <use href="#unlit" x="104"/>
+    <use href="#unlit" x="168"/>
+    <g id="R2-C3" transform="translate(232 0)">
+      <circle class="lit" r="16"/>
+      <path class="rays" d="M0 -21V-27M15 -15L19 -19M21 0H27M15 15L19 19M0 21V27M-15 15L-19 19M-21 0H-27M-15 -15L-19 -19"/>
+      <text class="status" y="4.5">ON</text>
+    </g>
+    <use href="#unlit" x="296"/>
+  </g>
+  <g id="R3" transform="translate(0 232)">
+    <text class="axis" x="28" y="6">R3</text>
+    <use href="#unlit" x="104"/>
+    <use href="#unlit" x="168"/>
+    <use href="#unlit" x="232"/>
+    <use href="#unlit" x="296"/>
+  </g>
+  <g id="R4" transform="translate(0 296)">
+    <text class="axis" x="28" y="6">R4</text>
+    <use href="#unlit" x="104"/>
+    <use href="#unlit" x="168"/>
+    <use href="#unlit" x="232"/>
+    <use href="#unlit" x="296"/>
+  </g>
+  <text x="180" y="372">Only the LED where R2 and C3 meet lights up.</text>
+</svg>

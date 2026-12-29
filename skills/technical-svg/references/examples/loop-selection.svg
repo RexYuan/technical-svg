@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="268" viewBox="0 0 360 268"
+     role="img" aria-labelledby="title" aria-describedby="description">
+  <title id="title">Loop Selection</title>
+  <desc id="description">The original eight-beat recording stays unchanged. The highlighted waveform for beats 3 and 4 plays three times in succession, in the order 3, 4, 3, 4, 3, 4.</desc>
+  <defs>
+    <style>
+      text { font: 600 15px 'Helvetica Neue', Arial, sans-serif; fill: #18293c }
+      .paper { fill: #fff }
+      .track { fill: #f7f9fc; stroke: #90a2b8; stroke-width: 1.4 }
+      .grid { stroke: #90a2b8; stroke-width: 1; opacity: .55 }
+      .beat { font: 600 14px ui-monospace, Menlo, Consolas, monospace; text-anchor: middle }
+      .detail { font: 500 14px 'Helvetica Neue', Arial, sans-serif; fill: #374b61 }
+      .wave { stroke: #374b61; stroke-width: 1.6 }
+      .selected { fill: #2655bf }
+      .excerpt { stroke: #2655bf; stroke-width: 1.6 }
+      .region { fill: #e9f0ff; stroke: #2655bf; stroke-width: 1.8 }
+      @media (prefers-color-scheme: dark) {
+        text { fill: #edf3fa }
+        .paper { fill: #0d1117 }
+        .track { fill: #151e2c; stroke: #7088a4 }
+        .grid { stroke: #7088a4 }
+        .detail { fill: #cbd8eb }
+        .wave { stroke: #afc1d5 }
+        .selected { fill: #9abaff }
+        .excerpt { stroke: #9abaff }
+        .region { fill: #1a2f53; stroke: #9abaff }
+      }
+    </style>
+    <!-- The same two beats occupy exactly 80 units in both tracks. -->
+    <g id="beats-3-4">
+      <rect class="region" width="80" height="56" y="-28"/>
+      <path class="grid" d="M40 -28v56"/>
+      <g class="excerpt">
+        <path d="M1 -2v4 M3 -9v18 M5 -21v42 M7 -16v32 M9 -19v38 M11 -12v24 M13 -13v26 M15 -10v20 M17 -7v14 M19 -9v18 M21 -6v12 M23 -5v10 M25 -5v10 M27 -4v8 M29 -2v4 M31 -4v8 M33 -2v4 M35 -2v4 M37 -1v2 M39 -1v2"/>
+        <path d="M41 -2v4 M43 -5v10 M45 -8v16 M47 -5v10 M49 -6v12 M51 -4v8 M53 -2v4 M55 -1v2 M57 -2v4 M59 -3v6 M61 -6v12 M63 -10v20 M65 -15v30 M67 -11v22 M69 -13v26 M71 -8v16 M73 -6v12 M75 -4v8 M77 -3v6 M79 -2v4"/>
+      </g>
+    </g>
+    <g id="numbers" class="selected">
+      <text class="beat selected" x="20">3</text>
+      <text class="beat selected" x="60">4</text>
+    </g>
+  </defs>
+  <rect class="paper" width="360" height="268"/>
+  <g id="recording">
+    <text x="20" y="24">Original recording</text>
+    <text class="detail" x="340" y="24" text-anchor="end">Unchanged</text>
+    <g transform="translate(0 51)">
+      <text class="beat" x="40">1</text>
+      <text class="beat" x="80">2</text>
+      <use href="#numbers" x="100"/>
+      <text class="beat" x="200">5</text>
+      <text class="beat" x="240">6</text>
+      <text class="beat" x="280">7</text>
+      <text class="beat" x="320">8</text>
+    </g>
+    <rect class="track" x="20" y="60" width="320" height="56" rx="4"/>
+    <path class="grid" d="M60 60v56M220 60v56M260 60v56M300 60v56"/>
+    <g class="wave" transform="translate(0 88)">
+      <path d="M21 -3v6 M23 -7v14 M25 -14v28 M27 -10v20 M29 -8v16 M31 -11v22 M33 -7v14 M35 -6v12 M37 -4v8 M39 -3v6 M41 -2v4 M43 -5v10 M45 -7v14 M47 -6v12 M49 -4v8 M51 -3v6 M53 -2v4 M55 -1v2 M57 -2v4 M59 -1v2"/>
+      <path d="M61 -2v4 M63 -5v10 M65 -8v16 M67 -6v12 M69 -4v8 M71 -6v12 M73 -3v6 M75 -3v6 M77 -2v4 M79 -1v2 M81 -5v10 M83 -9v18 M85 -7v14 M87 -10v20 M89 -8v16 M91 -6v12 M93 -4v8 M95 -5v10 M97 -2v4 M99 -1v2"/>
+      <path d="M181 -3v6 M183 -8v16 M185 -12v24 M187 -9v18 M189 -10v20 M191 -8v16 M193 -6v12 M195 -5v10 M197 -4v8 M199 -4v8 M201 -5v10 M203 -3v6 M205 -2v4 M207 -3v6 M209 -2v4 M211 -1v2 M213 -1v2 M215 -2v4 M217 -1v2 M219 -1v2"/>
+      <path d="M221 -2v4 M223 -3v6 M225 -5v10 M227 -7v14 M229 -9v18 M231 -7v14 M233 -9v18 M235 -5v10 M237 -3v6 M239 -2v4 M241 -4v8 M243 -6v12 M245 -4v8 M247 -3v6 M249 -3v6 M251 -2v4 M253 -1v2 M255 -2v4 M257 -1v2 M259 -1v2"/>
+      <path d="M261 -2v4 M263 -12v24 M265 -17v34 M267 -13v26 M269 -16v32 M271 -10v20 M273 -7v14 M275 -8v16 M277 -5v10 M279 -4v8 M281 -7v14 M283 -6v12 M285 -4v8 M287 -4v8 M289 -3v6 M291 -2v4 M293 -2v4 M295 -1v2 M297 -2v4 M299 -1v2"/>
+      <path d="M301 -2v4 M303 -3v6 M305 -5v10 M307 -7v14 M309 -8v16 M311 -6v12 M313 -5v10 M315 -3v6 M317 -2v4 M319 -4v8 M321 -9v18 M323 -10v20 M325 -8v16 M327 -6v12 M329 -5v10 M331 -4v8 M333 -2v4 M335 -2v4 M337 -1v2 M339 -1v2"/>
+    </g>
+    <use href="#beats-3-4" x="100" y="88"/>
+    <path class="selected" d="M99 54h9l-9 10zM181 54h-9l9 10z"/>
+  </g>
+  <g id="loop-selection">
+    <path class="excerpt" d="M140 116v43"/>
+    <path class="selected" d="M135 157h10l-5 10z"/>
+    <text class="selected" x="156" y="147">Loop Selection × 3</text>
+  </g>
+  <g id="playback">
+    <path class="selected" d="M47 182l16 10-16 10z"/>
+    <text x="55" y="221" text-anchor="middle">Playback</text>
+    <use href="#beats-3-4" x="100" y="200"/>
+    <use href="#beats-3-4" x="180" y="200"/>
+    <use href="#beats-3-4" x="260" y="200"/>
+    <use href="#numbers" x="100" y="250"/>
+    <use href="#numbers" x="180" y="250"/>
+    <use href="#numbers" x="260" y="250"/>
+  </g>
+</svg>

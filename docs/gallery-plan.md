@@ -32,9 +32,11 @@ The 38 original SVGs cover 33 scenarios. A plus sign joins files that count toge
 | Technical illustration and icons | 2 | 4 | 2 | tools, download |
 | **Total** | **33** | **100** | **67** | |
 
-## Accepted work · 25–60
+## Accepted work · 25–60 and standalone examples
 
-**102 files cover 69 scenarios.** The remaining shortfalls total 31. The combined slider-crank replaces both earlier alternatives. Only the separate robot poses were selected for scenario 33.
+**104 files cover 71 scenarios.** The remaining shortfalls total 29. The LED matrix and audio loop each count once under their file stems, outside the numbered reviews.
+
+The combined slider-crank replaces both earlier alternatives. Only the separate robot poses were selected for scenario 33.
 
 | Discipline | Accepted IDs | Covered | Still needed |
 | --- | --- | ---: | ---: |
@@ -45,9 +47,9 @@ The 38 original SVGs cover 33 scenarios. A plus sign joins files that count toge
 | Digital electronics | 27A + 27B, 36A + 36B, 43A + 43B, 44A | 5 | 5 |
 | Electrical engineering | 25A + 25B, 26A + 26B, 35A + 35B, 41B, 42B, 50A, 53A + 53B | 7 | 3 |
 | Mechanical engineering | 30C, 31A + 31B, 34A + 34B, 45A + 45B, 52A + 52B, 60A + 60B | 8 | 2 |
-| Embedded systems and hardware | 32A + 32B, 37A + 37B, 49A | 5 | 3 |
+| Embedded systems and hardware | 32A + 32B, 37A + 37B, 49A, `led-matrix` | 6 | 2 |
 | Control systems and robotics | 33B, 51A + 51B | 3 | 3 |
-| Mathematics and signal processing | 38A + 38B, 54A + 54B, 55A + 55B | 4 | 2 |
+| Mathematics and signal processing | 38A + 38B, 54A + 54B, 55A + 55B, `loop-selection` | 5 | 1 |
 | Developer workflows | — | 4 | 0 |
 | Technical illustration and icons | — | 2 | 2 |
 
@@ -93,12 +95,16 @@ Start with “Use $technical-svg to draw…” and the subject below. Include th
 | 58 | CPU scheduling | A, B and C arrive together in that order needing 5, 3 and 1 ms. With a 2 ms quantum and no switching overhead, C finishes at 5 ms, B at 8 ms and A at 9 ms. |
 | 59 | Network recovery | Frames 1, 2 and 3 are sent in order. Frame 2 is lost. The receiver delivers 1, holds 3 and delivers 2 then 3 when the retry arrives. Acknowledgments are omitted. |
 | 60 | Precision measurement | Ten vernier divisions span nine millimeters. The zero is 0.4 mm past 12 mm and mark 4 aligns at 16 mm. The measured length is 12.4 mm. |
+| [led-matrix](../skills/technical-svg/references/examples/led-matrix.svg) | LED matrix addressing | Select R2 and C3 on a 4 × 4 display. Only their intersection lights up. Check all 15 other LEDs. |
+| [loop-selection](../skills/technical-svg/references/examples/loop-selection.svg) | Audio selection and playback | Keep all eight source beats intact. Repeat beats 3 and 4 three times at their original spacing. |
 
 ## Next review · 61–80
 
 Compare copy-on-write, interrupt handling, cache line boundaries, deadlock, stable merge, tree rotation, token buckets, a latch, logic simplification and a shift register.
 
 Then compare a transformer, filter response, rack and pinion, a lead screw, switch debounce, a seven-segment display, overshoot, coordinate frames, convolution and connector illustrations. Drafts count only after selection.
+
+If all 20 scenarios earn a selection, coverage will reach 91. Switch debounce and the seven-segment display would complete embedded systems and hardware. Convolution would complete mathematics and signal processing. The rack and pinion and the lead screw would complete mechanical engineering.
 
 ## Review and publication
 

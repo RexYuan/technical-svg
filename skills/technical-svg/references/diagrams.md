@@ -70,6 +70,7 @@ The [640 px export](examples/export.svg) uses solid calls and dashed replies. Th
 
 ## Signals and feedback
 
+- In the [audio loop](examples/loop-selection.svg), keep the full recording visible and align the first playback beat with the start of the selection. Define the excerpt once and reuse its waveform and beat labels at the same scale for each pass. Here three copies of beats 3 and 4 occupy exactly six beats.
 - In the [parallel delay](examples/parallel-delay.svg), trace the direct path and the send into the summing point. The delay is fully wet, so the original pulse appears only once in the mix. Read down each time guide to check that the three fading echoes keep their timing and amplitude. The spacing is illustrative.
 - In the [thermostat trace](examples/thermostat.svg), the heater starts off. It switches on at 19 °C at minutes 2 and 10 and off at 21 °C at minute 6. Follow the trace through 20 °C in both directions. The heater stays on while warming and off while cooling. Use the system’s actual thresholds and initial state when drawing a different controller.
 

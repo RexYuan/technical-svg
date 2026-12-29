@@ -31,6 +31,8 @@ Read the physical layout from the supplied device, photos or specifications. Pre
 
 In the [transport controller](examples/transport-controller.svg), align each key, leader and action on one vertical axis. Trace the connector separately from the controls. Preserve the device’s physical ordering and use the symbols that match its bindings.
 
+For a [matrix display](examples/led-matrix.svg), align the row and column pointers with the cell centers. Merge the selection bands into one outline so the crossing stays clear. Here only R2–C3 carries rays and an ON label. Check the other cells along both bands remain off.
+
 The [exploded drive](examples/drive-exploded.svg) shows how the cover, board and base align. Use the same projection for every layer and check the mounting holes. The [orthographic parts view](examples/drive-parts.svg) makes individual outlines and connector positions easier to compare. Keep the same components and labeling order in both views.
 
 For rotating parts, lay out the [gear pair face on](examples/gear-reduction.svg) before drawing the [angled shafts](examples/gear-shafts.svg). Space the centers by the sum of the pitch radii and turn one gear so its teeth meet gaps in the other. Check the opposing arrows on these external gears. Here 12 teeth at two turns per second and 24 teeth at one turn per second both pass 24 teeth per second at the mesh. Use the actual counts and rates for a new mechanism.

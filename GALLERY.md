@@ -2,7 +2,7 @@
 
 [← Back to technical-svg](README.md) · [Installation](README.md#install-in-codex) · [Design guide](skills/technical-svg/DESIGN.md)
 
-Explore **102 illustrations across 69 scenarios**. Each example name opens the editable SVG. Start with [the original drawings](#the-uwu-display-originals) or jump to [general-purpose examples](#general-purpose-examples).
+Explore **104 illustrations across 71 scenarios**. Each example name opens the editable SVG. Start with [the original drawings](#the-uwu-display-originals) or jump to [general-purpose examples](#general-purpose-examples).
 
 ## The uwu-display originals
 
@@ -80,7 +80,7 @@ Trace current, voltage and logic through real symbols. **[Browse all 17 illustra
 
 ### Signals and timing
 
-Read waveforms, sampling events, thresholds and averages. **[Browse all 14 illustrations →](docs/gallery/signals-and-timing.md)**
+Read waveforms, audio loops, sampling events, thresholds and averages. **[Browse all 15 illustrations →](docs/gallery/signals-and-timing.md)**
 
 <p align="center">
   <a href="docs/gallery/signals-and-timing.md"><img src="skills/technical-svg/references/examples/uart-frame.svg" width="360" alt="Between a low start and high stop, 11001010 in transmission order encodes 0x53 least significant bit first."></a>
@@ -96,7 +96,7 @@ Inspect motion, dimensions, load paths and assemblies. **[Browse all 18 illustra
 
 ### Hardware and icons
 
-Explore board layers, controls and small interface symbols. **[Browse all 5 illustrations →](docs/gallery/hardware-and-icons.md)**
+Explore board layers, LED matrices, controls and small interface symbols. **[Browse all 6 illustrations →](docs/gallery/hardware-and-icons.md)**
 
 <p align="center">
   <a href="docs/gallery/hardware-and-icons.md"><img src="skills/technical-svg/references/examples/via-section.svg" width="360" alt="Section A–A shows plating on the wall of a drilled opening between two copper layers."></a>
