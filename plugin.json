@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "technical-svg",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Draw and review editable SVG diagrams, technical illustrations and icons from code, specifications and sketches.",
   "author": {
     "name": "Rex Yuan",

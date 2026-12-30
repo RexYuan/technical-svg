@@ -15,9 +15,35 @@ CODEX_PLUGIN_TESTS=1 SVG_BROWSER_TESTS=1 python3 -m unittest discover -s tests -
 
 The build prints the ZIP path. The installation test creates a temporary marketplace and a separate Codex home, installs the package, validates the installed examples and renders the shared monitor. It leaves the active installation alone. The standard test suite also runs without Codex or Chrome when the two flags are omitted.
 
-## Publish to Rex Yuan’s marketplace
+## Publish each release to GitHub and Rex Yuan’s marketplace
 
-Push the tested release to GitHub. In [RexYuan/skills](https://github.com/RexYuan/skills), set `source.sha` for `technical-svg` in [marketplace.json](https://github.com/RexYuan/skills/blob/main/.agents/plugins/marketplace.json) to the full release commit ID. Run the marketplace installation check before pushing the catalog change. After publishing, repeat the check against the public marketplace.
+Use this sequence for every version. Ordinary pushes to main leave the marketplace pin unchanged. Start from a clean, tested release commit on main with [RexYuan/skills](https://github.com/RexYuan/skills) checked out alongside this repository.
+
+1. Build the ZIP and run the full tests above against the release commit. Publish that exact commit and attach its package. Review the generated notes or supply your own.
+
+```sh
+version=$(python3 -c 'import json; print(json.load(open("plugin.json"))["version"])')
+tag="v$version"
+sha=$(git rev-parse HEAD)
+git tag -a "$tag" "$sha" -m "Technical SVG $tag"
+git push --atomic origin main "refs/tags/$tag"
+gh release create "$tag" "dist/technical-svg-$version.zip" --verify-tag --title "Technical SVG $tag" --generate-notes
+echo "$sha"
+```
+
+2. In the marketplace [catalog](https://github.com/RexYuan/skills/blob/main/.agents/plugins/marketplace.json), set the Technical SVG entry’s `source.sha` to the printed commit ID. Keep other entries unchanged. Continue in the same shell, stopping on any failure.
+
+```sh
+cd ../skills
+python3 scripts/check_install.py
+git diff -- .agents/plugins/marketplace.json
+git add .agents/plugins/marketplace.json
+git commit -m "Publish technical-svg $tag"
+git push origin main
+python3 scripts/check_install.py --published
+```
+
+3. Confirm both install checks report the expected version and full commit ID. If the public check fails, investigate the catalog and restore the previous working pin if needed. Leave published tags in place.
 
 ## Submit for OpenAI review
 
