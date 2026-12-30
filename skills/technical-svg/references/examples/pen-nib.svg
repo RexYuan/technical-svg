@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="358" viewBox="0 0 360 358" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">How does ink reach the paper? · Tines and slit</title>
+  <desc id="desc">The slit runs from the breather hole to the point between the two tines. The pen leaves a blue ink stroke.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--amber:#9a4b12;--sand:#fff2dc;--navy:#162e46;--steel:#d7e1ed;--brass:#f9cf81;--bronze:#edaf53;--dark:#536e8d;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--amber:#ffc07e;--sand:#412b19;--navy:#1e3e62;--steel:#2c3d54;--brass:#946327;--bronze:#74481e;--dark:#7390b1;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="358" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="ink-on-paper">
+  <path d="M22 286H338M22 320H338" fill="none" stroke="var(--steel)" stroke-width="1.15"/>
+  <path d="M111 285L107 285C65 333 20 312 44 287C86 244 117 340 184 305Q213 292 255 301C203 287 182 319 148 305C107 290 68 259 42 285C12 316 67 344 114 284Z" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g id="pen">
+  <g transform="translate(111 288) rotate(34)">
+  <path d="M-5 -5C-21 -58 -48 -85 -72 -111Q-44 -146 -44 -218Q0 -227 44 -218Q44 -146 72 -111C48 -85 21 -58 5 -5Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.9"/>
+  <g transform="scale(1 1)">
+  <path d="M61 -111Q33 -152 35 -216L43 -217Q44 -148 71 -111Q27 -63 7 -15Q33 -80 61 -111Z" fill="var(--bronze)" stroke="none" stroke-width="1.6"/>
+  <path d="M10 -36Q29 -86 56 -111Q31 -146 31 -206" fill="none" stroke="var(--sand)" stroke-width="3"/>
+  <path d="M10 -107Q41 -94 44 -111Q44 -119 34 -116Q30 -112 36 -110M42 -128Q35 -147 15 -143Q7 -141 10 -135Q19 -129 25 -140" fill="none" stroke="var(--amber)" stroke-width="1.5"/>
+  </g>
+  <g transform="scale(-1 1)">
+  <path d="M61 -111Q33 -152 35 -216L43 -217Q44 -148 71 -111Q27 -63 7 -15Q33 -80 61 -111Z" fill="var(--bronze)" stroke="none" stroke-width="1.6"/>
+  <path d="M10 -36Q29 -86 56 -111Q31 -146 31 -206" fill="none" stroke="var(--sand)" stroke-width="3"/>
+  <path d="M10 -107Q41 -94 44 -111Q44 -119 34 -116Q30 -112 36 -110M42 -128Q35 -147 15 -143Q7 -141 10 -135Q19 -129 25 -140" fill="none" stroke="var(--amber)" stroke-width="1.5"/>
+  </g>
+  <path d="M0 -194L14 -169L0 -151L-14 -169Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M0 -183L5 -169L0 -161L-5 -169Z" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <path d="M0 -93V-3" fill="none" stroke="var(--blue)" stroke-width="2.7"/>
+  <circle cx="0" cy="-93" r="9" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="0" cy="-93" r="5" fill="var(--navy)" stroke="none" stroke-width="1.6"/>
+  <path d="M-1 0Q-11 -2 -5 -11H5Q11 -2 1 0Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M0 -11V0" fill="none" stroke="var(--blue)" stroke-width="2.3"/>
+  <path d="M-47 -209Q0 -195 47 -209L53 -276Q0 -290 -53 -276Z" fill="var(--deep)" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M-48 -219Q0 -205 48 -219L49 -228Q0 -214 -49 -228Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M-39 -239L-42 -270" fill="none" stroke="var(--dark)" stroke-width="4"/>
+  </g>
+  </g>
+  <path d="M163 211L110 123H98" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="163" cy="211" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="92" y="128" text-anchor="end" font-size="14" font-weight="600" fill="var(--amber)">Breather</text>
+  <path d="M132 257L218 268H230" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="132" cy="257" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="236" y="273" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Slit</text>
+  <path d="M177 223L252 193H264" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="177" cy="223" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="270" y="198" text-anchor="start" font-size="14" font-weight="600" fill="var(--amber)">Tine</text>
+</svg>

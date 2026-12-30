@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="372" viewBox="0 0 360 372" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">What does a quarter turn change? · Lever and ports</title>
+  <desc id="desc">Looking down, the lever follows the bore. With the handle in line, the passage connects both ports. Turned across the pipe, the ball stops the flow.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--tin:#edf2f8;--sky:#bfd5ff;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--tin:#233244;--sky:#294b86;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="372" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="open" transform="translate(164 83)">
+  <path d="M-119 -29H-77Q-56 -29 -49 -43C-24 -70 24 -70 49 -43Q56 -29 77 -29H119V29H77Q56 29 49 43C24 70 -24 70 -49 43Q-56 29 -77 29H-119Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.7"/>
+  <g transform="scale(1 1)">
+  <rect x="107" y="-41" width="14" height="82" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="94" y="-37" width="13" height="74" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="45" y="-30" width="15" height="60" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <circle cx="114" cy="-34" r="3.8" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M115.62 -34.00L114.81 -32.59L113.19 -32.59L112.38 -34.00L113.19 -35.41L114.81 -35.41Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="114" cy="34" r="3.8" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M115.62 34.00L114.81 35.41L113.19 35.41L112.38 34.00L113.19 32.59L114.81 32.59Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  </g>
+  <g transform="scale(-1 1)">
+  <rect x="107" y="-41" width="14" height="82" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="94" y="-37" width="13" height="74" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="45" y="-30" width="15" height="60" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <circle cx="114" cy="-34" r="3.8" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M115.62 -34.00L114.81 -32.59L113.19 -32.59L112.38 -34.00L113.19 -35.41L114.81 -35.41Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="114" cy="34" r="3.8" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M115.62 34.00L114.81 35.41L113.19 35.41L112.38 34.00L113.19 32.59L114.81 32.59Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  </g>
+  <circle cx="0" cy="0" r="47" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.8"/>
+  <path d="M-138 -15H138V15H-138" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M-127 0h62" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  <path d="M65 0h62" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  </g>
+  <g transform="translate(164 83) rotate(0) scale(1)">
+  <path d="M-106 -10H0A10 10 0 0 1 0 10H-106Z" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M-47 0H-14" fill="none" stroke="var(--sky)" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <circle cx="0" cy="0" r="8" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M4.06 0.00L2.03 3.52L-2.03 3.52L-4.06 0.00L-2.03 -3.52L2.03 -3.52Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <rect x="-112" y="-11" width="61" height="22" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.9"/>
+  </g>
+  <g id="shut" transform="translate(164 288)">
+  <path d="M-119 -29H-77Q-56 -29 -49 -43C-24 -70 24 -70 49 -43Q56 -29 77 -29H119V29H77Q56 29 49 43C24 70 -24 70 -49 43Q-56 29 -77 29H-119Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.7"/>
+  <g transform="scale(1 1)">
+  <rect x="107" y="-41" width="14" height="82" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="94" y="-37" width="13" height="74" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="45" y="-30" width="15" height="60" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <circle cx="114" cy="-34" r="3.8" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M115.62 -34.00L114.81 -32.59L113.19 -32.59L112.38 -34.00L113.19 -35.41L114.81 -35.41Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="114" cy="34" r="3.8" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M115.62 34.00L114.81 35.41L113.19 35.41L112.38 34.00L113.19 32.59L114.81 32.59Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  </g>
+  <g transform="scale(-1 1)">
+  <rect x="107" y="-41" width="14" height="82" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="94" y="-37" width="13" height="74" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="45" y="-30" width="15" height="60" rx="2" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <circle cx="114" cy="-34" r="3.8" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M115.62 -34.00L114.81 -32.59L113.19 -32.59L112.38 -34.00L113.19 -35.41L114.81 -35.41Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="114" cy="34" r="3.8" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M115.62 34.00L114.81 35.41L113.19 35.41L112.38 34.00L113.19 32.59L114.81 32.59Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  </g>
+  <circle cx="0" cy="0" r="47" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.8"/>
+  <rect x="-16" y="-44" width="32" height="88" rx="0" fill="var(--soft)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M-138 -15H-45Q-50 0 -45 15H-138" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.6"/>
+  <path d="M138 -15H45Q50 0 45 15H138" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M-130 0H-63" fill="none" stroke="var(--blue)" stroke-width="2.2" marker-end="url(#tip-blue)"/>
+  <path d="M-53 -9V9" fill="none" stroke="var(--blue)" stroke-width="3"/>
+  </g>
+  <g transform="translate(164 288) rotate(90) scale(1)">
+  <path d="M-106 -10H0A10 10 0 0 1 0 10H-106Z" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="8" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M4.06 0.00L2.03 3.52L-2.03 3.52L-4.06 0.00L-2.03 -3.52L2.03 -3.52Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <rect x="-112" y="-11" width="61" height="22" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.9"/>
+  </g>
+  <text x="300" y="23" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)">Open</text>
+  <text x="300" y="41" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">0°</text>
+  <text x="286" y="209" text-anchor="middle" font-size="14" font-weight="600" fill="var(--amber)">Closed</text>
+  <text x="286" y="229" text-anchor="middle" font-size="14" font-weight="600" fill="var(--edge)" class="literal">90°</text>
+  <path d="M65.43 228.77A115 115 0 0 1 136.18 176.42" fill="none" stroke="var(--teal)" stroke-width="2" marker-end="url(#tip-teal)"/>
+</svg>

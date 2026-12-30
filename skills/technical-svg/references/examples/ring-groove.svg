@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="358" viewBox="0 0 360 358" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">What keeps the collar on the shaft? · Along the shaft</title>
+  <desc id="desc">In section the ring sits below the shaft surface and projects above it. The collar bears against the exposed edge when pushed to the right.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--steel:#d7e1ed;--tin:#edf2f8;--sea:#99e0d5}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--steel:#2c3d54;--tin:#233244;--sea:#246459}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="358" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="shaft-section">
+  <path d="M20 122H219V133H239V122H324L338 136V222L324 236H239V225H219V236H20Z" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.9"/>
+  <path d="M20 179H342" fill="none" stroke="var(--faint)" stroke-width="1.2" stroke-dasharray="15 4 2 4"/>
+  <g transform="translate(0 179) scale(1 1)">
+  <path d="M66 -57V-116L74 -124H210L218 -116V-57Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M70 -69L79 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M70 -78L88 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M70 -87L97 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M70 -96L106 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M70 -105L115 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M70 -114L124 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M75 -118L133 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M84 -118L142 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M93 -118L151 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M102 -118L160 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M111 -118L169 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M120 -118L178 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M129 -118L187 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M138 -118L196 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M147 -118L205 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M156 -118L214 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M165 -118L214 -69" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M174 -118L214 -78" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M183 -118L214 -87" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M192 -118L214 -96" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M201 -118L214 -105" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M210 -118L214 -114" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <rect x="219" y="-88" width="20" height="42" rx="2" fill="var(--sea)" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M219 -85V-57" fill="none" stroke="var(--teal)" stroke-width="4"/>
+  </g>
+  <g transform="translate(0 179) scale(1 -1)">
+  <path d="M66 -57V-116L74 -124H210L218 -116V-57Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M70 -69L79 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M70 -78L88 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M70 -87L97 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M70 -96L106 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M70 -105L115 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M70 -114L124 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M75 -118L133 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M84 -118L142 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M93 -118L151 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M102 -118L160 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M111 -118L169 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M120 -118L178 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M129 -118L187 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M138 -118L196 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M147 -118L205 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M156 -118L214 -60" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M165 -118L214 -69" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M174 -118L214 -78" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M183 -118L214 -87" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M192 -118L214 -96" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M201 -118L214 -105" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <path d="M210 -118L214 -114" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <rect x="219" y="-88" width="20" height="42" rx="2" fill="var(--sea)" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M219 -85V-57" fill="none" stroke="var(--teal)" stroke-width="4"/>
+  </g>
+  </g>
+  <path d="M81 36H205" fill="none" stroke="var(--blue)" stroke-width="2.2" marker-end="url(#tip-blue)"/>
+  <text x="143" y="24" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Axial load</text>
+  <path d="M230 101L267 52H279" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="230" cy="101" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="285" y="57" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Ring</text>
+  <path d="M125 265L84 329H72" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="125" cy="265" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="66" y="334" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">Collar</text>
+  <path d="M234 227L263 327H275" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="234" cy="227" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="281" y="332" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Groove</text>
+  <text x="142" y="162" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Shaft</text>
+</svg>

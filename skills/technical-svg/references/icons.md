@@ -84,3 +84,16 @@ For rotating parts, lay out the [gear pair face on](examples/gear-reduction.svg)
 - Follow the pins from the [excavator boom](examples/excavator.svg) through the linkage. Turn the [bucket](examples/excavator-bucket.svg) until the mounting lugs and the teeth separate. Count teeth along the inclined edge, including the ends.
 - Use the [tower](examples/offshore-turbine.svg) to locate the [nacelle](examples/turbine-nacelle.svg). Carry the tower axis into the yaw ring. Follow the hub through the bearing to the gearbox. This example assumes a geared drivetrain.
 - For a [bascule bridge](examples/bascule-bridge.svg), rotate the span and counterweight as one rigid group around the trunnion. Verify that the long arm rises while the short arm drops. Keep the river, far abutment and pier stationary.
+
+## Contact and clearance
+
+- Follow the slit on a [pen nib](examples/pen-nib.svg) to the ink stroke. In the [separated view](examples/pen-feed.svg), align the slit with the feed channel and let the point extend beyond the feed.
+- Compare the outer edge of a [retaining ring](examples/retaining-ring.svg) with the bore of the collar. Cut through the [groove](examples/ring-groove.svg) away from the split to show how much of the ring catches the collar.
+- Turn the lever and bore of the [ball valve](examples/valve-positions.svg) together. In the [open section](examples/ball-valve-section.svg), trace a straight passage through both seats. Check the actual handle orientation for a different valve.
+- In the [iris](examples/camera-iris.svg) follow one blade from pivot to opening. When comparing [effective diameters](examples/aperture-diameters.svg), hold focal length fixed and measure across the same pair of flats. Doubling the f-number halves the diameter.
+- Locate the caliper on the [swept track](examples/disc-brake.svg). Compare [both pad gaps](examples/brake-clearance.svg) at the same scale. This caliper has opposed pistons. Check which parts slide before drawing another design.
+- Mark each jaw contact on the [chuck face](examples/chuck-face.svg) before projecting the [jaw guides](examples/chuck-jaws.svg). In this three-jaw model the guides are 120° apart in the face plane. Their projected angles change with the view.
+- Use the tip circle in the [propeller view](examples/propeller.svg) to check clearance under the hull. Reuse the [stern geometry](examples/stern-detail.svg) at a larger scale and check the order of the shaft tube, hub, nut and rudder.
+- Isolate one stage of the [scissor lift](examples/scissor-lift.svg). In [both poses](examples/scissor-travel.svg) the pin bisects both arms. Check that the squared span plus the squared rise equals the squared arm length.
+- Use the [bogie profile](examples/rail-bogie.svg) to trace the load to the axles. Look along the track to check both [wheel contacts](examples/wheelset.svg). The treads meet the rail heads and the flanges extend below them on the inside.
+- Separate [trolley travel](examples/tower-crane.svg) from [slewing](examples/crane-sweep.svg). Check the hook radius at the end of the straight move against the start of its arc. The tip of the jib follows a larger circle.

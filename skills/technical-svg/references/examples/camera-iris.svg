@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">How do the blades change the opening? · Inside the lens</title>
+  <desc id="desc">Eight overlapping blades surround an octagonal aperture. One blade and its pivot are highlighted.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--amber:#9a4b12;--sand:#fff2dc;--navy:#162e46;--steel:#d7e1ed;--metal:#adbed1;--tin:#edf2f8;--sea:#99e0d5}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--amber:#ffc07e;--sand:#412b19;--navy:#1e3e62;--steel:#2c3d54;--metal:#4f6580;--tin:#233244;--sea:#246459}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="360" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="diaphragm" transform="translate(180 182)">
+  <circle cx="0" cy="0" r="121" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="113" fill="var(--tin)" stroke="var(--faint)" stroke-width="1.4"/>
+  <g transform="translate(0 0) rotate(45)">
+  <circle cx="0" cy="109" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <path d="M-3 107L3 111" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(135)">
+  <circle cx="0" cy="109" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <path d="M-3 107L3 111" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(225)">
+  <circle cx="0" cy="109" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <path d="M-3 107L3 111" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(315)">
+  <circle cx="0" cy="109" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <path d="M-3 107L3 111" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  </g>
+  <circle cx="0" cy="0" r="99" fill="var(--paper)" stroke="var(--edge)" stroke-width="2"/>
+  <g transform="translate(0 0) rotate(0)">
+  <path d="M-15.69 -37.88Q-23.79 -73.23 -76.94 -62.30A99 99 0 0 1 -10.35 -98.46Q34.96 -68.61 15.69 -37.88Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.75"/>
+  <circle cx="-37.19" cy="-79.76" r="4.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(45)">
+  <path d="M-15.69 -37.88Q-23.79 -73.23 -76.94 -62.30A99 99 0 0 1 -10.35 -98.46Q34.96 -68.61 15.69 -37.88Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.75"/>
+  <circle cx="-37.19" cy="-79.76" r="4.7" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(90)">
+  <path d="M-15.69 -37.88Q-23.79 -73.23 -76.94 -62.30A99 99 0 0 1 -10.35 -98.46Q34.96 -68.61 15.69 -37.88Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.75"/>
+  <circle cx="-37.19" cy="-79.76" r="4.7" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(135)">
+  <path d="M-15.69 -37.88Q-23.79 -73.23 -76.94 -62.30A99 99 0 0 1 -10.35 -98.46Q34.96 -68.61 15.69 -37.88Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.75"/>
+  <circle cx="-37.19" cy="-79.76" r="4.7" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(180)">
+  <path d="M-15.69 -37.88Q-23.79 -73.23 -76.94 -62.30A99 99 0 0 1 -10.35 -98.46Q34.96 -68.61 15.69 -37.88Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.75"/>
+  <circle cx="-37.19" cy="-79.76" r="4.7" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(225)">
+  <path d="M-15.69 -37.88Q-23.79 -73.23 -76.94 -62.30A99 99 0 0 1 -10.35 -98.46Q34.96 -68.61 15.69 -37.88Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.75"/>
+  <circle cx="-37.19" cy="-79.76" r="4.7" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(270)">
+  <path d="M-15.69 -37.88Q-23.79 -73.23 -76.94 -62.30A99 99 0 0 1 -10.35 -98.46Q34.96 -68.61 15.69 -37.88Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.75"/>
+  <circle cx="-37.19" cy="-79.76" r="4.7" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(315)">
+  <path d="M-15.69 -37.88Q-23.79 -73.23 -76.94 -62.30A99 99 0 0 1 -10.35 -98.46Q34.96 -68.61 15.69 -37.88Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.75"/>
+  <circle cx="-37.19" cy="-79.76" r="4.7" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <path d="M-15.69 -37.88L15.69 -37.88L37.88 -15.69L37.88 15.69L15.69 37.88L-15.69 37.88L-37.88 15.69L-37.88 -15.69Z" fill="var(--navy)" stroke="var(--blue)" stroke-width="1.8"/>
+  </g>
+  <path d="M49.28 163.63A132 132 0 0 1 95.15 80.88" fill="none" stroke="var(--teal)" stroke-width="2.2" marker-end="url(#tip-teal)"/>
+  <path d="M143 102L102 30H90" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="143" cy="102" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="84" y="35" text-anchor="end" font-size="14" font-weight="600" fill="var(--amber)">Pivot</text>
+  <path d="M163 123L237 30H249" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="163" cy="123" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="255" y="35" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Blade</text>
+  <path d="M187 220L212 329H224" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="187" cy="220" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="230" y="334" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Opening</text>
+</svg>

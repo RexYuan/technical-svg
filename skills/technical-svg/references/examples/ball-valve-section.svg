@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="354" viewBox="0 0 360 354" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Ball valve · Open section</title>
+  <desc id="desc">A section through the pipe axis shows the lever parallel to the open bore. The stem engages a slot at the top of the ball. Opposing seats support the drilled ball on either side of the flow passage.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--tin:#edf2f8;--sea:#99e0d5}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--tin:#233244;--sea:#246459}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="354" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="body" transform="translate(180 209)">
+  <path d="M-135 -42H-89Q-80 -42 -72 -54Q-55 -81 -28 -83V-104H28V-83Q55 -81 72 -54Q80 -42 89 -42H135V42H89Q80 42 72 54C38 99 -38 99 -72 54Q-80 42 -89 42H-135Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="72" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.6"/>
+  <g transform="scale(-1 1)">
+  <g transform="scale(1 -1)">
+  <path d="M82 30L87 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M82 37L94 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M85 41L101 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M92 41L108 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M99 41L115 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M106 41L122 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M113 41L128 26" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M120 41L128 33" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M127 41L128 40" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M49 48L68 48L82 36V22H49Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M56.57 20H72V39H57L51.96 30A60 60 0 0 0 56.57 20Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.9"/>
+  </g>
+  <g transform="scale(1 1)">
+  <path d="M82 30L87 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M82 37L94 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M85 41L101 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M92 41L108 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M99 41L115 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M106 41L122 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M113 41L128 26" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M120 41L128 33" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M127 41L128 40" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M49 48L68 48L82 36V22H49Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M56.57 20H72V39H57L51.96 30A60 60 0 0 0 56.57 20Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.9"/>
+  </g>
+  <rect x="116" y="-48" width="12" height="96" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="128" y="-56" width="18" height="112" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="137" cy="-45" r="5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M139.32 -45.00L138.16 -42.99L135.84 -42.99L134.68 -45.00L135.84 -47.01L138.16 -47.01Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="137" cy="45" r="5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M139.32 45.00L138.16 47.01L135.84 47.01L134.68 45.00L135.84 42.99L138.16 42.99Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  </g>
+  <g transform="scale(1 1)">
+  <g transform="scale(1 -1)">
+  <path d="M82 30L87 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M82 37L94 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M85 41L101 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M92 41L108 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M99 41L115 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M106 41L122 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M113 41L128 26" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M120 41L128 33" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M127 41L128 40" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M49 48L68 48L82 36V22H49Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M56.57 20H72V39H57L51.96 30A60 60 0 0 0 56.57 20Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.9"/>
+  </g>
+  <g transform="scale(1 1)">
+  <path d="M82 30L87 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M82 37L94 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M85 41L101 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M92 41L108 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M99 41L115 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M106 41L122 25" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M113 41L128 26" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M120 41L128 33" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M127 41L128 40" fill="none" stroke="var(--faint)" stroke-width="0.95"/>
+  <path d="M49 48L68 48L82 36V22H49Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M56.57 20H72V39H57L51.96 30A60 60 0 0 0 56.57 20Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.9"/>
+  </g>
+  <rect x="116" y="-48" width="12" height="96" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="128" y="-56" width="18" height="112" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="137" cy="-45" r="5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M139.32 -45.00L138.16 -42.99L135.84 -42.99L134.68 -45.00L135.84 -47.01L138.16 -47.01Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="137" cy="45" r="5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M139.32 45.00L138.16 47.01L135.84 47.01L134.68 45.00L135.84 42.99L138.16 42.99Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  </g>
+  </g>
+  <g id="lever-and-stem">
+  <rect x="166" y="43" width="28" height="116" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="145" y="93" width="70" height="17" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="157" y="110" width="46" height="19" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="168" y="63" width="24" height="89" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M161 115h7m24 0h7M161 122h7m24 0h7" fill="none" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M197 57H138L109 37H36V50H107L134 71H197Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.8"/>
+  <rect x="22" y="31" width="94" height="25" rx="6" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.8"/>
+  <rect x="160" y="48" width="40" height="9" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="164" y="35" width="32" height="13" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M172 36V47M188 36V47" fill="none" stroke="var(--faint)" stroke-width="1.7"/>
+  </g>
+  <g id="open-ball" transform="translate(180 209)">
+  <path d="M-56.57 -20A60 60 0 0 1 -12 -58.79V-50H12V-58.79A60 60 0 0 1 56.57 -20Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.8"/>
+  <path d="M-56.57 20A60 60 0 0 0 56.57 20Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.8"/>
+  <path d="M-43 30Q0 76 43 30" fill="none" stroke="var(--sand)" stroke-width="2.4"/>
+  <path d="M-159 -20H159V20H-159" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.7"/>
+  <path d="M-159 20V-20M159 20V-20" fill="none" stroke="var(--paper)" stroke-width="2.6"/>
+  <path d="M-139 0h64" fill="none" stroke="var(--blue)" stroke-width="2.2" marker-end="url(#tip-blue)"/>
+  <path d="M75 0h64" fill="none" stroke="var(--blue)" stroke-width="2.2" marker-end="url(#tip-blue)"/>
+  </g>
+  <path d="M182 134L241 51H253" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="182" cy="134" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="259" y="56" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Stem</text>
+  <path d="M117 239L77 323H65" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="117" cy="239" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="59" y="328" text-anchor="end" font-size="14" font-weight="600" fill="var(--teal)">Seat</text>
+  <path d="M204 246L254 323H266" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="204" cy="246" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="272" y="328" text-anchor="start" font-size="14" font-weight="600" fill="var(--amber)">Ball</text>
+  <text x="180" y="214" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)">Open bore</text>
+</svg>

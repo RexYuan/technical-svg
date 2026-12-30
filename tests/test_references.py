@@ -88,6 +88,33 @@ class ReferenceTests(unittest.TestCase):
             total += covered
         self.assertIn(f"across {total} scenarios", (ROOT / "GALLERY.md").read_text())
 
+    def test_scissor_travel(self):
+        root = ET.parse(REFS / "examples/scissor-travel.svg")
+        for name, span, rise in (("low", 150, 80), ("high", 80, 150)):
+            pose = root.find(f"{{*}}g[@id='{name}']")
+            pins = [(float(c.get("cx")), float(c.get("cy")))
+                    for c in pose.findall("{*}circle[@r='3']")]
+            pivot = pose.find("{*}circle[@r='7']")
+            x, y = float(pivot.get("cx")), float(pivot.get("cy"))
+            self.assertCountEqual(pins, [(x + dx, y + dy) for dx in (-span / 2, span / 2)
+                                         for dy in (-rise / 2, rise / 2)])
+            self.assertTrue(all(math.dist(pin, (x, y)) == 85 for pin in pins))
+            self.assertEqual([int(t.text) for t in pose.findall("{*}text")], [span, rise])
+
+    def test_stern_enlargement(self):
+        root = ET.parse(REFS / "examples/stern-detail.svg")
+        ship = root.find("{*}g[@id='coaster']")
+        frame = ship.find("{*}rect[@fill='none']")
+        detail = root.find("{*}g[@id='stern-detail']/{*}g")
+        self.assertIn("scale(6)", detail.get("transform"))
+        crop = detail.find("{*}g")
+        self.assertEqual(crop.get("transform"), f"translate(-{frame.get('x')} -{frame.get('y')})")
+        # The enlarged hull, rudder, blades and hub retain their original outlines.
+        outlines = {p.get("d") for p in ship.findall("{*}path")}
+        enlarged = [p.get("d") for p in crop.findall("{*}path[@fill!='none']")]
+        self.assertGreaterEqual(len(enlarged), 6)
+        self.assertTrue(outlines.issuperset(enlarged))
+
     def test_radial_engine(self):
         engine = ET.parse(REFS / "examples/radial-engine.svg").find("{*}g[@id='engine']")
         bank = engine.findall("{*}g")

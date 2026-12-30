@@ -195,4 +195,76 @@ Compare the dashed deck with the raised span of a [bascule bridge](../../skills/
   <img src="../../skills/technical-svg/references/examples/bascule-bridge.svg" width="360" alt="As the span rises 60° over a tug, its tip travels up the long arc and the counterweight drops along the short arc.">
 </p>
 
+## Contact, clearance and motion
+
+Trace the slit down the [pen nib](../../skills/technical-svg/references/examples/pen-nib.svg). Lift it off the [feed](../../skills/technical-svg/references/examples/pen-feed.svg) to see what sits directly beneath the slit.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/pen-nib.svg" width="360" alt="The slit between two gold tines joins the breather hole to the ink stroke.">
+  <img src="../../skills/technical-svg/references/examples/pen-feed.svg" width="360" alt="A blue channel runs along the finned feed under the slit in the nib.">
+</p>
+
+Find the two plier holes on the [retaining ring](../../skills/technical-svg/references/examples/retaining-ring.svg). Look along the [shaft section](../../skills/technical-svg/references/examples/ring-groove.svg) to see what stops the collar.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/retaining-ring.svg" width="360" alt="The ring overlaps the collar face around the shaft.">
+  <img src="../../skills/technical-svg/references/examples/ring-groove.svg" width="360" alt="Part of the ring sits in the groove and the exposed edge blocks the collar moving right.">
+</p>
+
+Turn the [valve lever](../../skills/technical-svg/references/examples/valve-positions.svg) a quarter turn. In the [open section](../../skills/technical-svg/references/examples/ball-valve-section.svg), follow the stem into the ball.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/valve-positions.svg" width="360" alt="In plan the lever lines up with the pipe when open and crosses it when closed.">
+  <img src="../../skills/technical-svg/references/examples/ball-valve-section.svg" width="360" alt="A stem enters a slot in the ball. The bore continues between the two seats.">
+</p>
+
+Follow one blade in the [iris](../../skills/technical-svg/references/examples/camera-iris.svg) and compare the [two openings](../../skills/technical-svg/references/examples/aperture-diameters.svg) across their centers.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/camera-iris.svg" width="360" alt="Eight overlapping blades surround an octagonal opening. One pivot is marked.">
+  <img src="../../skills/technical-svg/references/examples/aperture-diameters.svg" width="360" alt="At the same focal length the effective diameter at f/8 is half the diameter at f/4.">
+</p>
+
+Find the pierced track on the [brake rotor](../../skills/technical-svg/references/examples/disc-brake.svg). Watch the [pad clearance](../../skills/technical-svg/references/examples/brake-clearance.svg) disappear as both pistons advance.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/disc-brake.svg" width="360" alt="The outer band passes through a caliper on the right. Six mounting holes surround the center.">
+  <img src="../../skills/technical-svg/references/examples/brake-clearance.svg" width="360" alt="Two pads close the exaggerated gaps on opposite sides of a stationary rotor.">
+</p>
+
+Locate the three contacts on the [chuck face](../../skills/technical-svg/references/examples/chuck-face.svg). See how the [raised jaws](../../skills/technical-svg/references/examples/chuck-jaws.svg) travel in their guides.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/chuck-face.svg" width="360" alt="Three stepped jaws bear against a round bar at equal angular intervals.">
+  <img src="../../skills/technical-svg/references/examples/chuck-jaws.svg" width="360" alt="With the bar removed, three arrows point radially inward from jaws spaced 120° apart.">
+</p>
+
+Count the [propeller blades](../../skills/technical-svg/references/examples/propeller.svg) from astern. Use the [enlarged stern](../../skills/technical-svg/references/examples/stern-detail.svg) to locate the hub between the rudder and the shaft tube.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/propeller.svg" width="360" alt="Four swept blades meet at a hub secured with a nut.">
+  <img src="../../skills/technical-svg/references/examples/stern-detail.svg" width="360" alt="The framed region below the ship expands sixfold. The shaft leaves the tube, passes into the hub and ends at the nut.">
+</p>
+
+Follow the rollers on a [scissor lift](../../skills/technical-svg/references/examples/scissor-lift.svg). Compare the width and height of [one stage](../../skills/technical-svg/references/examples/scissor-travel.svg) as it rises.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/scissor-lift.svg" width="360" alt="Two pairs of crossed arms support the platform. Rollers at the right slide inward.">
+  <img src="../../skills/technical-svg/references/examples/scissor-travel.svg" width="360" alt="The span falls from 150 to 80 mm as the rise increases from 80 to 150 mm. Each arm remains 170 mm long.">
+</p>
+
+Trace the load through a [rail bogie](../../skills/technical-svg/references/examples/rail-bogie.svg). Look along the track to see where the [wheelset](../../skills/technical-svg/references/examples/wheelset.svg) meets each rail.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/rail-bogie.svg" width="360" alt="The bolster bears on springs in a frame that spans two axle boxes.">
+  <img src="../../skills/technical-svg/references/examples/wheelset.svg" width="360" alt="Two treads rest on the rail heads. Both flanges project between the rails.">
+</p>
+
+Compare two moves of a [tower crane](../../skills/technical-svg/references/examples/tower-crane.svg). The trolley changes the radius, then the [jib swings](../../skills/technical-svg/references/examples/crane-sweep.svg) through a quarter turn.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/tower-crane.svg" width="360" alt="The trolley travels 12 m outward to suspend a beam 24 m from the mast.">
+  <img src="../../skills/technical-svg/references/examples/crane-sweep.svg" width="360" alt="The hook moves through 90° at a 24 m radius inside the 36 m circle traced by the jib tip.">
+</p>
+
 [Back to top](#mechanisms-and-parts) · [← SVG gallery](../../GALLERY.md#mechanisms-and-parts) · [README](../../README.md)

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="358" viewBox="0 0 360 358" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">How does ink reach the paper? · Feed alignment</title>
+  <desc id="desc">The slit in the nib sits over a channel along the finned feed. The guides align the breather hole and writing point with the feed.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc;--navy:#162e46;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--bronze:#edaf53;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19;--navy:#1e3e62;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--bronze:#74481e;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="358" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="registration">
+  <path d="M114 113V241M225 113V248M307 122V258H291" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  </g>
+  <g id="nib">
+  <g transform="translate(307 113) rotate(-90) scale(0.88)">
+  <path d="M-5 -5C-21 -58 -48 -85 -72 -111Q-44 -146 -44 -218Q0 -227 44 -218Q44 -146 72 -111C48 -85 21 -58 5 -5Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.9"/>
+  <g transform="scale(1 1)">
+  <path d="M61 -111Q33 -152 35 -216L43 -217Q44 -148 71 -111Q27 -63 7 -15Q33 -80 61 -111Z" fill="var(--bronze)" stroke="none" stroke-width="1.6"/>
+  <path d="M10 -36Q29 -86 56 -111Q31 -146 31 -206" fill="none" stroke="var(--sand)" stroke-width="3"/>
+  <path d="M10 -107Q41 -94 44 -111Q44 -119 34 -116Q30 -112 36 -110M42 -128Q35 -147 15 -143Q7 -141 10 -135Q19 -129 25 -140" fill="none" stroke="var(--amber)" stroke-width="1.5"/>
+  </g>
+  <g transform="scale(-1 1)">
+  <path d="M61 -111Q33 -152 35 -216L43 -217Q44 -148 71 -111Q27 -63 7 -15Q33 -80 61 -111Z" fill="var(--bronze)" stroke="none" stroke-width="1.6"/>
+  <path d="M10 -36Q29 -86 56 -111Q31 -146 31 -206" fill="none" stroke="var(--sand)" stroke-width="3"/>
+  <path d="M10 -107Q41 -94 44 -111Q44 -119 34 -116Q30 -112 36 -110M42 -128Q35 -147 15 -143Q7 -141 10 -135Q19 -129 25 -140" fill="none" stroke="var(--amber)" stroke-width="1.5"/>
+  </g>
+  <path d="M0 -194L14 -169L0 -151L-14 -169Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M0 -183L5 -169L0 -161L-5 -169Z" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <path d="M0 -93V-3" fill="none" stroke="var(--blue)" stroke-width="2.7"/>
+  <circle cx="0" cy="-93" r="9" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.6"/>
+  <circle cx="0" cy="-93" r="5" fill="var(--navy)" stroke="none" stroke-width="1.6"/>
+  <path d="M-1 0Q-11 -2 -5 -11H5Q11 -2 1 0Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M0 -11V0" fill="none" stroke="var(--blue)" stroke-width="2.3"/>
+  </g>
+  </g>
+  <g id="feed">
+  <path d="M54 231Q54 224 62 224H196Q247 224 291 258Q247 292 196 292H62Q54 292 54 284Z" fill="var(--deep)" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M64 227.0V248M64 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M73 227.0V248M73 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M82 227.0V248M82 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M91 227.0V248M91 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M100 227.0V248M100 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M109 227.0V248M109 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M118 227.0V248M118 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M127 227.0V248M127 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M136 227.0V248M136 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M145 227.0V248M145 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M154 227.0V248M154 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M163 227.0V248M163 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M172 227.0V248M172 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M181 227.0V248M181 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M190 227.0V248M190 268V289.0" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M199 227.0925V248M199 268V288.9075" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M208 227.7252V248M208 268V288.2748" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M217 228.9573V248M217 268V287.0427" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M226 230.7888V248M226 268V285.2112" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M235 233.2197V248M235 268V282.7803" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M244 236.25V248M244 268V279.75" fill="none" stroke="var(--metal)" stroke-width="4"/>
+  <path d="M55 250H224L279 258L224 266H55Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.7"/>
+  <path d="M60 258H276" fill="none" stroke="var(--blue)" stroke-width="2.3"/>
+  <path d="M132 258H176" fill="none" stroke="var(--blue)" stroke-width="2" marker-end="url(#tip-blue)"/>
+  </g>
+  <path d="M135 75L91 28H79" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="135" cy="75" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="73" y="33" text-anchor="end" font-size="14" font-weight="600" fill="var(--amber)">Nib</text>
+  <path d="M262 113L285 62H297" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="262" cy="113" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="303" y="67" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Slit</text>
+  <path d="M91 280L73 324H61" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="91" cy="280" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="55" y="329" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">Fins</text>
+  <path d="M200 258L214 324H226" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="200" cy="258" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="232" y="329" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Ink channel</text>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="398" viewBox="0 0 360 398" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">How does the hook reach the landing? · Out along the jib</title>
+  <desc id="desc">In this example the trolley moves out from 12 to 24 m on a 36 m jib. At 24 m the suspended beam is directly above the building.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--tin:#edf2f8;--dark:#536e8d;--sea:#99e0d5;--sky:#bfd5ff;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--tin:#233244;--dark:#7390b1;--sea:#246459;--sky:#294b86;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="398" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="building">
+  <path d="M17 366H342" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <rect x="210" y="257" width="11" height="36" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="252" y="257" width="11" height="36" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="294" y="257" width="11" height="36" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="200" y="284" width="119" height="10" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="210" y="293" width="11" height="36" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="252" y="293" width="11" height="36" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="294" y="293" width="11" height="36" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="200" y="320" width="119" height="10" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="210" y="329" width="11" height="36" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="252" y="329" width="11" height="36" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="294" y="329" width="11" height="36" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="200" y="356" width="119" height="10" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M212 247v15m7 -15v15" fill="none" stroke="var(--dark)" stroke-width="1.6"/>
+  <path d="M254 247v15m7 -15v15" fill="none" stroke="var(--dark)" stroke-width="1.6"/>
+  <path d="M296 247v15m7 -15v15" fill="none" stroke="var(--dark)" stroke-width="1.6"/>
+  <rect x="200" y="253" width="119" height="9" rx="2" fill="var(--sky)" stroke="var(--blue)" stroke-width="1.5"/>
+  </g>
+  <g id="tower">
+  <rect x="101" y="121" width="24" height="26" rx="0" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M101 121l24 26m0 -26l-24 26" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  <rect x="101" y="147" width="24" height="26" rx="0" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M101 147l24 26m0 -26l-24 26" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  <rect x="101" y="173" width="24" height="26" rx="0" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M101 173l24 26m0 -26l-24 26" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  <rect x="101" y="199" width="24" height="26" rx="0" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M101 199l24 26m0 -26l-24 26" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  <rect x="101" y="225" width="24" height="26" rx="0" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M101 225l24 26m0 -26l-24 26" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  <rect x="101" y="251" width="24" height="26" rx="0" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M101 251l24 26m0 -26l-24 26" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  <rect x="101" y="277" width="24" height="26" rx="0" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M101 277l24 26m0 -26l-24 26" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  <rect x="101" y="303" width="24" height="26" rx="0" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M101 303l24 26m0 -26l-24 26" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  <rect x="101" y="329" width="24" height="26" rx="0" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M101 329l24 26m0 -26l-24 26" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  <path d="M101 119V356M125 119V356" fill="none" stroke="var(--amber)" stroke-width="2.5"/>
+  <rect x="74" y="354" width="78" height="12" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="91" y="343" width="44" height="11" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="87" y="107" width="55" height="14" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="84" y="95" width="85" height="13" rx="2" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M129 73H153L165 91V106H129Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.8"/>
+  <path d="M134 78H151L159 92V98H134Z" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M150 83l-11 11" fill="none" stroke="var(--dark)" stroke-width="2"/>
+  <path d="M33 68L113 18L214 68M113 18L307 68" fill="none" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M101 69L111 18H115L125 69Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M108 49H118M105 60H120" fill="none" stroke="var(--amber)" stroke-width="1.4"/>
+  <path d="M23 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M23 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M41 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M41 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M59 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M59 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M77 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M77 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M95 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M95 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M23 62h90M23 77h90" fill="none" stroke="var(--amber)" stroke-width="2.3"/>
+  <path d="M113 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M113 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M131 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M131 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M149 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M149 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M167 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M167 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M185 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M185 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M203 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M203 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M221 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M221 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M239 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M239 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M257 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M257 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M275 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M275 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M293 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M293 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M311 62h18v15h-18Z" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M311 77l9.0 -15l9.0 15" fill="none" stroke="var(--amber)" stroke-width="1.45"/>
+  <path d="M113 62h216M113 77h216" fill="none" stroke="var(--amber)" stroke-width="2.3"/>
+  <rect x="25" y="78" width="12" height="29" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="37" y="78" width="12" height="29" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="49" y="78" width="12" height="29" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="64" y="80" width="23" height="10" rx="2" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  </g>
+  <g id="travel">
+  <path d="M185 88V229" fill="none" stroke="var(--faint)" stroke-width="1.45" stroke-dasharray="5 5"/>
+  <path d="M168 70H202V86H168Z" fill="none" stroke="var(--teal)" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <path d="M240 70h34v12l-8 5h-18l-8 -5Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.9"/>
+  <circle cx="247" cy="76" r="4" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="267" cy="76" r="4" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M189 119H252" fill="none" stroke="var(--teal)" stroke-width="2.2" marker-end="url(#tip-teal)"/>
+  <path d="M252 87V188M262 87V188" fill="none" stroke="var(--edge)" stroke-width="1.8"/>
+  <path d="M247 184H267V196L262 202H252L247 196Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.8"/>
+  <circle cx="257" cy="191" r="5" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M259.32 191.00L258.16 193.01L255.84 193.01L254.68 191.00L255.84 188.99L258.16 188.99Z" fill="var(--teal)" stroke="var(--teal)" stroke-width="0.6"/>
+  <path d="M257 202v4c-9 4 -5 11 0 11q6 0 6 -6M257 216L221 234M257 216L293 234" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <rect x="213" y="231" width="88" height="12" rx="2" fill="var(--sky)" stroke="var(--blue)" stroke-width="1.5"/>
+  <path d="M213 235H301" fill="none" stroke="var(--blue)" stroke-width="1.3"/>
+  </g>
+  <path d="M269 83L276 136H288" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="269" cy="83" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="294" y="141" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Trolley</text>
+  <path d="M110 189L74 155H62" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="110" cy="189" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="56" y="160" text-anchor="end" font-size="14" font-weight="600" fill="var(--amber)">Mast</text>
+  <path d="M113 366V379M257 366V379" fill="none" stroke="var(--faint)" stroke-width="1.15"/>
+  <path d="M113 374H257" fill="none" stroke="var(--blue)" stroke-width="1.2"/>
+  <path d="M113 374l6 -2.4v4.8Z" fill="var(--blue)" stroke="var(--blue)" stroke-width="0.7"/>
+  <path d="M257 374l-6 -2.4v4.8Z" fill="var(--blue)" stroke="var(--blue)" stroke-width="0.7"/>
+  <text x="185.0" y="394" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">24 m</text>
+  <text x="219" y="110" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">12 m</text>
+</svg>

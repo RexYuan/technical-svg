@@ -129,6 +129,14 @@ Change viewpoint when the outline hides the answer. The [excavator profile](refe
 
 Use the setting to explain an interaction. The river and tug show what the [bridge](references/examples/bascule-bridge.svg) clears. Its pier gives both positions one fixed pivot. Draw the current pose in full, keep only the earlier outlines needed for comparison and distinguish them by line pattern. Trace each arc from its own moving feature about the common pivot. Keep leaders clear of both poses and the space swept between them.
 
+## Choose a view that exposes the contact
+
+Ask where two surfaces first touch. In a [valve section](references/examples/ball-valve-section.svg) one straight cut shows both seats against the ball and the passage between them. An inclined view earns its depth when it separates features that coincide head on. The [chuck face](references/examples/chuck-face.svg) shows three contacts. The [raised jaws](references/examples/chuck-jaws.svg) show how far the jaws stand above their guides. Project every part and its mounting points together.
+
+Keep scale consistent within a view. If a small part needs more room, mark the region on the whole object and enlarge it as a unit. The [stern detail](references/examples/stern-detail.svg) scales the hull, shaft, propeller and rudder together. The gap above the blade tip survives the enlargement. Set type and line weights for the final reading size.
+
+Use flat fills to separate materials and a narrow second tone to distinguish a lip, recess or turned edge. Reserve contrast for the working boundary. In the [brake section](references/examples/brake-clearance.svg), the small gaps beside the disc need to read more clearly than the caliper housing. Keep reflections, gradients and background detail off that boundary. If a gap is exaggerated, say so.
+
 ## Keep track of the same item
 
 - **Choose what to hold still.** If links change but order survives, give each item a fixed column. In the [tree rotation](references/examples/tree-rotation.svg), one quiet band runs through both copies of key 25. The incoming arrow switches sides. If order itself changes, keep the slots fixed and carry the item’s mark with it.

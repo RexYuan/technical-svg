@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Three jaws share one center · Jaw travel</title>
+  <desc id="desc">Three jaws spaced 120° apart grip a round bar. In this self-centering chuck the jaws travel inward by equal amounts along radial guides.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--teal:#08786c;--mint:#e4f7f1;--white:#ffffff;--steel:#d7e1ed;--metal:#adbed1;--tin:#edf2f8;--dark:#536e8d;--sea:#99e0d5;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--teal:#55d3bc;--mint:#103430;--white:#ffffff;--steel:#2c3d54;--metal:#4f6580;--tin:#233244;--dark:#7390b1;--sea:#246459;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="360" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="centering" transform="translate(180 174)">
+  <path d="M-141 -10v73a141 83 0 0 0 282 0v-73Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="-10" rx="141" ry="83" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="-104" cy="78.0" rx="11" ry="13" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="-109" y="72.0" width="10" height="12" rx="1" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.45"/>
+  <ellipse cx="0" cy="105.0" rx="11" ry="13" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="-5" y="99.0" width="10" height="12" rx="1" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.45"/>
+  <ellipse cx="104" cy="78.0" rx="11" ry="13" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="99" y="72.0" width="10" height="12" rx="1" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.45"/>
+  <g transform="translate(0 -10) scale(1 .59)">
+  <circle cx="0" cy="0" r="140" fill="var(--steel)" stroke="var(--edge)" stroke-width="2"/>
+  <circle cx="0" cy="0" r="134" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <circle cx="0" cy="0" r="117" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <circle cx="0" cy="0" r="87" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <circle cx="0" cy="0" r="64" fill="none" stroke="var(--faint)" stroke-width="1.1"/>
+  <circle cx="0" cy="0" r="53" fill="var(--deep)" stroke="var(--edge)" stroke-width="2"/>
+  <g transform="translate(0 0) rotate(0)">
+  <path d="M-21 -138H21V-46L0 -22L-21 -46Z" fill="var(--dark)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M-18 -127h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -119h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -111h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -103h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -95h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -87h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -79h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -71h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -63h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -55h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <circle cx="90.07" cy="-52.0" r="11" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M95.87 -52.00L92.97 -46.98L87.17 -46.98L84.27 -52.00L87.17 -57.02L92.97 -57.02Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(120)">
+  <path d="M-21 -138H21V-46L0 -22L-21 -46Z" fill="var(--dark)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M-18 -127h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -119h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -111h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -103h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -95h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -87h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -79h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -71h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -63h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -55h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <circle cx="90.07" cy="-52.0" r="11" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M95.87 -52.00L92.97 -46.98L87.17 -46.98L84.27 -52.00L87.17 -57.02L92.97 -57.02Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(240)">
+  <path d="M-21 -138H21V-46L0 -22L-21 -46Z" fill="var(--dark)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M-18 -127h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -119h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -111h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -103h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -95h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -87h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -79h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -71h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -63h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <path d="M-18 -55h36" fill="none" stroke="var(--steel)" stroke-width="1.4"/>
+  <circle cx="90.07" cy="-52.0" r="11" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M95.87 -52.00L92.97 -46.98L87.17 -46.98L84.27 -52.00L87.17 -57.02L92.97 -57.02Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  </g>
+  <path d="M-38 0H38M0 -38V38" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="5 4"/>
+  </g>
+  <path d="M-15.00 -79.04L-23.00 -86.71L-23.00 -50.71L-15.00 -43.04Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.1"/>
+  <path d="M23.00 -86.71L15.00 -79.04L15.00 -43.04L23.00 -50.71Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.1"/>
+  <path d="M15.00 -79.04L-15.00 -79.04L-15.00 -43.04L15.00 -43.04Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.1"/>
+  <g transform="translate(0 -46) scale(1 .59) rotate(0)">
+  <g transform="translate(0 -56)">
+  <path d="M-15 0L-23 -13V-76L-17 -82H17L23 -76V-13L15 0Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.8"/>
+  <path d="M-22 -26h44" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M-20 -30h40" fill="none" stroke="var(--sea)" stroke-width="2"/>
+  <path d="M-22 -55h44" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M-20 -59h40" fill="none" stroke="var(--sea)" stroke-width="2"/>
+  <circle cx="0" cy="-13" r="6" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M2.90 -13.00L1.45 -10.49L-1.45 -10.49L-2.90 -13.00L-1.45 -15.51L1.45 -15.51Z" fill="var(--teal)" stroke="var(--teal)" stroke-width="0.6"/>
+  <circle cx="0" cy="-41" r="6" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M2.90 -41.00L1.45 -38.49L-1.45 -38.49L-2.90 -41.00L-1.45 -43.51L1.45 -43.51Z" fill="var(--teal)" stroke="var(--teal)" stroke-width="0.6"/>
+  <circle cx="0" cy="-68" r="6" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M2.90 -68.00L1.45 -65.49L-1.45 -65.49L-2.90 -68.00L-1.45 -70.51L1.45 -70.51Z" fill="var(--teal)" stroke="var(--teal)" stroke-width="0.6"/>
+  <path d="M-15 0H15" fill="none" stroke="var(--teal)" stroke-width="3"/>
+  </g>
+  </g>
+  <path d="M128.01 -13.98L111.01 3.40L111.01 39.40L128.01 22.02Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.1"/>
+  <path d="M111.01 3.40L102.82 4.69L102.82 40.69L111.01 39.40Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.1"/>
+  <path d="M102.82 4.69L48.26 -13.89L48.26 22.11L102.82 40.69Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.1"/>
+  <path d="M48.26 -13.89L41.00 -21.82L41.00 14.18L48.26 22.11Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.1"/>
+  <g transform="translate(0 -46) scale(1 .59) rotate(120)">
+  <g transform="translate(0 -56)">
+  <path d="M-15 0L-23 -13V-76L-17 -82H17L23 -76V-13L15 0Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.8"/>
+  <path d="M-22 -26h44" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M-20 -30h40" fill="none" stroke="var(--sea)" stroke-width="2"/>
+  <path d="M-22 -55h44" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M-20 -59h40" fill="none" stroke="var(--sea)" stroke-width="2"/>
+  <circle cx="0" cy="-13" r="6" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M2.90 -13.00L1.45 -10.49L-1.45 -10.49L-2.90 -13.00L-1.45 -15.51L1.45 -15.51Z" fill="var(--teal)" stroke="var(--teal)" stroke-width="0.6"/>
+  <circle cx="0" cy="-41" r="6" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M2.90 -41.00L1.45 -38.49L-1.45 -38.49L-2.90 -41.00L-1.45 -43.51L1.45 -43.51Z" fill="var(--teal)" stroke="var(--teal)" stroke-width="0.6"/>
+  <circle cx="0" cy="-68" r="6" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M2.90 -68.00L1.45 -65.49L-1.45 -65.49L-2.90 -68.00L-1.45 -70.51L1.45 -70.51Z" fill="var(--teal)" stroke="var(--teal)" stroke-width="0.6"/>
+  <path d="M-15 0H15" fill="none" stroke="var(--teal)" stroke-width="3"/>
+  </g>
+  </g>
+  <path d="M-41.00 -21.82L-48.26 -13.89L-48.26 22.11L-41.00 14.18Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.1"/>
+  <path d="M-48.26 -13.89L-102.82 4.69L-102.82 40.69L-48.26 22.11Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.1"/>
+  <path d="M-102.82 4.69L-111.01 3.40L-111.01 39.40L-102.82 40.69Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.1"/>
+  <path d="M-111.01 3.40L-128.01 -13.98L-128.01 22.02L-111.01 39.40Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.1"/>
+  <g transform="translate(0 -46) scale(1 .59) rotate(240)">
+  <g transform="translate(0 -56)">
+  <path d="M-15 0L-23 -13V-76L-17 -82H17L23 -76V-13L15 0Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.8"/>
+  <path d="M-22 -26h44" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M-20 -30h40" fill="none" stroke="var(--sea)" stroke-width="2"/>
+  <path d="M-22 -55h44" fill="none" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M-20 -59h40" fill="none" stroke="var(--sea)" stroke-width="2"/>
+  <circle cx="0" cy="-13" r="6" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M2.90 -13.00L1.45 -10.49L-1.45 -10.49L-2.90 -13.00L-1.45 -15.51L1.45 -15.51Z" fill="var(--teal)" stroke="var(--teal)" stroke-width="0.6"/>
+  <circle cx="0" cy="-41" r="6" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M2.90 -41.00L1.45 -38.49L-1.45 -38.49L-2.90 -41.00L-1.45 -43.51L1.45 -43.51Z" fill="var(--teal)" stroke="var(--teal)" stroke-width="0.6"/>
+  <circle cx="0" cy="-68" r="6" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M2.90 -68.00L1.45 -65.49L-1.45 -65.49L-2.90 -68.00L-1.45 -70.51L1.45 -70.51Z" fill="var(--teal)" stroke="var(--teal)" stroke-width="0.6"/>
+  <path d="M-15 0H15" fill="none" stroke="var(--teal)" stroke-width="3"/>
+  </g>
+  </g>
+  <g transform="translate(0 -10) scale(1 .59) rotate(0)">
+  <path d="M0 -47V-17" fill="none" stroke="var(--white)" stroke-width="3.4"/>
+  <path d="M-5 -24L0 -11L5 -24Z" fill="var(--white)" stroke="var(--white)" stroke-width="1"/>
+  </g>
+  <g transform="translate(0 -10) scale(1 .59) rotate(120)">
+  <path d="M0 -47V-17" fill="none" stroke="var(--white)" stroke-width="3.4"/>
+  <path d="M-5 -24L0 -11L5 -24Z" fill="var(--white)" stroke="var(--white)" stroke-width="1"/>
+  </g>
+  <g transform="translate(0 -10) scale(1 .59) rotate(240)">
+  <path d="M0 -47V-17" fill="none" stroke="var(--white)" stroke-width="3.4"/>
+  <path d="M-5 -24L0 -11L5 -24Z" fill="var(--white)" stroke="var(--white)" stroke-width="1"/>
+  </g>
+  </g>
+  <text x="180" y="35" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)">Equal travel  ·  120° apart</text>
+</svg>

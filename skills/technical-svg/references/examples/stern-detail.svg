@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="404" viewBox="0 0 360 404" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Propeller · Stern detail</title>
+  <desc id="desc">The framed stern of a coastal ship is enlarged six times. The shaft emerges from the stern tube, enters the propeller hub and ends at the retaining nut. The rudder is behind the propeller, at left.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc;--white:#ffffff;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--tin:#edf2f8;--sea:#99e0d5;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19;--white:#ffffff;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--tin:#233244;--sea:#246459;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="404" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="coaster">
+  <path d="M23 89H254L294 80H337Q327 100 322 117Q319 128 300 131L276 133H72Q68 132 64 124L60 117Q58 112 49 112H29Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M29 106H83V133H73Q69 132 66 127L61.5 118Q59 112 50 112H29Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.1"/>
+  <path d="M35 109H81V128H74Q70 126 66 118Q63 109 51 109Z" fill="var(--tin)" stroke="none" stroke-width="1.6"/>
+  <rect x="44" y="111" width="1.5" height="7" rx="0" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.1"/>
+  <path d="M40.5 115.8L47.9 115.4Q49.2 116 49 120L47 131.5Q46.8 132 46 132L39 131.5Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.1"/>
+  <path d="M46.7 116.2L48.6 116.1L46.7 131.6L44.8 131.5Z" fill="var(--sea)" stroke="none" stroke-width="1.6"/>
+  <rect x="55.8" y="123.05" width="20" height="1.9" rx="0" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.1"/>
+  <path d="M63.3 121.7H78V126.3H63.3Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.1"/>
+  <path d="M54.4 123Q53.9 118 55.8 116Q58 116 59.2 117.4L56.8 123Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.1"/>
+  <path d="M54.7 125L56.4 131.9Q58.2 131.8 59.2 130.5L56.7 125Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.1"/>
+  <path d="M52.4 123L58.9 122.1V125.9L52.4 125Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.1"/>
+  <rect x="51.3" y="123.24" width="1.1" height="1.52" rx="0.14" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.1"/>
+  <path d="M24 88H263L292 80H337L325 107H27Z" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="53" cy="96" r="2.5" fill="var(--white)" stroke="none" stroke-width="1.6"/>
+  <circle cx="68" cy="96" r="2.5" fill="var(--white)" stroke="none" stroke-width="1.6"/>
+  <circle cx="83" cy="96" r="2.5" fill="var(--white)" stroke="none" stroke-width="1.6"/>
+  <circle cx="299" cy="96" r="2.5" fill="var(--white)" stroke="none" stroke-width="1.6"/>
+  <circle cx="311" cy="96" r="2.5" fill="var(--white)" stroke="none" stroke-width="1.6"/>
+  <rect x="42" y="61" width="56" height="26" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="39" y="50" width="64" height="13" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="44" y="53" width="6" height="6" rx="1" fill="var(--deep)" stroke="var(--edge)" stroke-width="1"/>
+  <rect x="54" y="53" width="6" height="6" rx="1" fill="var(--deep)" stroke="var(--edge)" stroke-width="1"/>
+  <rect x="64" y="53" width="6" height="6" rx="1" fill="var(--deep)" stroke="var(--edge)" stroke-width="1"/>
+  <rect x="74" y="53" width="6" height="6" rx="1" fill="var(--deep)" stroke="var(--edge)" stroke-width="1"/>
+  <rect x="84" y="53" width="6" height="6" rx="1" fill="var(--deep)" stroke="var(--edge)" stroke-width="1"/>
+  <rect x="94" y="53" width="6" height="6" rx="1" fill="var(--deep)" stroke="var(--edge)" stroke-width="1"/>
+  <circle cx="50" cy="73" r="2.3" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="62" cy="73" r="2.3" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="74" cy="73" r="2.3" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="86" cy="73" r="2.3" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <rect x="109" y="63" width="14" height="24" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="108" y="61" width="16" height="6" rx="2" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M72 50V22M61 33H84M65 41H80M305 80V54M299 62H311" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <rect x="139" y="77" width="41" height="11" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="141" y="74" width="37" height="4" rx="1" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="184" y="77" width="41" height="11" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="186" y="74" width="37" height="4" rx="1" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="229" y="77" width="41" height="11" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="231" y="74" width="37" height="4" rx="1" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M17 114H343" fill="none" stroke="var(--blue)" stroke-width="1.3" stroke-dasharray="8 5"/>
+  <rect x="29" y="106" width="54" height="30" rx="1" fill="none" stroke="var(--teal)" stroke-width="1.55"/>
+  </g>
+  <path d="M29 136L18 190M83 136L342 190" fill="none" stroke="var(--teal)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <g id="stern-detail">
+  <g transform="translate(18 190) rotate(0) scale(6)">
+  <g transform="translate(-29 -106)">
+  <path d="M29 106H83V133H73Q69 132 66 127L61.5 118Q59 112 50 112H29Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="0.27499999999999997"/>
+  <path d="M35 109H81V128H74Q70 126 66 118Q63 109 51 109Z" fill="var(--tin)" stroke="none" stroke-width="1.6"/>
+  <rect x="44" y="111" width="1.5" height="7" rx="0" fill="var(--metal)" stroke="var(--edge)" stroke-width="0.27499999999999997"/>
+  <path d="M40.5 115.8L47.9 115.4Q49.2 116 49 120L47 131.5Q46.8 132 46 132L39 131.5Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="0.27499999999999997"/>
+  <path d="M46.7 116.2L48.6 116.1L46.7 131.6L44.8 131.5Z" fill="var(--sea)" stroke="none" stroke-width="1.6"/>
+  <path d="M45 116.1L43.6 131.3" fill="none" stroke="var(--teal)" stroke-width="0.24"/>
+  <rect x="55.8" y="123.05" width="20" height="1.9" rx="0" fill="var(--metal)" stroke="var(--edge)" stroke-width="0.27499999999999997"/>
+  <path d="M63.3 121.7H78V126.3H63.3Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="0.27499999999999997"/>
+  <path d="M64 122.6H77.4" fill="none" stroke="var(--tin)" stroke-width="0.42"/>
+  <rect x="62.8" y="121.4" width="1.35" height="5.2" rx="0.1" fill="var(--tin)" stroke="var(--edge)" stroke-width="0.27499999999999997"/>
+  <path d="M58 123.6H62.6" fill="none" stroke="var(--tin)" stroke-width="0.28"/>
+  <path d="M54.4 123Q53.9 118 55.8 116Q58 116 59.2 117.4L56.8 123Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="0.27499999999999997"/>
+  <path d="M54.7 125L56.4 131.9Q58.2 131.8 59.2 130.5L56.7 125Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="0.27499999999999997"/>
+  <path d="M55.5 122Q55 119 56.2 116.8M56 126L57.4 130.8" fill="none" stroke="var(--sand)" stroke-width="0.44"/>
+  <path d="M52.4 123L58.9 122.1V125.9L52.4 125Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="0.27499999999999997"/>
+  <rect x="51.3" y="123.24" width="1.1" height="1.52" rx="0.14" fill="var(--metal)" stroke="var(--edge)" stroke-width="0.27499999999999997"/>
+  <path d="M53.3 123.6L58.3 123" fill="none" stroke="var(--sand)" stroke-width="0.32"/>
+  </g>
+  </g>
+  </g>
+  <path d="M102 303L81 377H69" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="102" cy="303" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="63" y="382" text-anchor="end" font-size="14" font-weight="600" fill="var(--teal)">Rudder</text>
+  <path d="M168 298L134 377H146" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="168" cy="298" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="152" y="382" text-anchor="start" font-size="14" font-weight="600" fill="var(--amber)">Hub</text>
+  <path d="M207 299L243 377H255" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="207" cy="299" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="261" y="382" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Shaft</text>
+  <path d="M294 303L319 209H307" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="294" cy="303" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="301" y="214" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">Stern tube</text>
+</svg>

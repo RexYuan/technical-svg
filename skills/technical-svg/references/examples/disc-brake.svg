@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="366" viewBox="0 0 360 366" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Where do the pads grip the rotor? · Swept track</title>
+  <desc id="desc">Six mounting holes join the hub to the rotor. The pierced outer band passes between pads in the fixed caliper.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--steel:#d7e1ed;--metal:#adbed1;--sky:#bfd5ff}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--steel:#2c3d54;--metal:#4f6580;--sky:#294b86}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="366" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="disc" transform="translate(164 179)">
+  <g transform="translate(0 0) rotate(0)">
+  <path d="M27 -17C65 -13 88 19 114 1L109 38C92 17 55 -6 28 7Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M43 -7Q75 -1 96 13" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(60)">
+  <path d="M27 -17C65 -13 88 19 114 1L109 38C92 17 55 -6 28 7Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M43 -7Q75 -1 96 13" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(120)">
+  <path d="M27 -17C65 -13 88 19 114 1L109 38C92 17 55 -6 28 7Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M43 -7Q75 -1 96 13" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(180)">
+  <path d="M27 -17C65 -13 88 19 114 1L109 38C92 17 55 -6 28 7Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M43 -7Q75 -1 96 13" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(240)">
+  <path d="M27 -17C65 -13 88 19 114 1L109 38C92 17 55 -6 28 7Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M43 -7Q75 -1 96 13" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(300)">
+  <path d="M27 -17C65 -13 88 19 114 1L109 38C92 17 55 -6 28 7Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M43 -7Q75 -1 96 13" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  </g>
+  <circle cx="0" cy="0" r="45" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="23" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <circle cx="34.0" cy="0.0" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <circle cx="17.0" cy="29.44" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <circle cx="-17.0" cy="29.44" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <circle cx="-34.0" cy="0.0" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <circle cx="-17.0" cy="-29.44" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <circle cx="17.0" cy="-29.44" r="5" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.3"/>
+  <path d="M-132 0a132 132 0 1 0 264 0a132 132 0 1 0 -264 0M-103 0a103 103 0 1 1 206 0a103 103 0 1 1 -206 0" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.9"/>
+  <g transform="translate(0 0) rotate(0)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(20)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(40)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(60)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(80)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(100)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(120)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(140)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(160)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(180)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(200)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(220)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(240)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(260)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(280)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(300)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(320)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  <g transform="translate(0 0) rotate(340)">
+  <circle cx="112" cy="-6" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="123" cy="4" r="3.25" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.25"/>
+  </g>
+  </g>
+  <g id="caliper">
+  <path d="M278 141Q312 127 322 78" fill="none" stroke="var(--edge)" stroke-width="4"/>
+  <path d="M278 141Q312 127 322 78" fill="none" stroke="var(--metal)" stroke-width="1.7"/>
+  <g transform="translate(164 179) rotate(8)">
+  <path d="M96 -56H131L146 -38V38L131 56H96L81 40V-40Z" fill="var(--sky)" stroke="var(--blue)" stroke-width="2"/>
+  <rect x="91" y="-31" width="42" height="62" rx="10" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.5"/>
+  <circle cx="111" cy="-42" r="6" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.2"/>
+  <path d="M113.90 -42.00L112.45 -39.49L109.55 -39.49L108.10 -42.00L109.55 -44.51L112.45 -44.51Z" fill="var(--blue)" stroke="var(--blue)" stroke-width="0.6"/>
+  <circle cx="111" cy="42" r="6" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.2"/>
+  <path d="M113.90 42.00L112.45 44.51L109.55 44.51L108.10 42.00L109.55 39.49L112.45 39.49Z" fill="var(--blue)" stroke="var(--blue)" stroke-width="0.6"/>
+  <path d="M101 -18h22" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <path d="M101 -6h22" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <path d="M101 6h22" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <path d="M101 18h22" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  </g>
+  </g>
+  <path d="M35.47 241.69A143 143 0 0 1 51.31 90.96" fill="none" stroke="var(--teal)" stroke-width="2.2" marker-end="url(#tip-teal)"/>
+  <path d="M126 70L85 25H73" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="126" cy="70" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="67" y="30" text-anchor="end" font-size="14" font-weight="600" fill="var(--teal)">Track</text>
+  <path d="M159 216L121 333H109" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="159" cy="216" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="103" y="338" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">Hub</text>
+  <path d="M287 209L260 327H272" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="287" cy="209" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="278" y="332" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Caliper</text>
+</svg>

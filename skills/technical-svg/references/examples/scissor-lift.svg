@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="374" viewBox="0 0 360 374" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Why does the platform stay level? · Mobile lift</title>
+  <desc id="desc">Each stage has equal crossed arms. The center pin bisects both arms. The rollers on the right move in as the lift rises.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--tin:#edf2f8;--sea:#99e0d5;--sky:#bfd5ff;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--tin:#233244;--sea:#246459;--sky:#294b86;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-amber" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--amber)"/></marker>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="374" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="chassis">
+  <path d="M25 335H334" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M64 282H267L282 299V320H48V298Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.8"/>
+  <rect x="61" y="269" width="202" height="17" rx="3" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="181" y="272" width="71" height="11" rx="5" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="85" cy="312" r="23" fill="var(--deep)" stroke="var(--ink)" stroke-width="1.75"/>
+  <circle cx="85" cy="312" r="17" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="85" cy="312" r="13" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="94.0" cy="312.0" r="1.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="85.0" cy="321.0" r="1.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="76.0" cy="312.0" r="1.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="85.0" cy="303.0" r="1.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="85" cy="312" r="5" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M87.32 312.00L86.16 314.01L83.84 314.01L82.68 312.00L83.84 309.99L86.16 309.99Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="244" cy="312" r="23" fill="var(--deep)" stroke="var(--ink)" stroke-width="1.75"/>
+  <circle cx="244" cy="312" r="17" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="244" cy="312" r="13" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="253.0" cy="312.0" r="1.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="244.0" cy="321.0" r="1.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="235.0" cy="312.0" r="1.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="244.0" cy="303.0" r="1.6" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="244" cy="312" r="5" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M246.32 312.00L245.16 314.01L242.84 314.01L241.68 312.00L242.84 309.99L245.16 309.99Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <rect x="123" y="290" width="84" height="25" rx="3" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M131 307l4 -10" fill="none" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M138 307l4 -10" fill="none" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M145 307l4 -10" fill="none" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M152 307l4 -10" fill="none" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M159 307l4 -10" fill="none" stroke="var(--amber)" stroke-width="1.6"/>
+  <rect x="179" y="297" width="18" height="10" rx="2" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="184" cy="302" r="2" fill="var(--sea)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g id="cage">
+  <rect x="50" y="111" width="229" height="15" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="181" y="113" width="76" height="10" rx="5" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M55 100V40" fill="none" stroke="var(--amber)" stroke-width="3"/>
+  <path d="M119 100V40" fill="none" stroke="var(--amber)" stroke-width="3"/>
+  <path d="M212 100V40" fill="none" stroke="var(--amber)" stroke-width="3"/>
+  <path d="M273 100V40" fill="none" stroke="var(--amber)" stroke-width="3"/>
+  <rect x="55" y="35" width="218" height="5" rx="2" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M55 68H119M212 68H273M119 72H212" fill="none" stroke="var(--amber)" stroke-width="2.5"/>
+  <rect x="117" y="65" width="7" height="14" rx="2" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.5"/>
+  <rect x="209" y="65" width="7" height="14" rx="2" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.5"/>
+  <rect x="219" y="46" width="41" height="19" rx="4" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="229" cy="56" r="2.3" fill="var(--tin)" stroke="none" stroke-width="1.6"/>
+  <circle cx="239" cy="56" r="2.3" fill="var(--tin)" stroke="none" stroke-width="1.6"/>
+  <circle cx="249" cy="56" r="2.3" fill="var(--tin)" stroke="none" stroke-width="1.6"/>
+  <path d="M50 92H279V111H50Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M56 106l5 -9" fill="none" stroke="var(--amber)" stroke-width="2.9"/>
+  <path d="M64 106l5 -9" fill="none" stroke="var(--amber)" stroke-width="2.9"/>
+  <path d="M72 106l5 -9" fill="none" stroke="var(--amber)" stroke-width="2.9"/>
+  <path d="M249 106l5 -9" fill="none" stroke="var(--amber)" stroke-width="2.9"/>
+  <path d="M257 106l5 -9" fill="none" stroke="var(--amber)" stroke-width="2.9"/>
+  <path d="M265 106l5 -9" fill="none" stroke="var(--amber)" stroke-width="2.9"/>
+  </g>
+  <g id="two-stages">
+  <path d="M86 198L236 278" fill="none" stroke="var(--blue)" stroke-width="15"/>
+  <path d="M86 198L236 278" fill="none" stroke="var(--sky)" stroke-width="12"/>
+  <path d="M86 278L236 198" fill="none" stroke="var(--teal)" stroke-width="15"/>
+  <path d="M86 278L236 198" fill="none" stroke="var(--sea)" stroke-width="12"/>
+  <path d="M93 272.26666666666665l136 -72.53333333333333" fill="none" stroke="var(--mint)" stroke-width="1.5"/>
+  <circle cx="161.0" cy="238.0" r="7" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M164.48 238.00L162.74 241.01L159.26 241.01L157.52 238.00L159.26 234.99L162.74 234.99Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <path d="M86 118L236 198" fill="none" stroke="var(--blue)" stroke-width="15"/>
+  <path d="M86 118L236 198" fill="none" stroke="var(--sky)" stroke-width="12"/>
+  <path d="M86 198L236 118" fill="none" stroke="var(--teal)" stroke-width="15"/>
+  <path d="M86 198L236 118" fill="none" stroke="var(--sea)" stroke-width="12"/>
+  <path d="M93 192.26666666666668l136 -72.53333333333333" fill="none" stroke="var(--mint)" stroke-width="1.5"/>
+  <circle cx="161.0" cy="158.0" r="7" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M164.48 158.00L162.74 161.01L159.26 161.01L157.52 158.00L159.26 154.99L162.74 154.99Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="86" cy="278" r="8" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.7"/>
+  <circle cx="86" cy="278" r="3" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="236" cy="278" r="10" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.9"/>
+  <circle cx="236" cy="278" r="3" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="86" cy="198" r="8" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.7"/>
+  <circle cx="86" cy="198" r="3" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="236" cy="198" r="8" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.7"/>
+  <circle cx="236" cy="198" r="3" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="86" cy="118" r="8" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.7"/>
+  <circle cx="86" cy="118" r="3" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="236" cy="118" r="10" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.9"/>
+  <circle cx="236" cy="118" r="3" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <path d="M34 190V129" fill="none" stroke="var(--blue)" stroke-width="2.1" marker-end="url(#tip-blue)"/>
+  <path d="M267 254H232" fill="none" stroke="var(--amber)" stroke-width="2" marker-end="url(#tip-amber)"/>
+  <path d="M237 118L286 91H298" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="237" cy="118" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="304" y="96" text-anchor="start" font-size="14" font-weight="600" fill="var(--amber)">Roller</text>
+  <path d="M161 158L282 182H294" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="161" cy="158" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="300" y="187" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Pin</text>
+</svg>
