@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="358" viewBox="0 0 360 358" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Which jaw moves when the worm turns? · Forged profile</title>
+  <desc id="desc">The fixed jaw and handle form one piece. Rotating the worm slides the toothed rack and movable jaw along the guide.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--bronze:#edaf53;--tin:#edf2f8;--sea:#99e0d5;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--bronze:#74481e;--tin:#233244;--sea:#246459;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="358" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="tool">
+  <g transform="translate(131 115) rotate(-38)">
+  <path d="M-21 74Q-21 60 -39 52L-77 34Q-87 29 -87 14V-39L-70 -83Q-66 -91 -57 -91H-44V-13H61L73 5Q73 30 50 48L30 61Q21 68 20 79L18 259Q18 278 0 278Q-19 278 -19 259Z" fill="var(--steel)" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M-81 8V-37L-65 -81L-50 -86V-9H-66Z" fill="var(--tin)" stroke="none" stroke-width="1.6"/>
+  <path d="M-43 -87V-15" fill="none" stroke="var(--blue)" stroke-width="3.2"/>
+  <path d="M-10 87Q0 75 10 87L9 223Q0 234 -9 223Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M-6 91V219" fill="none" stroke="var(--tin)" stroke-width="2"/>
+  <path d="M15 81L13 243" fill="none" stroke="var(--tin)" stroke-width="2"/>
+  <circle cx="0" cy="258" r="10" fill="var(--paper)" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M-73 -8H62L69 4L58 12H-73Z" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.6"/>
+  <g transform="translate(0 0)">
+  <path d="M19 -79H32L53 -51L64 -17V0H-55V-11H7Q19 -11 19 -25Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M26 -69L42 -48L54 -18H25Z" fill="var(--sea)" stroke="none" stroke-width="1.6"/>
+  <path d="M19 -77V-23" fill="none" stroke="var(--teal)" stroke-width="3"/>
+  <path d="M-50 0h7l-1 10h-6Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M-40 0h7l-1 10h-6Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M-30 0h7l-1 10h-6Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M-20 0h7l-1 10h-6Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M-10 0h7l-1 10h-6Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M0 0h7l-1 10h-6Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M10 0h7l-1 10h-6Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M20 0h7l-1 10h-6Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M30 0h7l-1 10h-6Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M40 0h7l-1 10h-6Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1"/>
+  <path d="M50 0h7l-1 10h-6Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1"/>
+  </g>
+  <rect x="-43" y="10" width="77" height="33" rx="6" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="-35" y="14" width="61" height="24" rx="3" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M-34 10l7 1 -6 29 -7 -1Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M-33 13l-5 23" fill="none" stroke="var(--sand)" stroke-width="1.6"/>
+  <path d="M-24 10l7 1 -6 29 -7 -1Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M-23 13l-5 23" fill="none" stroke="var(--sand)" stroke-width="1.6"/>
+  <path d="M-14 10l7 1 -6 29 -7 -1Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M-13 13l-5 23" fill="none" stroke="var(--sand)" stroke-width="1.6"/>
+  <path d="M-4 10l7 1 -6 29 -7 -1Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M-3 13l-5 23" fill="none" stroke="var(--sand)" stroke-width="1.6"/>
+  <path d="M6 10l7 1 -6 29 -7 -1Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M7 13l-5 23" fill="none" stroke="var(--sand)" stroke-width="1.6"/>
+  <path d="M16 10l7 1 -6 29 -7 -1Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M17 13l-5 23" fill="none" stroke="var(--sand)" stroke-width="1.6"/>
+  <path d="M-76 24H-44M34 24H62" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="-57" cy="24" r="7" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M-53.52 24.00L-55.26 27.01L-58.74 27.01L-60.48 24.00L-58.74 20.99L-55.26 20.99Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  </g>
+  </g>
+  <path d="M54 97L29 31H35" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="54" cy="97" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="41" y="36" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Fixed</text>
+  <path d="M127 52L178 29H200" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="127" cy="52" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="206" y="34" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Sliding jaw</text>
+  <path d="M137 141L104 206H95" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="137" cy="141" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="89" y="211" text-anchor="end" font-size="14" font-weight="600" fill="var(--amber)">Worm</text>
+</svg>

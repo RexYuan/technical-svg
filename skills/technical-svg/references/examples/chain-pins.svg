@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="348" viewBox="0 0 360 348" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">What connects two inner links? · Pin assembly</title>
+  <desc id="desc">An outer plate carries two pins. Each pin passes through a bushing in an adjacent inner link. A cover plate closes the pair.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--tin:#edf2f8;--sea:#99e0d5;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--tin:#233244;--sea:#246459;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="348" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <path d="M122 25V313" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M238 25V313" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <g transform="translate(122 277) scale(1 .54)">
+  <g transform="translate(0 0) scale(1.16)">
+  <path d="M0 -31C27 -31 32 -19 50 -19S73 -31 100 -31A31 31 0 0 1 100 31C73 31 68 19 50 19S27 31 0 31A31 31 0 0 1 0 -31Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.75"/>
+  <circle cx="0" cy="0" r="15" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="20" fill="none" stroke="var(--teal)" stroke-width="1.2"/>
+  <circle cx="100" cy="0" r="15" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="100" cy="0" r="20" fill="none" stroke="var(--teal)" stroke-width="1.2"/>
+  </g>
+  </g>
+  <g transform="translate(122 267) scale(1 .54)">
+  <g transform="translate(0 0) scale(1.16)">
+  <path d="M0 -31C27 -31 32 -19 50 -19S73 -31 100 -31A31 31 0 0 1 100 31C73 31 68 19 50 19S27 31 0 31A31 31 0 0 1 0 -31Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.75"/>
+  <circle cx="0" cy="0" r="15" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="20" fill="none" stroke="var(--teal)" stroke-width="1.2"/>
+  <circle cx="100" cy="0" r="15" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="100" cy="0" r="20" fill="none" stroke="var(--teal)" stroke-width="1.2"/>
+  </g>
+  </g>
+  <path d="M109 116v150a13 6.5 0 0 0 26 0v-150Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="122" cy="116" rx="13" ry="6.5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <path d="M115.5 123.5v148" fill="none" stroke="var(--paper)" stroke-width="1"/>
+  <path d="M94 184v46a28 14 0 0 0 56 0v-46Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="122" cy="184" rx="28" ry="14" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <path d="M104 176v8a18 9 0 0 0 36 0v-8Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.4"/>
+  <ellipse cx="122" cy="176" rx="18" ry="9" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.4"/>
+  <ellipse cx="122" cy="176" rx="14" ry="7" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M105 198v39" fill="none" stroke="var(--tin)" stroke-width="3"/>
+  <path d="M109 116v60a13 6.5 0 0 0 26 0v-60Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="122" cy="116" rx="13" ry="6.5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <path d="M115.5 123.5v58" fill="none" stroke="var(--paper)" stroke-width="1"/>
+  <path d="M225 116v150a13 6.5 0 0 0 26 0v-150Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="238" cy="116" rx="13" ry="6.5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <path d="M231.5 123.5v148" fill="none" stroke="var(--paper)" stroke-width="1"/>
+  <path d="M210 184v46a28 14 0 0 0 56 0v-46Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="238" cy="184" rx="28" ry="14" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <path d="M220 176v8a18 9 0 0 0 36 0v-8Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.4"/>
+  <ellipse cx="238" cy="176" rx="18" ry="9" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.4"/>
+  <ellipse cx="238" cy="176" rx="14" ry="7" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M221 198v39" fill="none" stroke="var(--tin)" stroke-width="3"/>
+  <path d="M225 116v60a13 6.5 0 0 0 26 0v-60Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="238" cy="116" rx="13" ry="6.5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <path d="M231.5 123.5v58" fill="none" stroke="var(--paper)" stroke-width="1"/>
+  <g transform="translate(122 61) scale(1 .54)">
+  <g transform="translate(0 0) scale(1.16)">
+  <path d="M0 -31C27 -31 32 -19 50 -19S73 -31 100 -31A31 31 0 0 1 100 31C73 31 68 19 50 19S27 31 0 31A31 31 0 0 1 0 -31Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.75"/>
+  <circle cx="0" cy="0" r="15" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="20" fill="none" stroke="var(--teal)" stroke-width="1.2"/>
+  <circle cx="100" cy="0" r="15" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="100" cy="0" r="20" fill="none" stroke="var(--teal)" stroke-width="1.2"/>
+  </g>
+  </g>
+  <g transform="translate(122 51) scale(1 .54)">
+  <g transform="translate(0 0) scale(1.16)">
+  <path d="M0 -31C27 -31 32 -19 50 -19S73 -31 100 -31A31 31 0 0 1 100 31C73 31 68 19 50 19S27 31 0 31A31 31 0 0 1 0 -31Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.75"/>
+  <circle cx="0" cy="0" r="15" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="20" fill="none" stroke="var(--teal)" stroke-width="1.2"/>
+  <circle cx="100" cy="0" r="15" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="100" cy="0" r="20" fill="none" stroke="var(--teal)" stroke-width="1.2"/>
+  </g>
+  </g>
+  <path d="M176 50L243 21H258" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="176" cy="50" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="264" y="26" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Cover</text>
+  <path d="M226 131L187 109H170" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="226" cy="131" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="164" y="114" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">Pin</text>
+  <path d="M96 209L65 177H61" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="96" cy="209" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="55" y="182" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">Roller</text>
+  <path d="M255 173L276 151H282" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="255" cy="173" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="288" y="156" text-anchor="start" font-size="14" font-weight="600" fill="var(--amber)">Bush</text>
+  <path d="M182 278L239 318H249" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="182" cy="278" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="255" y="323" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Plate</text>
+</svg>

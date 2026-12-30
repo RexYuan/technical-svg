@@ -121,6 +121,14 @@ Separate views when they answer different questions or need different geometry. 
 
 Cross-check the views with one shared quantity. A byte keeps its offset and a pulse keeps its arrival time. For rates and totals, name the interval in each view. The [belt drive](references/examples/belt-drive.svg) shows two turns of the small pulley. The [travel comparison](references/examples/belt-travel.svg) shows one. Compare distances per turn before checking the totals.
 
+## Move between the whole and a detail
+
+Pick a feature the reader can recognize at both scales. In the [radial engine](references/examples/radial-engine.svg), repeat the fins and paired covers around the crankcase. Keep that profile in the [section](references/examples/cylinder-section.svg) so the reader can place the piston inside one of the seven cylinders. Enlarge the part until the smallest relevant joint is clear. Labels stay at reading size.
+
+Change viewpoint when the outline hides the answer. The [excavator profile](references/examples/excavator.svg) exposes the bucket hinge. Looking into the [bucket](references/examples/excavator-bucket.svg) separates all five teeth. Keep the attachment points, relative sizes and wear surfaces consistent. At the new angle, check which edges disappear behind the near face.
+
+Use the setting to explain an interaction. The river and tug show what the [bridge](references/examples/bascule-bridge.svg) clears. Its pier gives both positions one fixed pivot. Draw the current pose in full, keep only the earlier outlines needed for comparison and distinguish them by line pattern. Trace each arc from its own moving feature about the common pivot. Keep leaders clear of both poses and the space swept between them.
+
 ## Keep track of the same item
 
 - **Choose what to hold still.** If links change but order survives, give each item a fixed column. In the [tree rotation](references/examples/tree-rotation.svg), one quiet band runs through both copies of key 25. The incoming arrow switches sides. If order itself changes, keep the slots fixed and carry the item’s mark with it.

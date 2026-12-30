@@ -71,3 +71,16 @@ For rotating parts, lay out the [gear pair face on](examples/gear-reduction.svg)
 - In the [rack and pinion](examples/rack-pinion.svg), keep a witness mark on one tooth. Compare the number of teeth passing the contact with [travel](examples/rack-travel.svg) measured in rack pitches.
 - Keep the supports fixed in the [lead screw](examples/lead-screw.svg). Each revolution in the [unwrapped view](examples/screw-lead.svg) gains one lead. Here one start makes the lead equal to the pitch. Multiply pitch by the number of starts for other screws.
 - For a [board header](examples/header-faces.svg), mark pin 1 and identify the flip axis. Follow an off-center contact through the [pin row](examples/header-pins.svg) and verify the neighboring numbers from both sides.
+
+## Machines and close-ups
+
+- Follow the [hairspring](examples/watch-balance.svg) to its inner end. In the [exploded balance](examples/balance-exploded.svg), project the coils and rim onto parallel planes. Keep the collet bore on the staff axis as the parts separate.
+- For a [roller chain](examples/roller-chain.svg), align pin centers across both views. In a [pin assembly](examples/chain-pins.svg), keep the pin, bushing and roller concentric. Check that both pins meet the holes in the cover plate.
+- In the [hub section](examples/keyed-hub.svg), let the key straddle the shaft boundary. In the [exposed seat](examples/shaft-keyseat.svg), carry the same width along the shaft. Dimension the true section and project the key and slot together.
+- Keep the [wrench handle](examples/adjustable-wrench.svg) continuous with its fixed jaw. In the [detail](examples/wrench-jaws.svg), carry the movable jaw’s color into the rack. Draw the sliding arrow parallel to the guide.
+- Draw the back of each [spring turn](examples/coilover.svg) before the damper and the front after it. In the [axial cut](examples/damper-section.svg), intersect each turn with the cutting plane. Stagger the two rows of wire sections to show the helix.
+- In the [pump casing](examples/pump-volute.svg), follow the widening passage to the outlet. Keep the [cover inlet](examples/pump-impeller.svg) centered over the impeller eye. Check vane curvature against the rotation direction from the stated viewpoint.
+- Build the [radial engine](examples/radial-engine.svg) by rotating a single cylinder around the crankcase at equal intervals. Keep the [enlarged section](examples/cylinder-section.svg) oriented like the top cylinder. Leave the bore clear of hatching.
+- Follow the pins from the [excavator boom](examples/excavator.svg) through the linkage. Turn the [bucket](examples/excavator-bucket.svg) until the mounting lugs and the teeth separate. Count teeth along the inclined edge, including the ends.
+- Use the [tower](examples/offshore-turbine.svg) to locate the [nacelle](examples/turbine-nacelle.svg). Carry the tower axis into the yaw ring. Follow the hub through the bearing to the gearbox. This example assumes a geared drivetrain.
+- For a [bascule bridge](examples/bascule-bridge.svg), rotate the span and counterweight as one rigid group around the trunnion. Verify that the long arm rises while the short arm drops. Keep the river, far abutment and pier stationary.

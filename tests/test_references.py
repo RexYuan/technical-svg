@@ -88,6 +88,32 @@ class ReferenceTests(unittest.TestCase):
             total += covered
         self.assertIn(f"across {total} scenarios", (ROOT / "GALLERY.md").read_text())
 
+    def test_radial_engine(self):
+        engine = ET.parse(REFS / "examples/radial-engine.svg").find("{*}g[@id='engine']")
+        bank = engine.findall("{*}g")
+        self.assertEqual(len(bank), 7)
+        for i, barrel in enumerate(bank):
+            angle = float(barrel.get("transform").removeprefix("rotate(").removesuffix(")"))
+            self.assertAlmostEqual(angle, i * 360 / 7, places=4)
+
+    def test_bascule_bridge(self):
+        root = ET.parse(REFS / "examples/bascule-bridge.svg")
+        pier, closed, motion, raised = [root.find(f".//{{*}}g[@id='{name}']") for name in
+                                       ("trunnion-pier", "closed-position", "rotation", "raised-position")]
+        for group in (closed, motion, raised):
+            self.assertEqual(group.get("transform"), pier.get("transform"))
+        self.assertEqual(raised.find("{*}g").get("transform"), "rotate(-60)")
+        self.assertEqual(motion.find("{*}text").text, "60°")
+        # Both ends of every arrow must lie on a circle centered at the trunnion.
+        arcs = motion.findall("{*}path[@marker-end]")
+        self.assertEqual(len(arcs), 3)
+        for arc in arcs:
+            x, y, rx, ry, _, _, sweep, u, v = map(float, re.findall(r"-?[\d.]+", arc.get("d")))
+            self.assertEqual(rx, ry)
+            self.assertEqual(sweep, 0)
+            self.assertAlmostEqual(math.hypot(x, y), rx, delta=.01)
+            self.assertAlmostEqual(math.hypot(u, v), rx, delta=.01)
+
     def test_tree_rotation(self):
         tree = ET.parse(REFS / "examples/tree-rotation.svg").find("{*}g[@id='fixed-key-columns']")
         keys = [t for t in tree.findall("{*}text") if t.text.isdigit()]

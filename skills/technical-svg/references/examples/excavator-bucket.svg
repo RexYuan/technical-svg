@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="348" viewBox="0 0 360 348" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">From the boom pivot to the teeth · Bucket and teeth</title>
+  <desc id="desc">The boom carries the stick. The bucket hinges at the stick tip and a short linkage controls its angle. Five teeth span the cutting edge.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--paper:#ffffff;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc;--white:#ffffff;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--bronze:#edaf53;--sea:#99e0d5;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--paper:#0d1117;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19;--white:#ffffff;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--bronze:#74481e;--sea:#246459;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="348" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="bucket-shell">
+  <path d="M60 61L116 36L303 83L251 114Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M60 61L251 114L257 195L180 272L27 228Q12 152 60 61Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M69 83L230 128Q196 171 209 259L34 213Q28 146 69 83Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.6"/>
+  <g transform="translate(82 89)">
+  <path d="M0 0Q-35 61 -23 118L-11 121Q-23 62 11 3Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.3"/>
+  </g>
+  <g transform="translate(135 103)">
+  <path d="M0 0Q-35 61 -23 118L-11 121Q-23 62 11 3Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.3"/>
+  </g>
+  <g transform="translate(188 117)">
+  <path d="M0 0Q-35 61 -23 118L-11 121Q-23 62 11 3Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.3"/>
+  </g>
+  <path d="M251 114L303 83L319 170Q327 222 266 251L215 278L198 271Q182 170 251 114Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M256 123L292 105L304 169Q311 213 263 236L217 258Q207 183 256 123Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M27 216L215 266V281L24 230Z" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.6"/>
+  <g transform="translate(44 222.0)">
+  <path d="M-10 -4L12 2L11 15L-8 40L-20 37L-10 11Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M11 15L7 7L-20 37L-8 40Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.2"/>
+  <circle cx="0" cy="4" r="4" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.2"/>
+  <path d="M1.74 4.00L0.87 5.51L-0.87 5.51L-1.74 4.00L-0.87 2.49L0.87 2.49Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="0.6"/>
+  </g>
+  <g transform="translate(84 232.65)">
+  <path d="M-10 -4L12 2L11 15L-8 40L-20 37L-10 11Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M11 15L7 7L-20 37L-8 40Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.2"/>
+  <circle cx="0" cy="4" r="4" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.2"/>
+  <path d="M1.74 4.00L0.87 5.51L-0.87 5.51L-1.74 4.00L-0.87 2.49L0.87 2.49Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="0.6"/>
+  </g>
+  <g transform="translate(124 243.3)">
+  <path d="M-10 -4L12 2L11 15L-8 40L-20 37L-10 11Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M11 15L7 7L-20 37L-8 40Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.2"/>
+  <circle cx="0" cy="4" r="4" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.2"/>
+  <path d="M1.74 4.00L0.87 5.51L-0.87 5.51L-1.74 4.00L-0.87 2.49L0.87 2.49Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="0.6"/>
+  </g>
+  <g transform="translate(164 253.95)">
+  <path d="M-10 -4L12 2L11 15L-8 40L-20 37L-10 11Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M11 15L7 7L-20 37L-8 40Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.2"/>
+  <circle cx="0" cy="4" r="4" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.2"/>
+  <path d="M1.74 4.00L0.87 5.51L-0.87 5.51L-1.74 4.00L-0.87 2.49L0.87 2.49Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="0.6"/>
+  </g>
+  <g transform="translate(204 264.6)">
+  <path d="M-10 -4L12 2L11 15L-8 40L-20 37L-10 11Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M11 15L7 7L-20 37L-8 40Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.2"/>
+  <circle cx="0" cy="4" r="4" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.2"/>
+  <path d="M1.74 4.00L0.87 5.51L-0.87 5.51L-1.74 4.00L-0.87 2.49L0.87 2.49Z" fill="var(--amber)" stroke="var(--amber)" stroke-width="0.6"/>
+  </g>
+  <g transform="translate(111 57)">
+  <path d="M-13 17L-4 -11Q1 -26 14 -25L48 -21Q62 -20 62 -7L54 0L20 25Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.7"/>
+  <circle cx="10" cy="-10" r="6" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.3"/>
+  <circle cx="46" cy="-8" r="6" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.3"/>
+  </g>
+  <g transform="translate(183 77)">
+  <path d="M-13 17L-4 -11Q1 -26 14 -25L48 -21Q62 -20 62 -7L54 0L20 25Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.7"/>
+  <circle cx="10" cy="-10" r="6" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.3"/>
+  <circle cx="46" cy="-8" r="6" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.3"/>
+  </g>
+  </g>
+  <path d="M212 64L243 26H257" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="212" cy="64" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="263" y="31" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Lugs</text>
+  <path d="M74 254L47 297H52" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="74" cy="254" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="58" y="302" text-anchor="start" font-size="14" font-weight="600" fill="var(--amber)">5 teeth</text>
+  <path d="M144 257L123 315H160" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="144" cy="257" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="166" y="320" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Cutting edge</text>
+  <circle cx="144" cy="257" r="2.6" fill="var(--white)" stroke="none" stroke-width="1.6"/>
+</svg>

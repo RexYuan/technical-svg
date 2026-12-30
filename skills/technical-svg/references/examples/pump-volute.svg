@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">From the center to the discharge · Inside the volute</title>
+  <desc id="desc">Viewed from the inlet, the impeller turns clockwise. Six backward-curved vanes guide fluid from the central eye toward the widening casing and tangential outlet.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--steel:#d7e1ed;--metal:#adbed1;--sea:#99e0d5}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--steel:#2c3d54;--metal:#4f6580;--sea:#246459}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-blue" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--blue)"/></marker>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="360" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="case" transform="translate(159 191)">
+  <path d="M-66 96L-86 132H86L66 96" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <rect x="-97" y="129" width="194" height="9" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M32 -88C91 -91 113 -35 111 9C108 82 51 121 -8 121C-80 121 -126 65 -126 0C-126 -83 -58 -136 25 -136H152V-83H76L57 -76Z" fill="var(--steel)" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M45 -79C109 -60 123 25 70 78C11 137 -114 109 -114 0C-114 -75 -48 -124 27 -124H150V-94H75Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <rect x="147" y="-145" width="14" height="71" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="146" y="-124" width="16" height="30" rx="0" fill="var(--mint)" stroke="none" stroke-width="1.5"/>
+  <circle cx="0" cy="0" r="87" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.9"/>
+  <circle cx="0" cy="0" r="82" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  <g transform="translate(0 0) rotate(0)">
+  <path d="M20 -6Q54 -9 64 -55Q43 -15 21 -14Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.7"/>
+  </g>
+  <g transform="translate(0 0) rotate(60)">
+  <path d="M20 -6Q54 -9 64 -55Q43 -15 21 -14Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.7"/>
+  </g>
+  <g transform="translate(0 0) rotate(120)">
+  <path d="M20 -6Q54 -9 64 -55Q43 -15 21 -14Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.7"/>
+  </g>
+  <g transform="translate(0 0) rotate(180)">
+  <path d="M20 -6Q54 -9 64 -55Q43 -15 21 -14Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.7"/>
+  </g>
+  <g transform="translate(0 0) rotate(240)">
+  <path d="M20 -6Q54 -9 64 -55Q43 -15 21 -14Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.7"/>
+  </g>
+  <g transform="translate(0 0) rotate(300)">
+  <path d="M20 -6Q54 -9 64 -55Q43 -15 21 -14Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.7"/>
+  </g>
+  <circle cx="0" cy="0" r="24" fill="var(--mint)" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="0" cy="0" r="13" fill="var(--paper)" stroke="var(--teal)" stroke-width="1.6"/>
+  <circle cx="96.07" cy="44.8" r="5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M98.39 44.80L97.23 46.81L94.91 46.81L93.75 44.80L94.91 42.79L97.23 42.79Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="23.29" cy="109.55" r="5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M25.61 109.55L24.45 111.56L22.13 111.56L20.97 109.55L22.13 107.54L24.45 107.54Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="-78.43" cy="84.11" r="5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M-76.11 84.11L-77.27 86.12L-79.59 86.12L-80.75 84.11L-79.59 82.10L-77.27 82.10Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="-116.88" cy="-31.32" r="5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M-114.56 -31.32L-115.72 -29.31L-118.04 -29.31L-119.20 -31.32L-118.04 -33.33L-115.72 -33.33Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <circle cx="-42.0" cy="-121.97" r="5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M-39.68 -121.97L-40.84 -119.96L-43.16 -119.96L-44.32 -121.97L-43.16 -123.98L-40.84 -123.98Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  </g>
+  <g id="flow">
+  <path d="M251.92 210.75A95 95 0 0 1 155.68 285.94" fill="none" stroke="var(--blue)" stroke-width="2.5" marker-end="url(#tip-blue)"/>
+  <path d="M58 189C58 119 112 83 185 83H331" fill="none" stroke="var(--teal)" stroke-width="2.8" marker-end="url(#tip-teal)"/>
+  <circle cx="159" cy="191" r="4" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <path d="M159 191L82 286H62" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="159" cy="191" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="56" y="291" text-anchor="end" font-size="14" font-weight="600" fill="var(--teal)">Eye</text>
+  <path d="M201 177L291 150H295" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="201" cy="177" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="301" y="155" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Vane</text>
+  <path d="M59 110L50 45H56" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="59" cy="110" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="62" y="50" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Casing</text>
+  <text x="260" y="32" text-anchor="middle" font-size="15" font-weight="600" fill="var(--teal)">Discharge</text>
+</svg>

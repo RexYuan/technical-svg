@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">From the center to the discharge · Impeller and cover</title>
+  <desc id="desc">Viewed from the inlet, the impeller turns clockwise. Six backward-curved vanes guide fluid from the central eye toward the widening casing and tangential outlet.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--white:#ffffff;--steel:#d7e1ed;--metal:#adbed1;--tin:#edf2f8;--sea:#99e0d5;--sky:#bfd5ff;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--white:#ffffff;--steel:#2c3d54;--metal:#4f6580;--tin:#233244;--sea:#246459;--sky:#294b86;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="360" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <path d="M137 16V329" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <g id="front-cover" transform="translate(137 75)">
+  <path d="M-108 0v11a108 42 0 0 0 216 0v-11Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="0" rx="108" ry="42" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="93.0" cy="0.0" rx="5" ry="2.7" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.1"/>
+  <ellipse cx="65.76" cy="25.65" rx="5" ry="2.7" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.1"/>
+  <ellipse cx="0.0" cy="36.27" rx="5" ry="2.7" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.1"/>
+  <ellipse cx="-65.76" cy="25.65" rx="5" ry="2.7" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.1"/>
+  <ellipse cx="-93.0" cy="0.0" rx="5" ry="2.7" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.1"/>
+  <ellipse cx="-65.76" cy="-25.65" rx="5" ry="2.7" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.1"/>
+  <ellipse cx="-0.0" cy="-36.27" rx="5" ry="2.7" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.1"/>
+  <ellipse cx="65.76" cy="-25.65" rx="5" ry="2.7" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.1"/>
+  <path d="M-37 -32v32a37 15 0 0 0 74 0v-32Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="-32" rx="37" ry="15" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="-32" rx="26" ry="10" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  </g>
+  <g id="rotor" transform="translate(137 244)">
+  <path d="M-108 0v12a108 51 0 0 0 216 0v-12Z" fill="var(--sky)" stroke="var(--blue)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="0" rx="108" ry="51" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="0" rx="102" ry="48" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.2"/>
+  <path d="M-21.89 -7.44L-24.86 -9.25L-28.08 -10.90L-31.53 -12.38L-35.22 -13.68L-39.14 -14.82L-43.31 -15.79L-47.70 -16.60L-52.34 -17.23L-57.21 -17.69L-62.32 -17.98L-67.67 -18.11L-73.25 -18.07L-79.07 -17.85L-85.12 -17.47L-91.42 -16.92L-97.95 -16.20L-97.95 -41.20L-91.42 -41.92L-85.12 -42.47L-79.07 -42.85L-73.25 -43.07L-67.67 -43.11L-62.32 -42.98L-57.21 -42.69L-52.34 -42.23L-47.70 -41.60L-43.31 -40.79L-39.14 -39.82L-35.22 -38.68L-31.53 -37.38L-28.08 -35.90L-24.86 -34.25L-21.89 -32.44Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.5"/>
+  <path d="M-21.89 -32.44L-24.86 -34.25L-28.08 -35.90L-31.53 -37.38L-35.22 -38.68L-39.14 -39.82L-43.31 -40.79L-47.70 -41.60L-52.34 -42.23L-57.21 -42.69L-62.32 -42.98L-67.67 -43.11L-73.25 -43.07L-79.07 -42.85L-85.12 -42.47L-91.42 -41.92L-97.95 -41.20" fill="none" stroke="var(--teal)" stroke-width="3.2"/>
+  <path d="M-21.89 -32.44L-24.86 -34.25L-28.08 -35.90L-31.53 -37.38L-35.22 -38.68L-39.14 -39.82L-43.31 -40.79L-47.70 -41.60L-52.34 -42.23L-57.21 -42.69L-62.32 -42.98L-67.67 -43.11L-73.25 -43.07L-79.07 -42.85L-85.12 -42.47L-91.42 -41.92L-97.95 -41.20" fill="none" stroke="var(--mint)" stroke-width="1.1"/>
+  <path d="M2.71 -12.66L4.56 -14.78L5.98 -16.92L6.96 -19.06L7.52 -21.22L7.65 -23.40L7.35 -25.58L6.63 -27.78L5.47 -29.99L3.88 -32.21L1.87 -34.44L-0.57 -36.69L-3.45 -38.95L-6.75 -41.21L-10.48 -43.50L-14.64 -45.79L-19.23 -48.10L-19.23 -73.10L-14.64 -70.79L-10.48 -68.50L-6.75 -66.21L-3.45 -63.95L-0.57 -61.69L1.87 -59.44L3.88 -57.21L5.47 -54.99L6.63 -52.78L7.35 -50.58L7.65 -48.40L7.52 -46.22L6.96 -44.06L5.98 -41.92L4.56 -39.78L2.71 -37.66Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.5"/>
+  <path d="M2.71 -37.66L4.56 -39.78L5.98 -41.92L6.96 -44.06L7.52 -46.22L7.65 -48.40L7.35 -50.58L6.63 -52.78L5.47 -54.99L3.88 -57.21L1.87 -59.44L-0.57 -61.69L-3.45 -63.95L-6.75 -66.21L-10.48 -68.50L-14.64 -70.79L-19.23 -73.10" fill="none" stroke="var(--teal)" stroke-width="3.2"/>
+  <path d="M2.71 -37.66L4.56 -39.78L5.98 -41.92L6.96 -44.06L7.52 -46.22L7.65 -48.40L7.35 -50.58L6.63 -52.78L5.47 -54.99L3.88 -57.21L1.87 -59.44L-0.57 -61.69L-3.45 -63.95L-6.75 -66.21L-10.48 -68.50L-14.64 -70.79L-19.23 -73.10" fill="none" stroke="var(--mint)" stroke-width="1.1"/>
+  <path d="M24.60 -5.22L29.42 -5.53L34.06 -6.02L38.50 -6.69L42.74 -7.54L46.80 -8.57L50.66 -9.79L54.33 -11.18L57.81 -12.76L61.10 -14.52L64.19 -16.46L67.09 -18.58L69.80 -20.88L72.32 -23.36L74.65 -26.03L76.78 -28.87L78.72 -31.90L78.72 -56.90L76.78 -53.87L74.65 -51.03L72.32 -48.36L69.80 -45.88L67.09 -43.58L64.19 -41.46L61.10 -39.52L57.81 -37.76L54.33 -36.18L50.66 -34.79L46.80 -33.57L42.74 -32.54L38.50 -31.69L34.06 -31.02L29.42 -30.53L24.60 -30.22Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.5"/>
+  <path d="M24.60 -30.22L29.42 -30.53L34.06 -31.02L38.50 -31.69L42.74 -32.54L46.80 -33.57L50.66 -34.79L54.33 -36.18L57.81 -37.76L61.10 -39.52L64.19 -41.46L67.09 -43.58L69.80 -45.88L72.32 -48.36L74.65 -51.03L76.78 -53.87L78.72 -56.90" fill="none" stroke="var(--teal)" stroke-width="3.2"/>
+  <path d="M24.60 -30.22L29.42 -30.53L34.06 -31.02L38.50 -31.69L42.74 -32.54L46.80 -33.57L50.66 -34.79L54.33 -36.18L57.81 -37.76L61.10 -39.52L64.19 -41.46L67.09 -43.58L69.80 -45.88L72.32 -48.36L74.65 -51.03L76.78 -53.87L78.72 -56.90" fill="none" stroke="var(--mint)" stroke-width="1.1"/>
+  <path d="M-24 -35v36a24 12 0 0 0 48 0v-36Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="-35" rx="24" ry="12" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="-35" rx="13" ry="6" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M-24.60 5.22L-29.42 5.53L-34.06 6.02L-38.50 6.69L-42.74 7.54L-46.80 8.57L-50.66 9.79L-54.33 11.18L-57.81 12.76L-61.10 14.52L-64.19 16.46L-67.09 18.58L-69.80 20.88L-72.32 23.36L-74.65 26.03L-76.78 28.87L-78.72 31.90L-78.72 6.90L-76.78 3.87L-74.65 1.03L-72.32 -1.64L-69.80 -4.12L-67.09 -6.42L-64.19 -8.54L-61.10 -10.48L-57.81 -12.24L-54.33 -13.82L-50.66 -15.21L-46.80 -16.43L-42.74 -17.46L-38.50 -18.31L-34.06 -18.98L-29.42 -19.47L-24.60 -19.78Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.5"/>
+  <path d="M-24.60 -19.78L-29.42 -19.47L-34.06 -18.98L-38.50 -18.31L-42.74 -17.46L-46.80 -16.43L-50.66 -15.21L-54.33 -13.82L-57.81 -12.24L-61.10 -10.48L-64.19 -8.54L-67.09 -6.42L-69.80 -4.12L-72.32 -1.64L-74.65 1.03L-76.78 3.87L-78.72 6.90" fill="none" stroke="var(--teal)" stroke-width="3.2"/>
+  <path d="M-24.60 -19.78L-29.42 -19.47L-34.06 -18.98L-38.50 -18.31L-42.74 -17.46L-46.80 -16.43L-50.66 -15.21L-54.33 -13.82L-57.81 -12.24L-61.10 -10.48L-64.19 -8.54L-67.09 -6.42L-69.80 -4.12L-72.32 -1.64L-74.65 1.03L-76.78 3.87L-78.72 6.90" fill="none" stroke="var(--mint)" stroke-width="1.1"/>
+  <path d="M21.89 7.44L24.86 9.25L28.08 10.90L31.53 12.38L35.22 13.68L39.14 14.82L43.31 15.79L47.70 16.60L52.34 17.23L57.21 17.69L62.32 17.98L67.67 18.11L73.25 18.07L79.07 17.85L85.12 17.47L91.42 16.92L97.95 16.20L97.95 -8.80L91.42 -8.08L85.12 -7.53L79.07 -7.15L73.25 -6.93L67.67 -6.89L62.32 -7.02L57.21 -7.31L52.34 -7.77L47.70 -8.40L43.31 -9.21L39.14 -10.18L35.22 -11.32L31.53 -12.62L28.08 -14.10L24.86 -15.75L21.89 -17.56Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.5"/>
+  <path d="M21.89 -17.56L24.86 -15.75L28.08 -14.10L31.53 -12.62L35.22 -11.32L39.14 -10.18L43.31 -9.21L47.70 -8.40L52.34 -7.77L57.21 -7.31L62.32 -7.02L67.67 -6.89L73.25 -6.93L79.07 -7.15L85.12 -7.53L91.42 -8.08L97.95 -8.80" fill="none" stroke="var(--teal)" stroke-width="3.2"/>
+  <path d="M21.89 -17.56L24.86 -15.75L28.08 -14.10L31.53 -12.62L35.22 -11.32L39.14 -10.18L43.31 -9.21L47.70 -8.40L52.34 -7.77L57.21 -7.31L62.32 -7.02L67.67 -6.89L73.25 -6.93L79.07 -7.15L85.12 -7.53L91.42 -8.08L97.95 -8.80" fill="none" stroke="var(--mint)" stroke-width="1.1"/>
+  <path d="M-2.71 12.66L-4.56 14.78L-5.98 16.92L-6.96 19.06L-7.52 21.22L-7.65 23.40L-7.35 25.58L-6.63 27.78L-5.47 29.99L-3.88 32.21L-1.87 34.44L0.57 36.69L3.45 38.95L6.75 41.21L10.48 43.50L14.64 45.79L19.23 48.10L19.23 23.10L14.64 20.79L10.48 18.50L6.75 16.21L3.45 13.95L0.57 11.69L-1.87 9.44L-3.88 7.21L-5.47 4.99L-6.63 2.78L-7.35 0.58L-7.65 -1.60L-7.52 -3.78L-6.96 -5.94L-5.98 -8.08L-4.56 -10.22L-2.71 -12.34Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.5"/>
+  <path d="M-2.71 -12.34L-4.56 -10.22L-5.98 -8.08L-6.96 -5.94L-7.52 -3.78L-7.65 -1.60L-7.35 0.58L-6.63 2.78L-5.47 4.99L-3.88 7.21L-1.87 9.44L0.57 11.69L3.45 13.95L6.75 16.21L10.48 18.50L14.64 20.79L19.23 23.10" fill="none" stroke="var(--teal)" stroke-width="3.2"/>
+  <path d="M-2.71 -12.34L-4.56 -10.22L-5.98 -8.08L-6.96 -5.94L-7.52 -3.78L-7.65 -1.60L-7.35 0.58L-6.63 2.78L-5.47 4.99L-3.88 7.21L-1.87 9.44L0.57 11.69L3.45 13.95L6.75 16.21L10.48 18.50L14.64 20.79L19.23 23.10" fill="none" stroke="var(--mint)" stroke-width="1.1"/>
+  </g>
+  <path d="M212 91L250 51H264" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="212" cy="91" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="270" y="56" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Cover</text>
+  <path d="M152 43L207 23H228" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="152" cy="43" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="234" y="28" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Inlet</text>
+  <circle cx="152" cy="43" r="2.5" fill="var(--white)" stroke="none" stroke-width="1.6"/>
+  <path d="M204 211L245 181H267" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="204" cy="211" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="273" y="186" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Vanes</text>
+  <path d="M206 293L233 324H249" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="206" cy="293" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="255" y="329" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Backplate</text>
+</svg>

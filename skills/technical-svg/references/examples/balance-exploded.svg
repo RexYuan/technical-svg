@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="356" viewBox="0 0 360 356" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">How does the hairspring meet the wheel? · Exploded assembly</title>
+  <desc id="desc">The inner coil attaches to a collet on the balance staff. The outer end is fixed to a stud. Three spokes carry the rim.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--amber:#9a4b12;--sand:#fff2dc;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--bronze:#edaf53;--tin:#edf2f8;--sky:#bfd5ff;--crimson:#a73554;--rose:#ffe6ed;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--amber:#ffc07e;--sand:#412b19;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--bronze:#74481e;--tin:#233244;--sky:#294b86;--crimson:#ff91ab;--rose:#4c2132;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="356" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <path d="M136 26V330" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <g id="rim" transform="translate(136 245)">
+  <path d="M-116 0v10a116 51 0 0 0 232 0v-10Z" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="0" rx="116" ry="51" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="0" rx="98" ry="43" fill="var(--bronze)" stroke="var(--amber)" stroke-width="1.5"/>
+  <ellipse cx="0" cy="3" rx="94" ry="40" fill="var(--paper)" stroke="var(--amber)" stroke-width="1"/>
+  <g transform="scale(.99 .435)">
+  <g transform="translate(0 0) rotate(-90)">
+  <path d="M12 -14Q28 -6 47 -6H86Q98 -6 101 -17L103 17Q98 6 86 6H47Q28 6 12 14Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M27 -2H94" fill="none" stroke="var(--sand)" stroke-width="2"/>
+  </g>
+  <g transform="translate(0 0) rotate(30)">
+  <path d="M12 -14Q28 -6 47 -6H86Q98 -6 101 -17L103 17Q98 6 86 6H47Q28 6 12 14Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M27 -2H94" fill="none" stroke="var(--sand)" stroke-width="2"/>
+  </g>
+  <g transform="translate(0 0) rotate(150)">
+  <path d="M12 -14Q28 -6 47 -6H86Q98 -6 101 -17L103 17Q98 6 86 6H47Q28 6 12 14Z" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M27 -2H94" fill="none" stroke="var(--sand)" stroke-width="2"/>
+  </g>
+  <circle cx="0" cy="0" r="20" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.6"/>
+  <path d="M-117 0A117 117 0 1 0 117 0A117 117 0 1 0 -117 0M-98 0A98 98 0 1 1 98 0A98 98 0 1 1 -98 0" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.9"/>
+  <circle cx="0" cy="0" r="113" fill="none" stroke="var(--sand)" stroke-width="1.6"/>
+  <g transform="translate(0 0) rotate(-15)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  <g transform="translate(0 0) rotate(15)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  <g transform="translate(0 0) rotate(45)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  <g transform="translate(0 0) rotate(75)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  <g transform="translate(0 0) rotate(105)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  <g transform="translate(0 0) rotate(135)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  <g transform="translate(0 0) rotate(165)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  <g transform="translate(0 0) rotate(195)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  <g transform="translate(0 0) rotate(225)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  <g transform="translate(0 0) rotate(255)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  <g transform="translate(0 0) rotate(285)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  <g transform="translate(0 0) rotate(315)">
+  <circle cx="107" cy="0" r="5.7" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.25"/>
+  <path d="M104 -2.5l6 5" fill="none" stroke="var(--amber)" stroke-width="1.55"/>
+  </g>
+  </g>
+  <path d="M-9 -36v36a9 5 0 0 0 18 0v-36Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="-36" rx="9" ry="5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <path d="M-4.5 -30v34" fill="none" stroke="var(--paper)" stroke-width="1"/>
+  <path d="M-5 -52v16a5 2.6 0 0 0 10 0v-16Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="-52" rx="5" ry="2.6" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.4"/>
+  <path d="M-2.5 -48.4v14" fill="none" stroke="var(--paper)" stroke-width="1"/>
+  </g>
+  <g id="coil" transform="translate(136 84)">
+  <g transform="scale(.99 .56)">
+  <path d="M13 0a16 16 0 0 1 -32 0a22 22 0 0 1 44 0a28 28 0 0 1 -56 0a34 34 0 0 1 68 0a40 40 0 0 1 -80 0a46 46 0 0 1 92 0a52 52 0 0 1 -104 0a58 58 0 0 1 116 0a64 64 0 0 1 -128 0a70 70 0 0 1 140 0a76 76 0 0 1 -152 0a82 82 0 0 1 164 0" fill="none" stroke="var(--blue)" stroke-width="2.6"/>
+  <rect x="81" y="-5" width="11" height="11" rx="2" fill="var(--sky)" stroke="var(--blue)" stroke-width="1.5"/>
+  <circle cx="0" cy="0" r="14" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="8" fill="var(--rose)" stroke="var(--crimson)" stroke-width="2"/>
+  <circle cx="0" cy="0" r="3.6" fill="var(--crimson)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <path d="M-12 -10v10a12 6 0 0 0 24 0v-10Z" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="-10" rx="12" ry="6" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.4"/>
+  <ellipse cx="0" cy="-10" rx="5" ry="2.6" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  </g>
+  <path d="M209 66L241 40H254" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="209" cy="66" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="260" y="45" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Spring</text>
+  <path d="M148 76L221 125H254" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="148" cy="76" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="260" y="130" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Collet</text>
+  <path d="M141 196L200 175H254" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="141" cy="196" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="260" y="180" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Staff</text>
+  <path d="M235 275L253 300H264" fill="none" stroke="var(--amber)" stroke-width="1.25"/>
+  <circle cx="235" cy="275" r="2.7" fill="var(--amber)" stroke="none" stroke-width="1.6"/>
+  <text x="270" y="305" text-anchor="start" font-size="14" font-weight="600" fill="var(--amber)">Rim</text>
+</svg>

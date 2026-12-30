@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="352" viewBox="0 0 360 352" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Where does the key sit in the shaft? · Exposed keyseat</title>
+  <desc id="desc">Illustrative 30 mm shaft with an 8 mm wide parallel key. The key projects above the shaft to engage the mating hub.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--white:#ffffff;--steel:#d7e1ed;--metal:#adbed1;--tin:#edf2f8;--dark:#536e8d;--sea:#99e0d5;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--white:#ffffff;--steel:#2c3d54;--metal:#4f6580;--tin:#233244;--dark:#7390b1;--sea:#246459;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="352" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="shaft">
+  <g transform="rotate(-19 180 183)">
+  <path d="M74 131H274A25 59 0 0 1 274 249H74Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M74 209H297Q291 246 274 248H74Z" fill="var(--metal)" stroke="none" stroke-width="1.6"/>
+  <path d="M74 131H274A25 59 0 0 1 274 249H74" fill="none" stroke="var(--edge)" stroke-width="1.7"/>
+  <path d="M78 171H291" fill="none" stroke="var(--tin)" stroke-width="6"/>
+  <ellipse cx="74" cy="190" rx="25" ry="59" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.8"/>
+  <ellipse cx="74" cy="190" rx="21" ry="53" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <ellipse cx="74" cy="190" rx="5" ry="12" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.1"/>
+  <path d="M120 132H239L254 143H135Z" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M135 143H254L248 147H139Z" fill="var(--dark)" stroke="var(--edge)" stroke-width="1"/>
+  <path d="M120 132V74M254 143V85" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M120 67H239L254 78H135Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M120 67L135 78V105L120 94Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M135 78H254V105H135Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M137 81H251" fill="none" stroke="var(--mint)" stroke-width="1.4"/>
+  </g>
+  </g>
+  <path d="M141 95L91 52H82" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="141" cy="95" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="76" y="57" text-anchor="end" font-size="14" font-weight="600" fill="var(--teal)">Key</text>
+  <path d="M201 127L258 90H266" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="201" cy="127" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="272" y="95" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Keyseat</text>
+  <circle cx="201" cy="127" r="2.4" fill="var(--white)" stroke="none" stroke-width="1.6"/>
+  <path d="M173 236L216 283H238" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="173" cy="236" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="244" y="288" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Shaft</text>
+  <text x="180" y="327" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">8 mm key  ·  Ø30 mm shaft</text>
+</svg>

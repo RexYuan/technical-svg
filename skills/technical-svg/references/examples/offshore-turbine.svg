@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">What sits behind the three blades? · Tower and foundation</title>
+  <desc id="desc">A three-blade offshore wind turbine stands on a single pile. Inside the nacelle a low-speed shaft drives a gearbox and a faster shaft turns a generator.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--ice:#e9f0ff;--amber:#9a4b12;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--tin:#edf2f8;--dark:#536e8d;--sea:#99e0d5;--sky:#bfd5ff;--deep:#253d58}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--ice:#1a2f53;--amber:#ffc07e;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--tin:#233244;--dark:#7390b1;--sea:#246459;--sky:#294b86;--deep:#1e3550}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="360" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <path d="M17 281H343V325H17Z" fill="var(--ice)" stroke="none" stroke-width="1.6"/>
+  <path d="M17 281h326" fill="none" stroke="var(--blue)" stroke-width="1.7"/>
+  <path d="M20 289h18m6 0h5M27 296h15" fill="none" stroke="var(--sky)" stroke-width="1.6"/>
+  <path d="M56 289h18m6 0h5M63 296h15" fill="none" stroke="var(--sky)" stroke-width="1.6"/>
+  <path d="M92 289h18m6 0h5M99 296h15" fill="none" stroke="var(--sky)" stroke-width="1.6"/>
+  <path d="M128 289h18m6 0h5M135 296h15" fill="none" stroke="var(--sky)" stroke-width="1.6"/>
+  <path d="M164 289h18m6 0h5M171 296h15" fill="none" stroke="var(--sky)" stroke-width="1.6"/>
+  <path d="M200 289h18m6 0h5M207 296h15" fill="none" stroke="var(--sky)" stroke-width="1.6"/>
+  <path d="M236 289h18m6 0h5M243 296h15" fill="none" stroke="var(--sky)" stroke-width="1.6"/>
+  <path d="M272 289h18m6 0h5M279 296h15" fill="none" stroke="var(--sky)" stroke-width="1.6"/>
+  <path d="M308 289h18m6 0h5M315 296h15" fill="none" stroke="var(--sky)" stroke-width="1.6"/>
+  <path d="M17 325Q46 318 84 323T160 322T245 325T343 321V344H17Z" fill="var(--steel)" stroke="none" stroke-width="1.6"/>
+  <path d="M17 325Q46 318 84 323T160 322T245 325T343 321" fill="none" stroke="var(--faint)" stroke-width="1.4"/>
+  <g id="support">
+  <rect x="141" y="254" width="18" height="86" rx="0" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M145 131H155L160 253H140Z" fill="var(--tin)" stroke="var(--ink)" stroke-width="1.8"/>
+  <path d="M151 136H154L159 252H153Z" fill="var(--steel)" stroke="none" stroke-width="1.6"/>
+  <rect x="137" y="246" width="26" height="38" rx="1" fill="var(--brass)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M141 185H159" fill="none" stroke="var(--faint)" stroke-width="1.15"/>
+  <path d="M141 239H159" fill="none" stroke="var(--faint)" stroke-width="1.15"/>
+  <path d="M141 246H159" fill="none" stroke="var(--faint)" stroke-width="1.15"/>
+  <rect x="129" y="246" width="42" height="5" rx="1" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M130 246v-9" fill="none" stroke="var(--edge)" stroke-width="1.15"/>
+  <path d="M140 246v-9" fill="none" stroke="var(--edge)" stroke-width="1.15"/>
+  <path d="M160 246v-9" fill="none" stroke="var(--edge)" stroke-width="1.15"/>
+  <path d="M170 246v-9" fill="none" stroke="var(--edge)" stroke-width="1.15"/>
+  <path d="M130 237H170" fill="none" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M142 253h8" fill="none" stroke="var(--amber)" stroke-width="1.1"/>
+  <path d="M142 258h8" fill="none" stroke="var(--amber)" stroke-width="1.1"/>
+  <path d="M142 263h8" fill="none" stroke="var(--amber)" stroke-width="1.1"/>
+  <path d="M142 268h8" fill="none" stroke="var(--amber)" stroke-width="1.1"/>
+  <path d="M142 273h8" fill="none" stroke="var(--amber)" stroke-width="1.1"/>
+  <path d="M142 278h8" fill="none" stroke="var(--amber)" stroke-width="1.1"/>
+  <path d="M142 253V280M150 253V280" fill="none" stroke="var(--amber)" stroke-width="1.15"/>
+  </g>
+  <g id="rotor" transform="translate(150 132)">
+  <rect x="-13" y="-12" width="26" height="23" rx="5" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <g transform="rotate(20)">
+  <path d="M-4 -8L-7 -30Q-8 -40 -4 -64L1 -116Q5 -116 5 -109L6 -57Q8 -40 4 -15V-8Z" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.7"/>
+  <path d="M1 -103L3 -34L-5 -31L-3 -51Z" fill="var(--sky)" stroke="none" stroke-width="1.6"/>
+  <path d="M-5 -16H4" fill="none" stroke="var(--blue)" stroke-width="1.15"/>
+  </g>
+  <g transform="rotate(140)">
+  <path d="M-4 -8L-7 -30Q-8 -40 -4 -64L1 -116Q5 -116 5 -109L6 -57Q8 -40 4 -15V-8Z" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.7"/>
+  <path d="M1 -103L3 -34L-5 -31L-3 -51Z" fill="var(--sky)" stroke="none" stroke-width="1.6"/>
+  <path d="M-5 -16H4" fill="none" stroke="var(--blue)" stroke-width="1.15"/>
+  </g>
+  <g transform="rotate(260)">
+  <path d="M-4 -8L-7 -30Q-8 -40 -4 -64L1 -116Q5 -116 5 -109L6 -57Q8 -40 4 -15V-8Z" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.7"/>
+  <path d="M1 -103L3 -34L-5 -31L-3 -51Z" fill="var(--sky)" stroke="none" stroke-width="1.6"/>
+  <path d="M-5 -16H4" fill="none" stroke="var(--blue)" stroke-width="1.15"/>
+  </g>
+  <circle cx="0" cy="0" r="12" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="7" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(269 281) scale(.68)">
+  <g id="vessel">
+  <path d="M0 -15H73L63 -1H12Z" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M3 -11H70L66 -7H7Z" fill="var(--sea)" stroke="none" stroke-width="1.6"/>
+  <rect x="19" y="-27" width="38" height="12" rx="1" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="32" y="-38" width="20" height="11" rx="1" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="35" y="-35" width="4" height="6" rx="0" fill="var(--deep)" stroke="none" stroke-width="1.5"/>
+  <rect x="41" y="-35" width="4" height="6" rx="0" fill="var(--deep)" stroke="none" stroke-width="1.5"/>
+  <rect x="47" y="-35" width="4" height="6" rx="0" fill="var(--deep)" stroke="none" stroke-width="1.5"/>
+  <path d="M30 -38H54M40 -39V-51M35 -46H45" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="27" cy="-21" r="1.8" fill="var(--dark)" stroke="none" stroke-width="1.6"/>
+  <circle cx="34" cy="-21" r="1.8" fill="var(--dark)" stroke="none" stroke-width="1.6"/>
+  <circle cx="41" cy="-21" r="1.8" fill="var(--dark)" stroke="none" stroke-width="1.6"/>
+  <circle cx="48" cy="-21" r="1.8" fill="var(--dark)" stroke="none" stroke-width="1.6"/>
+  </g>
+  </g>
+  <path d="M88 140L33 61H47" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="88" cy="140" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="53" y="66" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Blade</text>
+  <path d="M155 128L223 85H246" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="155" cy="128" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="252" y="90" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Hub</text>
+  <path d="M154 226L217 235H226" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="154" cy="226" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="232" y="240" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Tower</text>
+  <path d="M148 310L108 310H83" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="148" cy="310" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="77" y="315" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">Pile</text>
+</svg>

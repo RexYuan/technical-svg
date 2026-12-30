@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="352" viewBox="0 0 360 352" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Where does the key sit in the shaft? · Hub cross section</title>
+  <desc id="desc">Illustrative 30 mm shaft with an 8 mm wide parallel key. The key projects above the shaft to engage the mating hub.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--soft:#f5f8fc;--blue:#2655bf;--teal:#08786c;--steel:#d7e1ed;--tin:#edf2f8;--sea:#99e0d5}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--soft:#151e2c;--blue:#9abaff;--teal:#55d3bc;--steel:#2c3d54;--tin:#233244;--sea:#246459}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+    <marker id="tip-teal" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse" refX="9" refY="4"><path d="M0 0L9 4L0 8Z" fill="var(--teal)"/></marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="352" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="hub" transform="translate(180 164)">
+  <circle cx="0" cy="0" r="118" fill="var(--tin)" stroke="var(--edge)" stroke-width="2"/>
+  <path d="M-108.42 -46.58L-46.58 -108.42" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-112.55 -35.45L-35.45 -112.55" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-115.13 -25.87L-25.87 -115.13" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-116.73 -17.27L-17.27 -116.73" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-117.63 -9.37L-9.37 -117.63" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-117.98 -2.02L-2.02 -117.98" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-117.90 4.90L4.90 -117.90" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-117.44 11.44L11.44 -117.44" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-116.67 17.67L17.67 -116.67" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-115.61 23.61L23.61 -115.61" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-114.30 29.30L29.30 -114.30" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-112.76 34.76L34.76 -112.76" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-111.01 40.01L40.01 -111.01" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-109.06 45.06L45.06 -109.06" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-106.92 49.92L49.92 -106.92" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-104.61 54.61L54.61 -104.61" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-102.12 59.12L59.12 -102.12" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-99.47 63.47L63.47 -99.47" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-96.67 67.67L67.67 -96.67" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-93.71 71.71L71.71 -93.71" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-90.60 75.60L75.60 -90.60" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-87.34 79.34L79.34 -87.34" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-83.94 82.94L82.94 -83.94" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-80.38 86.38L86.38 -80.38" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-76.69 89.69L89.69 -76.69" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-72.84 92.84L92.84 -72.84" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-68.84 95.84L95.84 -68.84" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-64.69 98.69L98.69 -64.69" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-60.38 101.38L101.38 -60.38" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-55.91 103.91L103.91 -55.91" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-51.28 106.28L106.28 -51.28" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-46.47 108.47L108.47 -46.47" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-41.47 110.47L110.47 -41.47" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-36.28 112.28L112.28 -36.28" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-30.89 113.89L113.89 -30.89" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-25.26 115.26L115.26 -25.26" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-19.40 116.40L116.40 -19.40" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-13.25 117.25L117.25 -13.25" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M-6.80 117.80L117.80 -6.80" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M0.00 118.00L118.00 0.00" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M7.22 117.78L117.78 7.22" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M14.95 117.05L117.05 14.95" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M23.33 115.67L115.67 23.33" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M32.59 113.41L113.41 32.59" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <path d="M43.19 109.81L109.81 43.19" fill="none" stroke="var(--faint)" stroke-width="1"/>
+  <circle cx="0" cy="0" r="111" fill="none" stroke="var(--edge)" stroke-width="1.2"/>
+  <circle cx="0" cy="0" r="73" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="60" fill="var(--soft)" stroke="var(--edge)" stroke-width="2"/>
+  <rect x="-16" y="-72" width="32" height="30" rx="0" fill="var(--paper)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="-16" y="-70" width="32" height="28" rx="1" fill="var(--sea)" stroke="var(--teal)" stroke-width="2"/>
+  <path d="M-83 0H83M0 -32V85" fill="none" stroke="var(--faint)" stroke-width="1.1" stroke-dasharray="12 4 2 4"/>
+  </g>
+  <path d="M164 91V30" fill="none" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M196 91V30" fill="none" stroke="var(--teal)" stroke-width="1.2"/>
+  <path d="M129 35H164" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <path d="M231 35H196" fill="none" stroke="var(--teal)" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+  <text x="180" y="24" text-anchor="middle" font-size="14" font-weight="600" fill="var(--teal)" class="literal">8 mm</text>
+  <path d="M100 107L66 53H58" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="100" cy="107" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="52" y="58" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">Hub</text>
+  <path d="M195 107L269 70H286" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="195" cy="107" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="292" y="75" text-anchor="start" font-size="14" font-weight="600" fill="var(--teal)">Key</text>
+  <path d="M120 173V306M240 173V306" fill="none" stroke="var(--faint)" stroke-width="1.15"/>
+  <path d="M120 301H240" fill="none" stroke="var(--blue)" stroke-width="1.2"/>
+  <path d="M120 301l6 -2.4v4.8Z" fill="var(--blue)" stroke="var(--blue)" stroke-width="0.7"/>
+  <path d="M240 301l-6 -2.4v4.8Z" fill="var(--blue)" stroke="var(--blue)" stroke-width="0.7"/>
+  <text x="180.0" y="321" text-anchor="middle" font-size="14" font-weight="600" fill="var(--blue)" class="literal">Ø30 mm</text>
+</svg>

@@ -124,4 +124,75 @@ Stretch two [parallel springs](../../skills/technical-svg/references/examples/pa
   <img src="../../skills/technical-svg/references/examples/spring-forces.svg" width="360" alt="At 4 mm, the 2 N/mm spring carries 8 N and the 3 N/mm spring carries 12 N. Together they carry 20 N.">
 </p>
 
+## Machines and their parts
+
+Follow the [watch hairspring](../../skills/technical-svg/references/examples/watch-balance.svg) from its stud to the collet. In the [exploded balance](../../skills/technical-svg/references/examples/balance-exploded.svg), find the staff that carries it.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/watch-balance.svg" width="360" alt="The blue spiral ends at a stud near the rim and a collet at the center of a three-spoke balance.">
+  <img src="../../skills/technical-svg/references/examples/balance-exploded.svg" width="360" alt="The collet sits above the narrow end of the staff on the same axis as the wheel.">
+</p>
+
+Trace the outer plate across two [chain links](../../skills/technical-svg/references/examples/roller-chain.svg). See how the [pins and rollers](../../skills/technical-svg/references/examples/chain-pins.svg) fit between the plates.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/roller-chain.svg" width="360" alt="Two views align the four pin centers. The middle pair shares an outer plate.">
+  <img src="../../skills/technical-svg/references/examples/chain-pins.svg" width="360" alt="Two pins rise from the lower plate through separate bushings and rollers to the cover.">
+</p>
+
+Look inside a [keyed hub](../../skills/technical-svg/references/examples/keyed-hub.svg), then lift the [parallel key](../../skills/technical-svg/references/examples/shaft-keyseat.svg) out of its seat.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/keyed-hub.svg" width="360" alt="An 8 mm key straddles the boundary between a 30 mm shaft and its hub.">
+  <img src="../../skills/technical-svg/references/examples/shaft-keyseat.svg" width="360" alt="The long rectangular key fits the slot along the shaft.">
+</p>
+
+Which half of the [wrench](../../skills/technical-svg/references/examples/adjustable-wrench.svg) slides? Look for the teeth above the [adjusting worm](../../skills/technical-svg/references/examples/wrench-jaws.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/adjustable-wrench.svg" width="360" alt="The fixed jaw continues into the handle. The movable jaw has a rack at its base.">
+  <img src="../../skills/technical-svg/references/examples/wrench-jaws.svg" width="360" alt="The worm engages the rack and drives the movable jaw along the guide.">
+</p>
+
+Find both spring seats on the [coilover](../../skills/technical-svg/references/examples/coilover.svg) and trace the rod to the piston in the [damper section](../../skills/technical-svg/references/examples/damper-section.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/coilover.svg" width="360" alt="A helical spring wraps around the damper between two seats.">
+  <img src="../../skills/technical-svg/references/examples/damper-section.svg" width="360" alt="A cut along the axis exposes the piston and rod between two rows of spring wire sections.">
+</p>
+
+Follow the flow through a [pump casing](../../skills/technical-svg/references/examples/pump-volute.svg) and look beneath the [inlet cover](../../skills/technical-svg/references/examples/pump-impeller.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/pump-volute.svg" width="360" alt="Six swept vanes direct flow from the eye into a widening passage with a tangential outlet.">
+  <img src="../../skills/technical-svg/references/examples/pump-impeller.svg" width="360" alt="The inlet aligns with the center of the impeller above six vanes on a backplate.">
+</p>
+
+Count the cylinders on a [radial engine](../../skills/technical-svg/references/examples/radial-engine.svg). Look inside [one cylinder](../../skills/technical-svg/references/examples/cylinder-section.svg) to find the wrist pin.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/radial-engine.svg" width="360" alt="Seven finned cylinders surround one central crankcase.">
+  <img src="../../skills/technical-svg/references/examples/cylinder-section.svg" width="360" alt="A wrist pin joins the piston to the connecting rod inside a finned barrel.">
+</p>
+
+Trace the [excavator linkage](../../skills/technical-svg/references/examples/excavator.svg) to the bucket. Turn toward the [cutting edge](../../skills/technical-svg/references/examples/excavator-bucket.svg) to count the teeth.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/excavator.svg" width="360" alt="The boom carries a stick with a hinged bucket and a short linkage at its tip.">
+  <img src="../../skills/technical-svg/references/examples/excavator-bucket.svg" width="360" alt="The bucket has two mounting lugs above the shell and five teeth along the cutting edge.">
+</p>
+
+Locate the hub on an [offshore turbine](../../skills/technical-svg/references/examples/offshore-turbine.svg), then follow the shaft through the [nacelle](../../skills/technical-svg/references/examples/turbine-nacelle.svg).
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/offshore-turbine.svg" width="360" alt="Three blades meet at the hub above a tower supported by one pile.">
+  <img src="../../skills/technical-svg/references/examples/turbine-nacelle.svg" width="360" alt="The rotor shaft enters a gearbox. A second shaft runs from the gearbox to the generator.">
+</p>
+
+Compare the dashed deck with the raised span of a [bascule bridge](../../skills/technical-svg/references/examples/bascule-bridge.svg). The two arrows turn about the same pin.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/bascule-bridge.svg" width="360" alt="As the span rises 60° over a tug, its tip travels up the long arc and the counterweight drops along the short arc.">
+</p>
+
 [Back to top](#mechanisms-and-parts) · [← SVG gallery](../../GALLERY.md#mechanisms-and-parts) · [README](../../README.md)
