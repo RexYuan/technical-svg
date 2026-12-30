@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="261" viewBox="0 0 360 261" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Where does the charger plug in? · Side view</title>
+  <desc id="desc">A short cable hangs between a charging post and the hatchback’s inlet, just behind the left rear wheel.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--steel:#d7e1ed;--metal:#adbed1;--tin:#edf2f8;--sea:#99e0d5;--deep:#253d58;--glass:#c3e4f3;--glint:#eff9ff;--tyre:#20344b;--rim:#aebfd2;--spoke:#edf3fa;--rubber:#4a627d;--stripe:#365370;--lamp:#fff7d6;--tail:#cf5350;--trim:#283d55;--seal:#21364d;--body:#accaf8;--fold:#80a7dc;--roof:#f7f9fc;--signal:#77e4cc;--sandstone:#ffe2ae}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--steel:#2c3d54;--metal:#4f6580;--tin:#233244;--sea:#246459;--deep:#1e3550;--glass:#426583;--glint:#83a9c5;--tyre:#16273c;--rim:#abbdd3;--spoke:#d1deec;--rubber:#607893;--stripe:#253e59;--lamp:#fff1bd;--tail:#ff8780;--trim:#b6c8de;--seal:#172d47;--body:#355b91;--fold:#2b466e;--roof:#cedaea;--signal:#76ddc8;--sandstone:#e1ad60}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="261" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <path d="M14 201H346" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <g id="city-hatch" transform="translate(17 201)">
+  <path d="M5 -15V-42L228 -47V-14Z" fill="var(--seal)" stroke="var(--edge)" stroke-width="1.6"/>
+  <g transform="translate(45 -21) rotate(0) scale(1)">
+  <circle cx="0" cy="0" r="21" fill="var(--tyre)" stroke="var(--ink)" stroke-width="1.5"/>
+  <circle cx="0" cy="0" r="17.4" fill="none" stroke="var(--rubber)" stroke-width="1.2"/>
+  <circle cx="0" cy="0" r="14" fill="var(--spoke)" stroke="var(--seal)" stroke-width="1.4"/>
+  <g transform="translate(0 0) rotate(0)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(60)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(120)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(180)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(240)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(300)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <circle cx="0" cy="0" r="4.5" fill="var(--rim)" stroke="var(--seal)" stroke-width="1.2"/>
+  <circle cx="0" cy="0" r="2.1" fill="var(--seal)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(184 -21) rotate(0) scale(1)">
+  <circle cx="0" cy="0" r="21" fill="var(--tyre)" stroke="var(--ink)" stroke-width="1.5"/>
+  <circle cx="0" cy="0" r="17.4" fill="none" stroke="var(--rubber)" stroke-width="1.2"/>
+  <circle cx="0" cy="0" r="14" fill="var(--spoke)" stroke="var(--seal)" stroke-width="1.4"/>
+  <g transform="translate(0 0) rotate(0)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(60)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(120)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(180)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(240)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(0 0) rotate(300)">
+  <path d="M-2 -7L-3 -11Q0 -12 3 -11L2 -7Z" fill="var(--stripe)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <circle cx="0" cy="0" r="4.5" fill="var(--rim)" stroke="var(--seal)" stroke-width="1.2"/>
+  <circle cx="0" cy="0" r="2.1" fill="var(--seal)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <path d="M40 -66L66 -98Q73 -108 90 -109H186Q204 -109 208 -96L221 -64L210 -58H47Z" fill="var(--seal)" stroke="var(--trim)" stroke-width="1.7"/>
+  <path d="M50 -66L73 -96L78 -100L65 -66ZM72 -66L84 -100H120V-66ZM129 -66V-100H168L173 -66ZM181 -66L176 -100H192Q199 -100 201 -92L208 -66Z" fill="var(--glass)" stroke="none" stroke-width="1.6"/>
+  <path d="M79 -69L95 -98H103L87 -69ZM139 -69L155 -98H161L145 -69Z" fill="var(--glint)" stroke="none" stroke-width="1.6"/>
+  <path d="M63 -94Q71 -111 87 -112H193Q202 -112 210 -107L213 -102H80L68 -94Z" fill="var(--roof)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M3 -15L1 -33Q2 -53 15 -59L43 -64L217 -68Q231 -68 232 -54L234 -28L230 -15L209 -13V-23A25 25 0 0 0 159 -23V-13H70V-23A25 25 0 0 0 20 -23V-14Z" fill="var(--body)" stroke="var(--trim)" stroke-width="1.85"/>
+  <path d="M74 -27L152 -30L155 -18H73ZM4 -28L17 -31L16 -20H5ZM211 -28H233L229 -18H213Z" fill="var(--fold)" stroke="none" stroke-width="1.6"/>
+  <path d="M17 -57L42 -61L213 -65" fill="none" stroke="var(--glint)" stroke-width="1.9"/>
+  <path d="M72 -63L73 -36L81 -21H148L173 -52L172 -66M124 -65V-21" fill="none" stroke="var(--edge)" stroke-width="1.15"/>
+  <path d="M104 -56h10" fill="none" stroke="var(--seal)" stroke-width="2.8"/>
+  <path d="M150 -56h10" fill="none" stroke="var(--seal)" stroke-width="2.8"/>
+  <path d="M2 -39L5 -50L17 -54L20 -49L15 -40Z" fill="var(--lamp)" stroke="var(--seal)" stroke-width="1.6"/>
+  <path d="M224 -63Q233 -62 232 -50H222L222 -61Z" fill="var(--tail)" stroke="var(--seal)" stroke-width="1.4"/>
+  <path d="M3 -30H14L13 -20H4Z" fill="var(--seal)" stroke="var(--seal)" stroke-width="1"/>
+  <path d="M71 -14H158M4 -15H19M211 -15H231" fill="none" stroke="var(--trim)" stroke-width="4"/>
+  <path d="M68 -64L63 -69L67 -74H77Q82 -73 80 -66Z" fill="var(--roof)" stroke="var(--seal)" stroke-width="1.6"/>
+  <rect x="198" y="-61" width="17" height="14" rx="4" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.4"/>
+  <circle cx="206" cy="-54" r="5.6" fill="var(--deep)" stroke="var(--edge)" stroke-width="1"/>
+  </g>
+  <g id="charge-post">
+  <g transform="translate(313 201) scale(1 1)">
+  <rect x="-19" y="-139" width="38" height="136" rx="7" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.9"/>
+  <path d="M-18 -65H18V-6H-18Z" fill="var(--steel)" stroke="none" stroke-width="1.6"/>
+  <rect x="-14" y="-133" width="28" height="58" rx="5" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <g transform="scale(1 1)">
+  <path d="M4 -125L-10 -103H-1L-5 -90L10 -111H1Z" fill="var(--sandstone)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <path d="M-7 -82H7" fill="none" stroke="var(--signal)" stroke-width="3"/>
+  <path d="M-9 -30h18" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <path d="M-9 -25h18" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <path d="M-9 -20h18" fill="none" stroke="var(--faint)" stroke-width="1.6"/>
+  <rect x="-22" y="-77" width="6" height="16" rx="2" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="-24" y="-7" width="48" height="7" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  </g>
+  <path d="M291 132C282 132 281 142 281 158C281 198 249 201 246 171Q245 158 237 155" fill="none" stroke="var(--trim)" stroke-width="7.2"/>
+  <path d="M291 132C282 132 281 142 281 158C281 198 249 201 246 171Q245 158 237 155" fill="none" stroke="var(--teal)" stroke-width="5"/>
+  <path d="M291 132C282 132 281 142 281 158C281 198 249 201 246 171Q245 158 237 155" fill="none" stroke="var(--sea)" stroke-width="1.6"/>
+  <path d="M223 142H231Q236 142 241 151L249 158L240 162L231 153H223Z" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.9"/>
+  <path d="M229 143V152M235 148l7 9" fill="none" stroke="var(--teal)" stroke-width="1.6"/>
+  </g>
+  <path d="M225 148L246 44H234" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="225" cy="148" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="228" y="49" text-anchor="end" font-size="14" font-weight="600" fill="var(--teal)">Inlet</text>
+  <path d="M263 188L241 232H229" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="263" cy="188" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="223" y="237" text-anchor="end" font-size="14" font-weight="600" fill="var(--teal)">Cable</text>
+</svg>

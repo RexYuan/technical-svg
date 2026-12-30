@@ -38,6 +38,8 @@ For a before-and-after comparison, list what changes and what stays put. Lock th
 
 For an object or scene, sketch the recognizable outline and the working connection first. Choose a viewing direction that exposes that connection. If the decisive detail disappears at the intended size, [change scale](DESIGN.md#move-between-the-whole-and-a-detail). Follow a shaft, hinge, cable or other landmark from the whole object into the close-up. Check that both views still describe the same assembly.
 
+For a series, decide which drawings show the same object. Within each pair, pick a physical landmark and check its position from [each viewing direction](DESIGN.md#keep-the-viewpoint-consistent). Across independent examples, choose a form that suits each task. Keep the linework and type consistent. Hide the scenery once and restore only the cues needed to explain location, scale or clearance.
+
 Deliver one view by default. In an A/B review, give each view a different question about [the same case](DESIGN.md#show-the-same-facts-two-ways). One can show what happened and the other why. Show options at equal width and let the user select either, both or neither.
 
 When asked to combine candidates, identify the comparison that requires switching between them. Build one layout around the shared variable. If the same scene repeats, try one fixed background and [overlay the changing parts](references/examples/bascule-bridge.svg). For a cycle, include a return sample and verify that the final state matches the start, as in the [cam and lift curve](references/examples/eccentric-cam.svg). Remove repeated labels and check for collisions at the target width.
@@ -55,6 +57,7 @@ Before styling, place the feature that makes the subject recognizable. It might 
 | Processor timing and memory | [Stage occupancy and cache replacement](references/diagrams.md#processors-and-caches) |
 | Searches, queues and shared resources | [Decisions and state changes](references/diagrams.md#decisions-and-state-changes) |
 | Parts, cutaways and motion | [Projection, section planes and travel](references/icons.md#sections-and-motion), [joints and assemblies](references/icons.md#joints-and-assemblies), [machines and close-ups](references/icons.md#machines-and-close-ups), [contact and clearance](references/icons.md#contact-and-clearance) |
+| Vehicles, scenes and interiors | [Exploded layers, connections and control layouts](references/icons.md#vehicles-and-interiors) |
 | Signals and feedback | [Aligned traces and switching thresholds](references/diagrams.md#signals-and-feedback), [sampling and direction](references/diagrams.md#sampling-and-direction) |
 | Branches, dependencies and ownership | [Decisions and handoffs](references/diagrams.md#decisions-and-handoffs) |
 | Hierarchies, records, memory and traces | [Structure and timing](references/diagrams.md#structure-and-timing), [swaps and permutations](references/diagrams.md#swaps-and-permutations) |

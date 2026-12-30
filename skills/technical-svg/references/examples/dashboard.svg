@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="280" viewBox="0 0 360 280" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">How are the front controls arranged? · Dashboard elevation</title>
+  <desc id="desc">Straight-on elevation of the instrument panel. Twin dials sit behind a three-spoke wheel. The center vents sit above a map and three climate controls. A grab bar spans the passenger side.</desc>
+  <defs>
+    <style>
+      svg{--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--teal:#08786c;--mint:#e4f7f1;--steel:#d7e1ed;--metal:#adbed1;--tin:#edf2f8;--sea:#99e0d5;--sky:#bfd5ff;--deep:#253d58;--rim:#aebfd2;--spoke:#edf3fa;--tail:#cf5350;--trim:#283d55;--seal:#21364d;--signal:#77e4cc;--cabin:#2b425d;--pad:#587795;--sandstone:#ffe2ae}
+      @media(prefers-color-scheme:dark){svg{--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--teal:#55d3bc;--mint:#103430;--steel:#2c3d54;--metal:#4f6580;--tin:#233244;--sea:#246459;--sky:#294b86;--deep:#1e3550;--rim:#abbdd3;--spoke:#d1deec;--tail:#ff8780;--trim:#b6c8de;--seal:#172d47;--signal:#76ddc8;--cabin:#1e324a;--pad:#425b76;--sandstone:#e1ad60}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="280" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="fascia">
+  <path d="M17 95Q17 80 28 77H47L56 63Q59 59 66 59H113Q119 59 124 66L132 78H143V71H217V78H324Q343 78 343 94V173L330 203H230L218 218H142L130 203H30L17 173Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.9"/>
+  <path d="M18 98H342V153H18Z" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M18 95Q18 79 31 79H50L59 66Q62 63 68 63H113L130 80H330Q340 80 342 95Z" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.6"/>
+  <path d="M26 162H333" fill="none" stroke="var(--faint)" stroke-width="1.35"/>
+  <rect x="25.0" y="104.5" width="22" height="33" rx="3" fill="var(--cabin)" stroke="var(--trim)" stroke-width="1.6"/>
+  <path d="M28.0 112.09h16" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M28.0 118.03h16" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M28.0 123.97h16" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M28.0 129.91h16" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M33 121h6" fill="none" stroke="var(--spoke)" stroke-width="2"/>
+  <circle cx="36" cy="146" r="3.5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M37.45 146.00L36.73 147.26L35.27 147.26L34.55 146.00L35.27 144.74L36.73 144.74Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <rect x="313.0" y="104.5" width="22" height="33" rx="3" fill="var(--cabin)" stroke="var(--trim)" stroke-width="1.6"/>
+  <path d="M316.0 112.09h16" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M316.0 118.03h16" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M316.0 123.97h16" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M316.0 129.91h16" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M321 121h6" fill="none" stroke="var(--spoke)" stroke-width="2"/>
+  <circle cx="324" cy="146" r="3.5" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.2"/>
+  <path d="M325.45 146.00L324.73 147.26L323.27 147.26L322.55 146.00L323.27 144.74L324.73 144.74Z" fill="var(--edge)" stroke="var(--edge)" stroke-width="0.6"/>
+  <path d="M231 162H324L317 194H231Z" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.6"/>
+  <rect x="257" y="167" width="39" height="7" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="234" y="112" width="69" height="21" rx="5" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.5"/>
+  <rect x="235" y="111" width="10" height="21" rx="2" fill="var(--pad)" stroke="var(--seal)" stroke-width="1.5"/>
+  <circle cx="240" cy="127" r="2" fill="var(--spoke)" stroke="none" stroke-width="1.6"/>
+  <rect x="292" y="111" width="10" height="21" rx="2" fill="var(--pad)" stroke="var(--seal)" stroke-width="1.5"/>
+  <circle cx="297" cy="127" r="2" fill="var(--spoke)" stroke="none" stroke-width="1.6"/>
+  <rect x="235" y="109" width="67" height="12" rx="4" fill="var(--cabin)" stroke="var(--seal)" stroke-width="1.6"/>
+  <path d="M246 114H291" fill="none" stroke="var(--rim)" stroke-width="1.45"/>
+  </g>
+  <g id="instruments">
+  <path d="M49 112L52 86L66 70H113L126 86L129 112Z" fill="var(--cabin)" stroke="var(--trim)" stroke-width="2"/>
+  <g transform="translate(72 91) rotate(0) scale(1)">
+  <circle cx="0" cy="0" r="14.2" fill="var(--seal)" stroke="var(--rim)" stroke-width="1.35"/>
+  <path d="M-10.05 5.80L-7.53 4.35" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M-11.60 0.00L-10.00 0.00" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M-10.05 -5.80L-7.53 -4.35" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M-5.80 -10.05L-5.00 -8.66" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M-0.00 -11.60L-0.00 -8.70" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M5.80 -10.05L5.00 -8.66" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M10.05 -5.80L7.53 -4.35" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M11.60 -0.00L10.00 -0.00" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M10.05 5.80L7.53 4.35" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M0 0L-6.02 -6.69" fill="none" stroke="var(--tail)" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="2.5" fill="var(--spoke)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(106 91) rotate(0) scale(1)">
+  <circle cx="0" cy="0" r="14.2" fill="var(--seal)" stroke="var(--rim)" stroke-width="1.35"/>
+  <path d="M-10.05 5.80L-7.53 4.35" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M-11.60 0.00L-10.00 0.00" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M-10.05 -5.80L-7.53 -4.35" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M-5.80 -10.05L-5.00 -8.66" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M-0.00 -11.60L-0.00 -8.70" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M5.80 -10.05L5.00 -8.66" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M10.05 -5.80L7.53 -4.35" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M11.60 -0.00L10.00 -0.00" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M10.05 5.80L7.53 4.35" fill="none" stroke="var(--spoke)" stroke-width="1.35"/>
+  <path d="M0 0L6.99 -5.66" fill="none" stroke="var(--tail)" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="2.5" fill="var(--spoke)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <rect x="81" y="125" width="16" height="39" rx="4" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <g transform="translate(89 145) scale(1 1)">
+  <path d="M-36 -11L-7 -7H7L36 -11V2L13 8L6 35H-6L-13 8L-36 2Z" fill="var(--rim)" stroke="var(--seal)" stroke-width="2"/>
+  <path d="M-8 12H8L3 32H-3Z" fill="var(--pad)" stroke="var(--seal)" stroke-width="1.3"/>
+  <g transform="scale(-1 1)">
+  <rect x="16" y="-7" width="15" height="8" rx="2" fill="var(--seal)" stroke="var(--seal)" stroke-width="1.5"/>
+  <circle cx="20" cy="-3" r="1.25" fill="var(--spoke)" stroke="none" stroke-width="1.6"/>
+  <circle cx="26" cy="-3" r="1.25" fill="var(--spoke)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="scale(1 1)">
+  <rect x="16" y="-7" width="15" height="8" rx="2" fill="var(--seal)" stroke="var(--seal)" stroke-width="1.5"/>
+  <circle cx="20" cy="-3" r="1.25" fill="var(--spoke)" stroke="none" stroke-width="1.6"/>
+  <circle cx="26" cy="-3" r="1.25" fill="var(--spoke)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <circle cx="0" cy="0" r="14" fill="var(--cabin)" stroke="var(--seal)" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="10" fill="none" stroke="var(--rim)" stroke-width="1.15"/>
+  <path d="M-7 3L-2 -4L1 0L4 -3L7 3Z" fill="var(--signal)" stroke="none" stroke-width="1.6"/>
+  <circle cx="0" cy="0" r="35" fill="none" stroke="var(--rim)" stroke-width="11"/>
+  <circle cx="0" cy="0" r="35" fill="none" stroke="var(--seal)" stroke-width="8.5"/>
+  <path d="M-2 -35H2" fill="none" stroke="var(--sandstone)" stroke-width="7.8"/>
+  </g>
+  </g>
+  <g id="center-stack">
+  <rect x="140" y="68" width="80" height="154" rx="6" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.85"/>
+  <rect x="145" y="74" width="70" height="28" rx="3" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="150.0" y="79.0" width="28" height="18" rx="3" fill="var(--cabin)" stroke="var(--trim)" stroke-width="1.6"/>
+  <path d="M153.0 83.14h22" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M153.0 86.38h22" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M153.0 89.62h22" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M153.0 92.86h22" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M161 88h6" fill="none" stroke="var(--spoke)" stroke-width="2"/>
+  <rect x="182.0" y="79.0" width="28" height="18" rx="3" fill="var(--cabin)" stroke="var(--trim)" stroke-width="1.6"/>
+  <path d="M185.0 83.14h22" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M185.0 86.38h22" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M185.0 89.62h22" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M185.0 92.86h22" fill="none" stroke="var(--rim)" stroke-width="1.1"/>
+  <path d="M193 88h6" fill="none" stroke="var(--spoke)" stroke-width="2"/>
+  <g transform="translate(180 130) rotate(0) scale(1)">
+  <rect x="-33" y="-22" width="66" height="44" rx="4" fill="var(--seal)" stroke="var(--trim)" stroke-width="1.7"/>
+  <rect x="-28" y="-17" width="56" height="34" rx="1" fill="var(--tin)" stroke="none" stroke-width="1.5"/>
+  <path d="M16 -17H28V17H13L20 6L13 -4Z" fill="var(--sky)" stroke="none" stroke-width="1.6"/>
+  <path d="M-28 -12L11 11M-17 -17L-4 0L-14 16M13 -17L-2 0L12 17" fill="none" stroke="var(--faint)" stroke-width="1.2"/>
+  <path d="M-18 10L-5 3H4L9 -8" fill="none" stroke="var(--blue)" stroke-width="2.6"/>
+  <circle cx="9" cy="-8" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.8"/>
+  <path d="M-22 12L-17 5L-13 13L-18 11Z" fill="var(--blue)" stroke="var(--blue)" stroke-width="0.85"/>
+  </g>
+  <rect x="146" y="159" width="68" height="32" rx="4" fill="var(--deep)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="158" cy="175" r="9" fill="var(--pad)" stroke="var(--rim)" stroke-width="1.3"/>
+  <path d="M158 168v4" fill="none" stroke="var(--spoke)" stroke-width="1.8"/>
+  <circle cx="158" cy="175" r="3.4" fill="var(--cabin)" stroke="none" stroke-width="1.6"/>
+  <circle cx="180" cy="175" r="9" fill="var(--pad)" stroke="var(--rim)" stroke-width="1.3"/>
+  <path d="M180 168v4" fill="none" stroke="var(--spoke)" stroke-width="1.8"/>
+  <circle cx="180" cy="175" r="3.4" fill="var(--cabin)" stroke="none" stroke-width="1.6"/>
+  <circle cx="202" cy="175" r="9" fill="var(--pad)" stroke="var(--rim)" stroke-width="1.3"/>
+  <path d="M202 168v4" fill="none" stroke="var(--spoke)" stroke-width="1.8"/>
+  <circle cx="202" cy="175" r="3.4" fill="var(--cabin)" stroke="none" stroke-width="1.6"/>
+  <rect x="149" y="196" width="62" height="18" rx="3" fill="var(--cabin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="155" y="200" width="6" height="10" rx="1.25" fill="var(--rim)" stroke="var(--seal)" stroke-width="1"/>
+  <rect x="165" y="200" width="6" height="10" rx="1.25" fill="var(--rim)" stroke="var(--seal)" stroke-width="1"/>
+  <rect x="189" y="200" width="6" height="10" rx="1.25" fill="var(--rim)" stroke="var(--seal)" stroke-width="1"/>
+  <rect x="199" y="200" width="6" height="10" rx="1.25" fill="var(--rim)" stroke="var(--seal)" stroke-width="1"/>
+  <path d="M180 200L175 209H185Z" fill="var(--tail)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <path d="M76 84L52 29H64" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="76" cy="84" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="70" y="34" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Dials</text>
+  <path d="M196 87L211 29H223" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="196" cy="87" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="229" y="34" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Vents</text>
+  <path d="M294 115L324 54H312" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="294" cy="115" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="306" y="59" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">Grab bar</text>
+  <path d="M80 179L105 247H93" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="80" cy="179" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="87" y="252" text-anchor="end" font-size="14" font-weight="600" fill="var(--edge)">Wheel</text>
+  <path d="M202 175L260 245H272" fill="none" stroke="var(--edge)" stroke-width="1.25"/>
+  <circle cx="202" cy="175" r="2.7" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <text x="278" y="250" text-anchor="start" font-size="14" font-weight="600" fill="var(--edge)">Climate</text>
+  <circle cx="76" cy="84" r="2.7" fill="var(--spoke)" stroke="var(--seal)" stroke-width="0.8"/>
+  <circle cx="196" cy="87" r="2.7" fill="var(--spoke)" stroke="var(--seal)" stroke-width="0.8"/>
+  <circle cx="294" cy="115" r="2.7" fill="var(--spoke)" stroke="var(--seal)" stroke-width="0.8"/>
+  <circle cx="80" cy="179" r="2.7" fill="var(--spoke)" stroke="var(--seal)" stroke-width="0.8"/>
+  <circle cx="202" cy="175" r="2.7" fill="var(--spoke)" stroke="var(--seal)" stroke-width="0.8"/>
+</svg>

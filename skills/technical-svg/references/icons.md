@@ -97,3 +97,9 @@ For rotating parts, lay out the [gear pair face on](examples/gear-reduction.svg)
 - Isolate one stage of the [scissor lift](examples/scissor-lift.svg). In [both poses](examples/scissor-travel.svg) the pin bisects both arms. Check that the squared span plus the squared rise equals the squared arm length.
 - Use the [bogie profile](examples/rail-bogie.svg) to trace the load to the axles. Look along the track to check both [wheel contacts](examples/wheelset.svg). The treads meet the rail heads and the flanges extend below them on the inside.
 - Separate [trolley travel](examples/tower-crane.svg) from [slewing](examples/crane-sweep.svg). Check the hook radius at the end of the straight move against the start of its arc. The tip of the jib follows a larger circle.
+
+## Vehicles and interiors
+
+- Start with the axle centers in the [coupe elevation](examples/coupe-elevation.svg). Project them through the wheel arches. In the [plan](examples/coupe-plan.svg), use the same coordinates for the frame holes and battery mounts before separating the layers. The rear motor and eight modules belong to this example.
+- Name the side from the vehicle’s point of view. The inlet behind the [hatchback’s left rear wheel](examples/charging-side.svg) appears on the right of the page in profile and on the left [from behind](examples/charging-rear.svg). Follow the plug to the same physical panel in both views.
+- Use the steering column and center stack to align the [instrument panel](examples/dashboard.svg) with the [seat layout](examples/cabin-plan.svg). Check which side the driver occupies before placing the wheel, dials and passenger grab bar. The separate 4WD lever is specific to this cabin.

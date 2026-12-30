@@ -2,7 +2,7 @@
 
 [← Back to technical-svg](README.md) · [Installation](README.md#install-in-codex) · [Design guide](skills/technical-svg/DESIGN.md)
 
-Explore **212 illustrations across 131 scenarios**. Each example name opens the editable SVG. Start with [the original drawings](#the-uwu-display-originals) or jump to [general-purpose examples](#general-purpose-examples).
+Explore **218 illustrations across 134 scenarios**. Each example name opens the editable SVG. Start with [the original drawings](#the-uwu-display-originals) or jump to [general-purpose examples](#general-purpose-examples).
 
 ## The uwu-display originals
 
@@ -88,7 +88,7 @@ Read waveforms, audio loops, sampling events, thresholds and sensor readings. **
 
 ### Mechanisms and parts
 
-Inspect motion, dimensions and assemblies, from a [watch balance to a bascule bridge](docs/gallery/mechanisms-and-parts.md#machines-and-their-parts). Compare [contact and clearance](docs/gallery/mechanisms-and-parts.md#contact-clearance-and-motion) in a brake, valve or wheelset. **[Browse all 71 illustrations →](docs/gallery/mechanisms-and-parts.md)**
+Inspect motion, dimensions and assemblies, from a [watch balance to a bascule bridge](docs/gallery/mechanisms-and-parts.md#machines-and-their-parts). Compare [contact and clearance](docs/gallery/mechanisms-and-parts.md#contact-clearance-and-motion) or explore [three vehicles](docs/gallery/mechanisms-and-parts.md#vehicles). **[Browse all 77 illustrations →](docs/gallery/mechanisms-and-parts.md)**
 
 <p align="center">
   <a href="docs/gallery/mechanisms-and-parts.md"><img src="skills/technical-svg/references/examples/bearing-exploded.svg" width="360" alt="The outer ring, cage, eight balls and inner ring separate along their common axis."></a>

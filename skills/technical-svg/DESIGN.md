@@ -137,6 +137,14 @@ Keep scale consistent within a view. If a small part needs more room, mark the r
 
 Use flat fills to separate materials and a narrow second tone to distinguish a lip, recess or turned edge. Reserve contrast for the working boundary. In the [brake section](references/examples/brake-clearance.svg), the small gaps beside the disc need to read more clearly than the caliper housing. Keep reflections, gradients and background detail off that boundary. If a gap is exaggerated, say so.
 
+## Keep the viewpoint consistent
+
+Choose one viewing direction for each drawing. A [dashboard elevation](references/examples/dashboard.svg) shows which controls sit above one another. A [cabin plan](references/examples/cabin-plan.svg) shows which sit ahead of the seats. The wheel looks round from the front and foreshortened from above. If some parts need a second viewing direction to read clearly, give them a separate view with a shared landmark.
+
+In an exploded view, move each layer as a unit along a common axis. Imagine sliding the layers back together. In the [coupe plan](references/examples/coupe-plan.svg), all four battery mounts must meet their holes at once. A matching outline alone can hide a reversed part.
+
+Let the question set the extent of a scene. In the [charging scene](references/examples/charging-rear.svg), the ground line makes the cable clearance visible. The post and the plug establish the two endpoints. Leave open space around the bend so the eye can follow the whole cable.
+
 ## Keep track of the same item
 
 - **Choose what to hold still.** If links change but order survives, give each item a fixed column. In the [tree rotation](references/examples/tree-rotation.svg), one quiet band runs through both copies of key 25. The incoming arrow switches sides. If order itself changes, keep the slots fixed and carry the item’s mark with it.

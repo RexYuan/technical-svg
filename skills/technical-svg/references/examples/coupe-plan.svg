@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="430" viewBox="0 0 360 430" role="img" aria-labelledby="title" aria-describedby="desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Where does the battery fit? · Follow the mounts</title>
+  <desc id="desc">The battery carries two rows of four modules. Four corner mounts align with holes in the frame between the axles.</desc>
+  <defs>
+    <style>
+      svg{--ink:#18293c;--edge:#374b61;--faint:#93a6bd;--paper:#ffffff;--blue:#2655bf;--ice:#e9f0ff;--teal:#08786c;--mint:#e4f7f1;--amber:#9a4b12;--sand:#fff2dc;--steel:#d7e1ed;--metal:#adbed1;--brass:#f9cf81;--bronze:#edaf53;--tin:#edf2f8;--sea:#99e0d5;--sky:#bfd5ff;--glass:#c3e4f3;--glint:#eff9ff;--tyre:#20344b;--rubber:#4a627d;--lamp:#fff7d6;--tail:#cf5350;--seal:#21364d}
+      @media(prefers-color-scheme:dark){svg{--ink:#edf3fa;--edge:#b6c8de;--faint:#7088a4;--paper:#0d1117;--blue:#9abaff;--ice:#1a2f53;--teal:#55d3bc;--mint:#103430;--amber:#ffc07e;--sand:#412b19;--steel:#2c3d54;--metal:#4f6580;--brass:#946327;--bronze:#74481e;--tin:#233244;--sea:#246459;--sky:#294b86;--glass:#426583;--glint:#83a9c5;--tyre:#16273c;--rubber:#607893;--lamp:#fff1bd;--tail:#ff8780;--seal:#172d47}}
+      text{font-family:"Helvetica Neue",Arial,sans-serif}
+      .literal{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.2px}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="430" rx="0" fill="var(--paper)" stroke="none" stroke-width="1.5"/>
+  <g id="aligned-mounts" transform="translate(22 0)">
+  <path d="M63 141V174" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M252 141V174" fill="none" stroke="var(--faint)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M97 262V314" fill="none" stroke="var(--blue)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M218 262V314" fill="none" stroke="var(--blue)" stroke-width="1.4" stroke-dasharray="3 4"/>
+  </g>
+  <g id="body-plan" transform="translate(22 78)">
+  <path d="M2 0Q1 -46 23 -55Q44 -66 94 -62Q152 -58 204 -62Q264 -69 302 -56Q315 -49 315 0Q315 49 302 56Q264 69 204 62Q152 58 94 62Q44 66 23 55Q1 46 2 0Z" fill="var(--brass)" stroke="var(--edge)" stroke-width="2"/>
+  <g transform="scale(1 -1)">
+  <path d="M9 34Q26 48 69 45L111 49H212Q256 41 307 49Q292 64 227 60L184 57H87Q17 61 9 34Z" fill="var(--bronze)" stroke="none" stroke-width="1.6"/>
+  <path d="M13 35Q62 46 102 36M252 40Q280 44 302 40" fill="none" stroke="var(--sand)" stroke-width="2"/>
+  <path d="M11 35Q15 26 25 25L37 28Q30 44 21 46Z" fill="var(--lamp)" stroke="var(--edge)" stroke-width="1.35"/>
+  <path d="M36 23L84 26" fill="none" stroke="var(--amber)" stroke-width="1.1"/>
+  <path d="M302 23L313 19Q312 40 306 47L301 43Z" fill="var(--tail)" stroke="var(--seal)" stroke-width="1.25"/>
+  <path d="M125 55H195" fill="none" stroke="var(--sand)" stroke-width="1.7"/>
+  <path d="M105 49L101 68L113 67L119 50Z" fill="var(--brass)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <g transform="scale(1 1)">
+  <path d="M9 34Q26 48 69 45L111 49H212Q256 41 307 49Q292 64 227 60L184 57H87Q17 61 9 34Z" fill="var(--bronze)" stroke="none" stroke-width="1.6"/>
+  <path d="M13 35Q62 46 102 36M252 40Q280 44 302 40" fill="none" stroke="var(--sand)" stroke-width="2"/>
+  <path d="M11 35Q15 26 25 25L37 28Q30 44 21 46Z" fill="var(--lamp)" stroke="var(--edge)" stroke-width="1.35"/>
+  <path d="M36 23L84 26" fill="none" stroke="var(--amber)" stroke-width="1.1"/>
+  <path d="M302 23L313 19Q312 40 306 47L301 43Z" fill="var(--tail)" stroke="var(--seal)" stroke-width="1.25"/>
+  <path d="M125 55H195" fill="none" stroke="var(--sand)" stroke-width="1.7"/>
+  <path d="M105 49L101 68L113 67L119 50Z" fill="var(--brass)" stroke="var(--edge)" stroke-width="1.6"/>
+  </g>
+  <path d="M9 -20Q5 0 9 20M308 -13V13" fill="none" stroke="var(--seal)" stroke-width="2.4"/>
+  <path d="M95 -43Q68 0 95 43Q160 57 225 46Q255 41 268 24Q276 0 268 -24Q255 -41 225 -46Q160 -57 95 -43Z" fill="var(--seal)" stroke="var(--edge)" stroke-width="1.45"/>
+  <path d="M99 -39Q76 0 99 39L143 29Q135 0 143 -29Z" fill="var(--glass)" stroke="var(--seal)" stroke-width="1.6"/>
+  <path d="M217 -29L255 -24Q268 0 255 24L217 29Q224 0 217 -29Z" fill="var(--glass)" stroke="var(--seal)" stroke-width="1.6"/>
+  <path d="M97 31L116 -35L124 -33L107 35ZM234 -25L225 26H231L241 -24Z" fill="var(--glint)" stroke="none" stroke-width="1.6"/>
+  <rect x="144" y="-31" width="71" height="62" rx="11" fill="var(--brass)" stroke="var(--edge)" stroke-width="1.5"/>
+  <g transform="scale(1 -1)">
+  <path d="M116 43L146 35H191L194 45Q153 47 116 43ZM201 35L230 42L201 45Z" fill="var(--glass)" stroke="none" stroke-width="1.6"/>
+  <path d="M156 26H203" fill="none" stroke="var(--sand)" stroke-width="1.6"/>
+  </g>
+  <g transform="scale(1 1)">
+  <path d="M116 43L146 35H191L194 45Q153 47 116 43ZM201 35L230 42L201 45Z" fill="var(--glass)" stroke="none" stroke-width="1.6"/>
+  <path d="M156 26H203" fill="none" stroke="var(--sand)" stroke-width="1.6"/>
+  </g>
+  <rect x="267" y="58" width="11" height="6" rx="1" fill="var(--sand)" stroke="var(--amber)" stroke-width="1.5"/>
+  <path d="M66 -17v34" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  <path d="M72 -17v34" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  <path d="M78 -17v34" fill="none" stroke="var(--amber)" stroke-width="1.3"/>
+  </g>
+  <g id="frame-plan" transform="translate(22 220)">
+  <rect x="58" y="-52" width="10" height="104" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <g transform="translate(63 0) scale(1 -1)">
+  <path d="M-23 35L0 49L23 35H13L0 41L-13 35Z" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.3"/>
+  <rect x="-24" y="46" width="48" height="16" rx="5" fill="var(--tyre)" stroke="var(--ink)" stroke-width="1.8"/>
+  <path d="M-21 51h42" fill="none" stroke="var(--rubber)" stroke-width="1.45"/>
+  <path d="M-21 57h42" fill="none" stroke="var(--rubber)" stroke-width="1.45"/>
+  </g>
+  <g transform="translate(63 0) scale(1 1)">
+  <path d="M-23 35L0 49L23 35H13L0 41L-13 35Z" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.3"/>
+  <rect x="-24" y="46" width="48" height="16" rx="5" fill="var(--tyre)" stroke="var(--ink)" stroke-width="1.8"/>
+  <path d="M-21 51h42" fill="none" stroke="var(--rubber)" stroke-width="1.45"/>
+  <path d="M-21 57h42" fill="none" stroke="var(--rubber)" stroke-width="1.45"/>
+  </g>
+  <rect x="247" y="-52" width="10" height="104" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <g transform="translate(252 0) scale(1 -1)">
+  <path d="M-23 35L0 49L23 35H13L0 41L-13 35Z" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.3"/>
+  <rect x="-24" y="46" width="48" height="16" rx="5" fill="var(--tyre)" stroke="var(--ink)" stroke-width="1.8"/>
+  <path d="M-21 51h42" fill="none" stroke="var(--rubber)" stroke-width="1.45"/>
+  <path d="M-21 57h42" fill="none" stroke="var(--rubber)" stroke-width="1.45"/>
+  </g>
+  <g transform="translate(252 0) scale(1 1)">
+  <path d="M-23 35L0 49L23 35H13L0 41L-13 35Z" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.3"/>
+  <rect x="-24" y="46" width="48" height="16" rx="5" fill="var(--tyre)" stroke="var(--ink)" stroke-width="1.8"/>
+  <path d="M-21 51h42" fill="none" stroke="var(--rubber)" stroke-width="1.45"/>
+  <path d="M-21 57h42" fill="none" stroke="var(--rubber)" stroke-width="1.45"/>
+  </g>
+  <g transform="scale(1 -1)">
+  <path d="M16 25H75L94 37H220L240 25H300V36H242L224 48H90L72 36H16Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="97" cy="42" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.35"/>
+  <circle cx="218" cy="42" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.35"/>
+  </g>
+  <g transform="scale(1 1)">
+  <path d="M16 25H75L94 37H220L240 25H300V36H242L224 48H90L72 36H16Z" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.6"/>
+  <circle cx="97" cy="42" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.35"/>
+  <circle cx="218" cy="42" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.35"/>
+  </g>
+  <rect x="87" y="-36" width="8" height="72" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="91" cy="-30" r="1.8" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="91" cy="30" r="1.8" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <rect x="149" y="-36" width="8" height="72" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="153" cy="-30" r="1.8" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="153" cy="30" r="1.8" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <rect x="211" y="-36" width="8" height="72" rx="2" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <circle cx="215" cy="-30" r="1.8" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <circle cx="215" cy="30" r="1.8" fill="var(--edge)" stroke="none" stroke-width="1.6"/>
+  <g transform="translate(63 0) scale(1 -1)">
+  <path d="M-13 26L-16 15H-3M13 26L16 15H3" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <rect x="-8" y="16" width="16" height="7" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(63 0) scale(1 1)">
+  <path d="M-13 26L-16 15H-3M13 26L16 15H3" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <rect x="-8" y="16" width="16" height="7" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(252 0) scale(1 -1)">
+  <path d="M-13 26L-16 15H-3M13 26L16 15H3" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <rect x="-8" y="16" width="16" height="7" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(252 0) scale(1 1)">
+  <path d="M-13 26L-16 15H-3M13 26L16 15H3" fill="none" stroke="var(--faint)" stroke-width="2"/>
+  <rect x="-8" y="16" width="16" height="7" rx="2" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.2"/>
+  </g>
+  <rect x="35" y="-9" width="49" height="18" rx="5" fill="var(--metal)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="43" y="-13" width="20" height="26" rx="3" fill="var(--tin)" stroke="var(--edge)" stroke-width="1.5"/>
+  <path d="M48 -8V8" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M53 -8V8" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <path d="M58 -8V8" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+  <rect x="21" y="-24" width="11" height="48" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <rect x="283" y="-24" width="11" height="48" rx="2" fill="var(--steel)" stroke="var(--edge)" stroke-width="1.5"/>
+  <g transform="translate(252 0) rotate(0) scale(1)">
+  <rect x="-27" y="-9" width="54" height="18" rx="4" fill="var(--sea)" stroke="var(--teal)" stroke-width="1.5"/>
+  <rect x="-20" y="-14" width="40" height="28" rx="5" fill="var(--mint)" stroke="var(--teal)" stroke-width="1.75"/>
+  <path d="M-13 -8V8" fill="none" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M-8 -8V8" fill="none" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M-3 -8V8" fill="none" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M2 -8V8" fill="none" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M7 -8V8" fill="none" stroke="var(--teal)" stroke-width="1.6"/>
+  <path d="M12 -8V8" fill="none" stroke="var(--teal)" stroke-width="1.6"/>
+  </g>
+  </g>
+  <g id="battery-plan" transform="translate(22 356)">
+  <rect x="93" y="-47" width="129" height="94" rx="5" fill="var(--sky)" stroke="var(--blue)" stroke-width="1.65"/>
+  <g transform="scale(1 -1)">
+  <circle cx="97" cy="42" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.4"/>
+  <circle cx="218" cy="42" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.4"/>
+  <rect x="99" y="4" width="27" height="33" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.55"/>
+  <path d="M105 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M110 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M115 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M120 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <circle cx="102" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <circle cx="123" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <rect x="129" y="4" width="27" height="33" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.55"/>
+  <path d="M135 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M140 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M145 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M150 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <circle cx="132" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <circle cx="153" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <rect x="159" y="4" width="27" height="33" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.55"/>
+  <path d="M165 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M170 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M175 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M180 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <circle cx="162" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <circle cx="183" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <rect x="189" y="4" width="27" height="33" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.55"/>
+  <path d="M195 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M200 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M205 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M210 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <circle cx="192" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <circle cx="213" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="scale(1 1)">
+  <circle cx="97" cy="42" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.4"/>
+  <circle cx="218" cy="42" r="3" fill="var(--paper)" stroke="var(--blue)" stroke-width="1.4"/>
+  <rect x="99" y="4" width="27" height="33" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.55"/>
+  <path d="M105 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M110 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M115 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M120 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <circle cx="102" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <circle cx="123" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <rect x="129" y="4" width="27" height="33" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.55"/>
+  <path d="M135 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M140 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M145 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M150 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <circle cx="132" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <circle cx="153" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <rect x="159" y="4" width="27" height="33" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.55"/>
+  <path d="M165 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M170 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M175 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M180 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <circle cx="162" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <circle cx="183" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <rect x="189" y="4" width="27" height="33" rx="2" fill="var(--ice)" stroke="var(--blue)" stroke-width="1.55"/>
+  <path d="M195 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M200 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M205 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <path d="M210 8v25" fill="none" stroke="var(--sky)" stroke-width="2.7"/>
+  <circle cx="192" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <circle cx="213" cy="7" r="1.15" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  </g>
+  <path d="M108 0H222" fill="none" stroke="var(--blue)" stroke-width="2.1"/>
+  <rect x="222" y="-8" width="7" height="16" rx="1" fill="var(--blue)" stroke="var(--blue)" stroke-width="1.5"/>
+  </g>
+  <path d="M119 313L81 332H69" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="119" cy="313" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="63" y="337" text-anchor="end" font-size="14" font-weight="600" fill="var(--blue)">Mount</text>
+  <path d="M225 377L271 391H283" fill="none" stroke="var(--blue)" stroke-width="1.25"/>
+  <circle cx="225" cy="377" r="2.7" fill="var(--blue)" stroke="none" stroke-width="1.6"/>
+  <text x="289" y="396" text-anchor="start" font-size="14" font-weight="600" fill="var(--blue)">Pack</text>
+  <path d="M295 220L311 298H299" fill="none" stroke="var(--teal)" stroke-width="1.25"/>
+  <circle cx="295" cy="220" r="2.7" fill="var(--teal)" stroke="none" stroke-width="1.6"/>
+  <text x="293" y="303" text-anchor="end" font-size="14" font-weight="600" fill="var(--teal)">Drive</text>
+</svg>

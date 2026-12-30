@@ -88,6 +88,26 @@ class ReferenceTests(unittest.TestCase):
             total += covered
         self.assertIn(f"across {total} scenarios", (ROOT / "GALLERY.md").read_text())
 
+    def test_coupe_mounts(self):
+        root = ET.parse(REFS / "examples/coupe-plan.svg")
+
+        def mounts(layer_id):
+            layer = root.find(f"{{*}}g[@id='{layer_id}']")
+            # Undo only the vertical separation. A horizontal shift breaks the fit.
+            x_offset, _ = map(float, re.findall(r"-?[\d.]+", layer.get("transform")))
+            points = []
+            for sign in (-1, 1):
+                side = layer.find(f"{{*}}g[@transform='scale(1 {sign})']")
+                # The battery modules also have smaller terminal dots.
+                holes = side.findall("{*}circle[@r='3']")
+                self.assertEqual(len(holes), 2)
+                points.extend((x_offset + float(h.get("cx")), sign * float(h.get("cy")))
+                              for h in holes)
+            self.assertEqual(len(set(points)), 4)
+            return points
+
+        self.assertCountEqual(mounts("frame-plan"), mounts("battery-plan"))
+
     def test_scissor_travel(self):
         root = ET.parse(REFS / "examples/scissor-travel.svg")
         for name, span, rise in (("low", 150, 80), ("high", 80, 150)):

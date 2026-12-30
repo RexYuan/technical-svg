@@ -267,4 +267,27 @@ Compare two moves of a [tower crane](../../skills/technical-svg/references/examp
   <img src="../../skills/technical-svg/references/examples/crane-sweep.svg" width="360" alt="The hook moves through 90° at a 24 m radius inside the 36 m circle traced by the jib tip.">
 </p>
 
+## Vehicles
+
+Line up the wheel arches with the axles in the [exploded coupe](../../skills/technical-svg/references/examples/coupe-elevation.svg). Look down on the [three layers](../../skills/technical-svg/references/examples/coupe-plan.svg) to match each battery mount to a hole in the frame.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/coupe-elevation.svg" width="360" alt="The shell sits above the rolling chassis. A thin battery pack fits between the axles, ahead of the rear motor.">
+  <img src="../../skills/technical-svg/references/examples/coupe-plan.svg" width="360" alt="Four corner holes in the pack line up with frame mounts. The pack contains two rows of four modules.">
+</p>
+
+Find the inlet on the [city hatchback](../../skills/technical-svg/references/examples/charging-side.svg). Trace the cable in the [rear view](../../skills/technical-svg/references/examples/charging-rear.svg) to check how it hangs between the post and the plug.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/charging-side.svg" width="360" alt="The cable plugs into the left side of the hatchback just behind the rear wheel.">
+  <img src="../../skills/technical-svg/references/examples/charging-rear.svg" width="360" alt="Seen from behind, the post and plug are both on the left. The cable loops above the ground.">
+</p>
+
+Start at the wheel on the [4×4 dashboard](../../skills/technical-svg/references/examples/dashboard.svg). Find it again in the [cabin plan](../../skills/technical-svg/references/examples/cabin-plan.svg) to locate the gear and four-wheel-drive levers relative to the driver.
+
+<p align="center">
+  <img src="../../skills/technical-svg/references/examples/dashboard.svg" width="360" alt="Twin dials sit behind the steering wheel. Two vents, a map and climate controls occupy the center. A grab bar spans the passenger side.">
+  <img src="../../skills/technical-svg/references/examples/cabin-plan.svg" width="360" alt="The wheel lines up with the left seat. The gear lever and shorter 4WD lever sit between the seats ahead of two cup holders.">
+</p>
+
 [Back to top](#mechanisms-and-parts) · [← SVG gallery](../../GALLERY.md#mechanisms-and-parts) · [README](../../README.md)

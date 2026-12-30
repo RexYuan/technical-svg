@@ -1,6 +1,6 @@
 # Engineering gallery plan
 
-**All 12 disciplines meet their minimums.** The [gallery](../GALLERY.md) covers 131 distinct engineering scenarios in 212 SVG files. The target is at least 100 scenarios. Extra scenarios in one discipline cannot fill a gap in another. There is no upper limit on scenarios or SVG files.
+**All 12 disciplines meet their minimums.** The [gallery](../GALLERY.md) covers 134 distinct engineering scenarios in 218 SVG files. The target is at least 100 scenarios. Extra scenarios in one discipline cannot fill a gap in another. There is no upper limit on scenarios or SVG files.
 
 ## Keep the existing work
 
@@ -32,9 +32,9 @@ The 38 original SVGs cover 33 scenarios. A plus sign joins files that count toge
 | Technical illustration and icons | 2 | 4 | 2 | tools, download |
 | **Total** | **33** | **100** | **67** | |
 
-## Accepted work · 25–120 and standalone examples
+## Accepted work · 25–123 and standalone examples
 
-The original 33 scenarios, 96 numbered scenarios and two standalone examples bring the total to **131**. The LED matrix and audio loop each count once under their file stems. The revised tree (66C) and combined mechanisms (30C, 93C and 110C) each replace their earlier candidates.
+The original 33 scenarios, 99 numbered scenarios and two standalone examples bring the total to **134**. The LED matrix and audio loop each count once under their file stems. The revised tree (66C) and combined mechanisms (30C, 93C and 110C) each replace their earlier candidates.
 
 Covered totals include the starting inventory. A plus sign joins views of one scenario. The gallery groups drawings by what readers want to see, so its topic pages can span disciplines.
 
@@ -46,13 +46,13 @@ Covered totals include the starting inventory. A plus sign joins views of one sc
 | Networking and distributed systems | 46A + 46B, 59A + 59B, 67A + 67B, 85A | 10 | 10 | 0 |
 | Digital electronics | 27A + 27B, 36A + 36B, 43A + 43B, 44A, 68A + 68B, 69A + 69B, 70A + 70B, 86A, 87A + 87B | 10 | 10 | 0 |
 | Electrical engineering | 25A + 25B, 26A + 26B, 35A + 35B, 41B, 42B, 50A, 53A + 53B, 71A + 71B, 72A + 72B, 88A + 88B | 10 | 10 | 0 |
-| Mechanical engineering | 30C, 31A + 31B, 34A + 34B, 45A + 45B, 52A + 52B, 60A + 60B, 73A + 73B, 74A + 74B, 91A + 91B, 92A + 92B, 93C, 94A + 94B, 97A + 97B, 98A + 98B, 101A + 101B, 102A + 102B, 103A + 103B, 104A + 104B, 105A + 105B, 106A + 106B, 107A + 107B, 108A + 108B, 109A + 109B, 110C, 111E + 111F, 112E + 112F, 113E + 113G, 114E + 114F, 115E + 115F, 116E + 116B, 117E + 117G, 118E + 118F, 119E + 119F, 120E + 120F | 36 | 10 | 0 |
+| Mechanical engineering | 30C, 31A + 31B, 34A + 34B, 45A + 45B, 52A + 52B, 60A + 60B, 73A + 73B, 74A + 74B, 91A + 91B, 92A + 92B, 93C, 94A + 94B, 97A + 97B, 98A + 98B, 101A + 101B, 102A + 102B, 103A + 103B, 104A + 104B, 105A + 105B, 106A + 106B, 107A + 107B, 108A + 108B, 109A + 109B, 110C, 111E + 111F, 112E + 112F, 113E + 113G, 114E + 114F, 115E + 115F, 116E + 116B, 117E + 117G, 118E + 118F, 119E + 119F, 120E + 120F, 121C + 121D, 122E + 122F, 123E + 123F | 39 | 10 | 0 |
 | Embedded systems and hardware | 32A + 32B, 37A + 37B, 49A, 75A + 75B, 76A + 76B, 95A + 95B, 100A + 100B, `led-matrix` | 10 | 8 | 0 |
 | Control systems and robotics | 33B, 51A + 51B, 77A + 77B, 78A, 89A + 89B, 96A + 96B | 7 | 6 | 0 |
 | Mathematics and signal processing | 38A + 38B, 54A + 54B, 55A + 55B, 79B, `loop-selection` | 6 | 6 | 0 |
 | Developer workflows | — | 4 | 4 | 0 |
 | Technical illustration and icons | 80A, 90A + 90B | 4 | 4 | 0 |
-| **Total** | | **131** | **100** | **0** |
+| **Total** | | **134** | **100** | **0** |
 
 ### Reusable prompts and checks
 
@@ -156,12 +156,11 @@ Start with “Use $technical-svg to draw…” and the subject below. Include th
 | 118 | Scissor lift | For a 170 mm arm, check the span and rise at 150 × 80 mm and 80 × 150 mm. Both diagonals share a midpoint. |
 | 119 | Rail bogie | Follow the bolster load to two wheelsets. Turn to face one axle and verify the tread contacts and inward flanges. |
 | 120 | Tower crane | Move the trolley from 12 to 24 m along a 36 m jib. Then rotate 90° with the hook radius fixed. Distinguish the two paths. |
+| 121 | Electric coupe assembly | Separate the shell, chassis and pack. Line up both wheel arches with the axles. Match all four pack mounts to the frame and count two rows of four modules. |
+| 122 | Charging a city hatchback | Trace the cable from the post to the inlet behind the left rear wheel. Check the side of the connection and the cable’s ground clearance from behind. |
+| 123 | Utility 4×4 interior | Locate the dials, center vents and passenger grab bar in elevation. In plan, align the wheel with the left seat and place both levers ahead of the two cup holders. |
 | [led-matrix](../skills/technical-svg/references/examples/led-matrix.svg) | LED matrix addressing | Select R2 and C3 on a 4 × 4 display. Only their intersection lights up. Check all 15 other LEDs. |
 | [loop-selection](../skills/technical-svg/references/examples/loop-selection.svg) | Audio selection and playback | Keep all eight source beats intact. Repeat beats 3 and 4 three times at their original spacing. |
-
-## Next review · 121–123
-
-Review a single coupe in three situations. Trace the fit of the separated body, chassis and battery in 121. Follow the charging cable to the inlet in 122. Locate the driving controls inside the same car in 123. Keep these three scenarios outside the totals until approved.
 
 ## Review and publication
 
